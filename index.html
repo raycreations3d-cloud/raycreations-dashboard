@@ -209,6 +209,77 @@
       color: var(--text);
     }
     #fil-table td { padding: .3rem .4rem; vertical-align: middle; }
+    .fil-col-cell { display:flex; align-items:center; gap:4px; }
+    /* Filament stock stats */
+    .fst { margin-bottom:.75rem; background:var(--card); border:1px solid var(--border); border-radius:12px; }
+    .fst-head { width:100%; display:flex; align-items:center; gap:.8rem; padding:.6rem .9rem; background:none; border:none; color:var(--text); cursor:pointer; font-family:inherit; text-align:left; }
+    .fst-title { font-weight:700; font-size:.85rem; white-space:nowrap; }
+    .fst-title em { font-style:normal; font-weight:500; color:#a5b4fc; font-size:.75rem; }
+    .fst-sum { flex:1; font-size:.8rem; color:var(--muted); }
+    .fst-sum b { color:var(--text); font-weight:600; }
+    .fst-warn { color:#fbbf24; }
+    .fst-chev { color:var(--muted); font-size:.8rem; }
+    .fst-body { padding:0 .9rem .9rem; }
+    .fst-tiles { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.6rem; margin-bottom:.8rem; }
+    @media (max-width: 760px) { .fst-tiles { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    .fst-tile { display:flex; flex-direction:column; gap:.1rem; padding:.6rem .75rem; background:rgba(255,255,255,.03); border:1px solid var(--border); border-left:3px solid var(--accent); border-radius:9px; text-align:left; font-family:inherit; color:var(--text); }
+    button.fst-tile { cursor:pointer; border-left-color:var(--green); }
+    button.fst-tile.warn { border-left-color:#f59e0b; }
+    button.fst-tile:hover { background:rgba(255,255,255,.06); }
+    .fst-tile .l { font-size:.66rem; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    .fst-tile .v { font-size:1.35rem; font-weight:700; }
+    .fst-tile .s { font-size:.7rem; color:var(--muted); }
+    .fst-cols { display:grid; grid-template-columns:minmax(0,1.7fr) minmax(0,1fr); gap:.8rem; align-items:start; }
+    @media (max-width: 1100px) { .fst-cols { grid-template-columns:1fr; } }
+    .fst-box { background:rgba(255,255,255,.02); border:1px solid var(--border); border-radius:9px; padding:.6rem .7rem; min-width:0; }
+    .fst-box-h { display:flex; align-items:center; justify-content:space-between; gap:.6rem; flex-wrap:wrap; margin-bottom:.5rem; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+    .fst-box-h label { text-transform:none; letter-spacing:0; font-weight:500; display:flex; align-items:center; gap:.3rem; }
+    .fst-box-h input { width:62px; padding:.15rem .35rem; background:var(--input-bg); border:1px solid var(--border); border-radius:6px; color:var(--text); font-size:.75rem; font-family:inherit; }
+    .fst-tabs { display:flex; gap:2px; background:var(--input-bg); border:1px solid var(--border); border-radius:8px; padding:2px; flex-wrap:wrap; }
+    .fst-tab { background:none; border:none; color:var(--muted); font-size:.72rem; padding:.2rem .55rem; border-radius:6px; cursor:pointer; font-family:inherit; text-transform:none; letter-spacing:0; font-weight:500; }
+    .fst-tab.on { background:var(--accent); color:#fff; }
+    .fst-scroll { max-height:300px; overflow:auto; }
+    .fst-row { display:grid; grid-template-columns:minmax(0,1.6fr) 52px 78px 70px 78px minmax(50px,1fr); gap:.5rem; align-items:center; width:100%; padding:.32rem .4rem; background:none; border:none; border-radius:6px; color:var(--text); font-size:.78rem; font-family:inherit; text-align:left; }
+    button.fst-row { cursor:pointer; }
+    button.fst-row:hover { background:rgba(255,255,255,.05); }
+    .fst-rh { font-size:.64rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); position:sticky; top:0; background:var(--card); }
+    .fst-row .n { text-align:right; font-variant-numeric:tabular-nums; }
+    .fst-row .m { text-align:right; color:var(--muted); font-variant-numeric:tabular-nums; }
+    .fst-rh span:nth-child(n+2):nth-child(-n+5) { text-align:right; }
+    .fst-name { display:flex; align-items:center; gap:.35rem; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .fst-name em { font-style:normal; color:var(--muted); font-size:.7rem; }
+    .fst-bar { height:6px; background:rgba(255,255,255,.06); border-radius:3px; overflow:hidden; }
+    .fst-bar i { display:block; height:100%; background:var(--accent); border-radius:3px; }
+    .fst-grid { width:100%; border-collapse:collapse; font-size:.78rem; }
+    .fst-grid th { font-weight:600; color:var(--muted); font-size:.68rem; text-transform:uppercase; letter-spacing:.05em; padding:.3rem .4rem; text-align:left; }
+    .fst-grid thead th { text-align:center; }
+    .fst-grid td { padding:2px; text-align:center; }
+    .fst-grid tr.tot th, .fst-grid tr.tot td { border-top:1px solid var(--border); }
+    .fst-cell { width:100%; display:flex; flex-direction:column; align-items:center; padding:.3rem .2rem; background:rgba(99,102,241,.08); border:1px solid transparent; border-radius:6px; color:var(--text); cursor:pointer; font-family:inherit; }
+    .fst-cell:hover { border-color:var(--accent); }
+    .fst-cell b { font-size:.8rem; }
+    .fst-cell span { font-size:.66rem; color:var(--muted); }
+    .fst-none { color:var(--muted); opacity:.5; }
+    .fst-low { display:flex; flex-direction:column; gap:2px; max-height:300px; overflow:auto; }
+    .fst-low-row { display:flex; align-items:center; gap:.5rem; width:100%; padding:.32rem .4rem; background:none; border:none; border-radius:6px; color:var(--text); font-family:inherit; text-align:left; cursor:pointer; }
+    .fst-low-row:hover { background:rgba(255,255,255,.05); }
+    .fst-low-row .t { flex:1; min-width:0; font-size:.78rem; }
+    .fst-low-row .t em { font-style:normal; color:var(--muted); font-size:.7rem; }
+    .fst-low-row .t > span { display:block; font-size:.68rem; color:var(--muted); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .fst-low-row .g { font-size:.78rem; font-weight:600; color:#fbbf24; font-variant-numeric:tabular-nums; }
+    .fst-low-row .g.out { color:#f87171; }
+    .fst-more { margin-top:.35rem; background:none; border:none; color:#a5b4fc; font-size:.74rem; cursor:pointer; font-family:inherit; padding:.2rem .4rem; }
+    .fst-empty { font-size:.78rem; color:var(--muted); padding:.4rem; }
+    .fst-note { margin-top:.6rem; font-size:.7rem; color:var(--muted); }
+    .fil-spool-pill { font-size:.68rem; padding:.1rem .3rem .1rem .42rem; border-radius:12px; display:inline-flex; align-items:center; gap:3px; white-space:nowrap; line-height:1.6; }
+    .fil-spool-amt { background:none; border:none; padding:0; color:inherit; font:inherit; cursor:text; border-bottom:1px dashed transparent; }
+    .fil-spool-amt:hover { border-bottom-color:currentColor; }
+    .fil-spool-del { background:none; border:none; color:inherit; cursor:pointer; font-size:.62rem; padding:0 0 0 1px; line-height:1; opacity:.65; }
+    .fil-spool-del:hover { opacity:1; }
+    #fil-table td input.fil-spool-ed { width:62px; font-size:.7rem; padding:.1rem .35rem; border-radius:12px; border-color:var(--accent); background:rgba(99,102,241,.15); }
+    #fil-table td .fil-col-cell input[type="color"] { width:24px; height:24px; flex-shrink:0; padding:1px; border:none; border-radius:4px; background:transparent; cursor:pointer; }
+    .fil-col-cell input[type="text"] { flex:1; min-width:0; }
+    #fil-table td input::placeholder { color:var(--muted); opacity:.75; }
     /* Inventory table uses the same compact Filaments-table rhythm */
     #inv-table td { padding: .42rem .45rem; vertical-align: middle; font-size: .83rem; }
     #inv-table th, #fil-table th { padding: .6rem .45rem; }
@@ -227,6 +298,14 @@
     .tbl-bar-search .ico { position:absolute; left:.55rem; top:50%; transform:translateY(-50%); color:var(--muted); pointer-events:none; font-size:.8rem; }
     .tbl-bar-search input { width:100%; padding:.4rem .6rem .4rem 1.85rem; border-radius:7px; border:1px solid var(--border); background:var(--card); color:var(--text); font-size:.83rem; outline:none; font-family:inherit; }
     .tbl-bar-search input:focus { border-color:var(--accent); }
+    /* ✕ clear button for search boxes — appears once something is typed */
+    .sx-x { display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; width:22px; height:22px; padding:0; border:none; border-radius:50%;
+            background:rgba(255,255,255,.14); color:#cbd5e1; font-size:.7rem; line-height:1; cursor:pointer; font-family:inherit; }
+    .sx-x:hover { background:rgba(239,68,68,.25); color:#fff; }
+    input:placeholder-shown + .sx-x { display:none; }
+    .sx-box { position:relative; }
+    .sx-box > .sx-x, .tbl-bar-search > .sx-x { position:absolute; right:.45rem; top:50%; transform:translateY(-50%); }
+    .sx-box > input, .tbl-bar-search > input { padding-right:2rem !important; }
     .tbl-bar-status { font-size:.78rem; color:var(--muted); }
     .tbl-bar-right { margin-left:auto; display:flex; gap:.45rem; align-items:center; flex-wrap:wrap; }
     .tbl-bar-sep { width:1px; height:22px; background:var(--border); margin:0 .15rem; }
@@ -753,6 +832,50 @@
     .chd-h { margin:.55rem 0 .2rem; font-size:.7rem; letter-spacing:.06em; text-transform:uppercase; color:#5eead4; }
     .chd-r { display:flex; justify-content:space-between; gap:1rem; padding:.15rem 0; color:#94a3b8; }
     .chd-r b { color:#e2e8f0; font-weight:600; text-align:right; }
+    .login-keep { display:flex; align-items:center; gap:.5rem; margin:.2rem 0 1rem; font-size:.85rem; color:#94a3b8; cursor:pointer; user-select:none; }
+    .login-keep input { width:16px; height:16px; margin:0; accent-color:#6366f1; cursor:pointer; }
+    #modal-cli { z-index:150; }
+    .cli-plate { border:1px solid rgba(255,255,255,.09); border-radius:12px; padding:.5rem .6rem; margin-bottom:.6rem; background:rgba(255,255,255,.02); }
+    .cli-plate-h { display:flex; align-items:center; gap:.6rem; margin-bottom:.4rem; }
+    .cli-plate-h .btn { margin-left:auto; }
+    .cli-wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:1rem; align-items:start; }
+    @media (max-width: 860px) { .cli-wrap { grid-template-columns:1fr; } }
+    .cli-main > * { margin-bottom:1rem; }
+    .cli-item { padding:.55rem .7rem; border-radius:10px; cursor:pointer; border:1px solid transparent; margin-bottom:.25rem; }
+    .cli-item:hover { background:rgba(255,255,255,.05); }
+    .cli-item.on { background:rgba(99,102,241,.16); border-color:rgba(99,102,241,.5); }
+    .cli-item strong { display:block; color:#e2e8f0; }
+    .cli-item span { font-size:.78rem; color:#94a3b8; }
+    .cli-head { display:flex; justify-content:space-between; gap:1rem; align-items:flex-start; flex-wrap:wrap; }
+    .cli-head-act { display:flex; gap:.4rem; align-items:center; flex-wrap:wrap; }
+    .cli-order-h { display:flex; justify-content:space-between; gap:.6rem; align-items:center; flex-wrap:wrap; margin-bottom:.6rem; }
+    .cli-order.done { opacity:.8; }
+    .cli-prog { margin-left:.4rem; font-size:.72rem; padding:.1rem .5rem; border-radius:99px; background:rgba(251,191,36,.15); color:#fbbf24; }
+    .cli-prog.ok { background:rgba(74,222,128,.15); color:#4ade80; }
+    .cli-line { padding:.6rem 0; border-top:1px solid rgba(255,255,255,.07); }
+    .cli-line-main { display:flex; justify-content:space-between; gap:.6rem; }
+    .cli-need { font-size:.82rem; color:#fbbf24; white-space:nowrap; }
+    .cli-need.ok { color:#4ade80; }
+    .cli-chips { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; margin-top:.4rem; }
+    .cli-chip { display:inline-flex; align-items:center; gap:.35rem; font-size:.78rem; padding:.2rem .5rem; border-radius:8px; background:rgba(255,255,255,.06); color:#e2e8f0; }
+    .cli-chip i, .cli-pick i { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:.3rem; }
+    .cli-chip em { color:#94a3b8; font-style:normal; }
+    .cli-chip button { background:none; border:0; color:#94a3b8; cursor:pointer; padding:0 .1rem; }
+    .cli-chip button:hover { color:#f87171; }
+    .cli-pick { display:flex; justify-content:space-between; align-items:center; gap:.6rem; padding:.5rem .6rem; border-radius:10px; border:1px solid rgba(255,255,255,.07); margin-bottom:.35rem; }
+    .cli-pick.match { border-color:rgba(74,222,128,.4); background:rgba(74,222,128,.05); }
+    .cli-pick-main { min-width:0; }
+    .cli-pick-main strong { display:block; color:#e2e8f0; }
+    .cli-pick-main span { font-size:.78rem; color:#94a3b8; }
+    .cli-tabs { display:flex; gap:.4rem; margin-bottom:1rem; flex-wrap:wrap; }
+    .cli-tab { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); color:#cbd5e1; padding:.4rem .75rem; border-radius:99px; cursor:pointer; font-size:.82rem; }
+    .cli-tab.on { background:rgba(99,102,241,.25); border-color:rgba(99,102,241,.7); color:#fff; }
+    .cli-check { display:flex; gap:.5rem; align-items:flex-start; font-size:.85rem; color:#cbd5e1; cursor:pointer; margin-top:.4rem; }
+    .cli-tick { display:flex; align-items:center; gap:.55rem; cursor:pointer; min-width:0; }
+    .cli-tick input { width:18px; height:18px; accent-color:#4ade80; cursor:pointer; flex-shrink:0; }
+    .cli-tick.ready strong { color:#4ade80; }
+    .cli-dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:.35rem; }
+    .cli-pq { width:70px !important; }
     .calc-fold > summary { cursor:pointer; list-style:none; user-select:none; display:flex; align-items:center; gap:.5rem; }
     .calc-fold > summary::-webkit-details-marker { display:none; }
     .calc-fold > summary::before { content:'▸'; color:#a5b4fc; font-size:.8rem; transition:transform .15s; }
@@ -1392,6 +1515,7 @@
       <label>Password</label>
       <input type="password" id="login-password" placeholder="••••••••" />
     </div>
+    <label class="login-keep"><input type="checkbox" id="login-keep" checked> Keep me logged in</label>
     <button class="btn btn-primary" onclick="handleLogin()">Sign In</button>
     <div id="login-error"></div>
   </div>
@@ -1428,6 +1552,9 @@
       <a class="nav-item" href="#filaments" data-page="filaments" onclick="return _navClick(event,'filaments')">
         <span class="nav-icon">🧵</span> Filaments
       </a>
+      <a class="nav-item" href="#clients" data-page="clients" onclick="return _navClick(event,'clients')">
+        <span class="nav-icon">👥</span> Clients
+      </a>
       <a class="nav-item" href="#calculator" data-page="calculator" onclick="return _navClick(event,'calculator')">
         <span class="nav-icon">🧮</span> Print Calculator
       </a>
@@ -1450,7 +1577,7 @@
         <div class="user-email" id="user-email-display"></div>
       </div>
       <button class="btn-logout" onclick="handleLogout()">Sign Out</button>
-      <div class="build-stamp" title="Which version of the dashboard this is">Build 30 Oct 2026 · models vs colours</div>
+      <div class="build-stamp" title="Which version of the dashboard this is">Build 28 Nov 2026 · filament stats</div>
     </div>
   </div>
 
@@ -1699,9 +1826,9 @@
       </div>
       <!-- Search + vendor filter -->
       <div style="margin-bottom:.75rem;display:flex;flex-direction:column;gap:.5rem">
-        <input id="exp-search" type="text" placeholder="🔍  Search invoices — vendor, description, amount…"
-          oninput="renderExpenses()"
-          style="width:100%;padding:.45rem .7rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:6px;color:var(--text);font-size:.85rem;outline:none" />
+        <div class="sx-box"><input id="exp-search" type="text" placeholder="🔍  Search invoices — vendor, description, amount…"
+          oninput="renderExpenses()" data-sx-esc
+          style="width:100%;padding:.45rem .7rem;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:6px;color:var(--text);font-size:.85rem;outline:none" /><button type="button" class="sx-x" title="Clear search (Esc)" onmousedown="event.preventDefault()" onclick="_sxClear(this)">✕</button></div>
         <div style="display:flex;align-items:center;gap:.35rem;flex-wrap:wrap">
           <span style="font-size:.72rem;color:var(--muted);flex-shrink:0">Vendor</span>
           <div id="exp-vendor-filters" style="display:flex;gap:.3rem;flex-wrap:wrap"></div>
@@ -1854,11 +1981,14 @@
         </div>
       </div>
 
+      <!-- Stock stats (follow the filters + search) -->
+      <div id="fil-stats" class="fst"></div>
+
       <!-- Sticky action bar: always visible while scrolling -->
       <div class="tbl-bar" id="fil-bar">
         <div class="tbl-bar-search">
           <span class="ico">🔍</span>
-          <input id="fil-search" type="text" placeholder="Search filaments…" oninput="renderFilaments()" />
+          <input id="fil-search" type="text" placeholder="Search filaments…" oninput="renderFilaments()" data-sx-esc /><button type="button" class="sx-x" title="Clear search (Esc)" onmousedown="event.preventDefault()" onclick="_sxClear(this)">✕</button>
         </div>
         <span id="fil-dirty-badge" class="inv-dirty-badge" style="display:none">● Unsaved changes</span>
         <span id="fil-save-status" class="tbl-bar-status"></span>
@@ -1874,16 +2004,16 @@
           <thead>
             <tr>
               <th style="width:3%;font-size:.72rem">#</th>
-              <th style="width:14%">Brand</th>
+              <th style="width:13%">Brand</th>
               <th style="width:7%">Type</th>
               <th style="width:8%">Variant</th>
-              <th style="width:13%">Colour</th>
+              <th style="width:17%">Colour</th>
               <th style="width:4%;text-align:center" title="Colour swatch" data-nosort>🎨</th>
               <th style="width:6%">Roll</th>
               <th style="width:8%" title="Empty spool weight in grams — set once per brand, applies to every roll of that brand">Spool wt</th>
               <th style="width:8%">Price (R)</th>
               <th style="width:7%">R/gram</th>
-              <th style="width:12%;font-size:.72rem">Open Spools</th>
+              <th style="width:11%;font-size:.72rem">Open Spools</th>
               <th style="width:5%"></th>
             </tr>
           </thead>
@@ -1891,6 +2021,18 @@
             <tr><td colspan="12" class="empty-state"><div class="icon">🧵</div>Loading…</td></tr>
           </tbody>
         </table>
+      </div>
+    </div>
+
+    <!-- ── CLIENTS PAGE ── -->
+    <div id="page-clients" class="page">
+      <div class="cli-wrap">
+        <div class="chart-card cli-side">
+          <div class="sx-box" style="margin-bottom:.6rem"><input id="cli-q" type="text" class="calc-in" placeholder="Search clients…" autocomplete="off" oninput="_cliQ=this.value;_cliRender()" data-sx-esc><button type="button" class="sx-x" title="Clear search (Esc)" onmousedown="event.preventDefault()" onclick="_sxClear(this)">✕</button></div>
+          <button type="button" class="btn btn-sm btn-green" style="width:100%;margin-bottom:.6rem" onclick="cliClientOpen()">＋ New client</button>
+          <div id="cli-list"></div>
+        </div>
+        <div class="cli-main" id="cli-main"></div>
       </div>
     </div>
 
@@ -1980,7 +2122,7 @@
             <summary><h3>🕘 Saved prints <span class="calc-hint" id="calc-hist-sum">none yet</span></h3></summary>
             <div style="margin-top:.9rem">
               <div id="calc-hist-note"></div>
-              <input id="calc-hist-q" type="text" class="calc-in" placeholder="Search saved prints…" autocomplete="off" oninput="_calcHistRender()" style="margin-bottom:.6rem">
+              <div class="sx-box" style="margin-bottom:.6rem"><input id="calc-hist-q" type="text" class="calc-in" placeholder="Search saved prints…" autocomplete="off" oninput="_calcHistRender()" data-sx-esc><button type="button" class="sx-x" title="Clear search (Esc)" onmousedown="event.preventDefault()" onclick="_sxClear(this)">✕</button></div>
               <div id="calc-hist"></div>
             </div>
           </details>
@@ -2070,7 +2212,7 @@
       <div class="tbl-bar" id="inv-bar">
         <div class="tbl-bar-search">
           <span class="ico">🔍</span>
-          <input id="inv-search" type="text" placeholder="Search items or filaments…" oninput="renderInventory()">
+          <input id="inv-search" type="text" placeholder="Search items or filaments…" oninput="renderInventory()" data-sx-esc><button type="button" class="sx-x" title="Clear search (Esc)" onmousedown="event.preventDefault()" onclick="_sxClear(this)">✕</button>
         </div>
         <span id="inv-dirty-badge" class="inv-dirty-badge" style="display:none">● Unsaved changes</span>
         <span id="inv-save-status" class="tbl-bar-status"></span>
@@ -2359,7 +2501,7 @@
           <div class="pm-fil-dropdown" id="pm-fil-dropdown" onclick="event.stopPropagation()">
             <div class="pmf-search"><span class="ic">🔍</span>
               <input id="pm-fil-search" type="text" autocomplete="off" spellcheck="false" placeholder="Search colour, type or brand…"
-                oninput="renderPmFilOptions(this.value)" onkeydown="pmFilKey(event)">
+                oninput="renderPmFilOptions(this.value)" onkeydown="pmFilKey(event)"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button>
             </div>
             <div class="pmf-head" id="pmf-head"></div>
             <div class="pm-fil-list" id="pm-fil-options"></div>
@@ -2414,7 +2556,7 @@
         <div class="fp-panel" id="pm-fp-panel" style="display:none">
           <div class="fp-search"><span class="ic">🔍</span>
             <input type="text" id="pm-fp-search" placeholder="Search folders…" autocomplete="off" spellcheck="false"
-              oninput="_pmFpHl = 0; renderPmFp()" onkeydown="pmFpKey(event)">
+              oninput="_pmFpHl = 0; renderPmFp()" onkeydown="pmFpKey(event)"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button>
           </div>
           <div class="fp-list" id="pm-fp-list"></div>
           <div class="pm-newfolder" id="pm-newfolder" style="display:none">
@@ -2434,6 +2576,18 @@
       <button class="btn btn-outline" onclick="closeAddModelModal()">Cancel</button>
       <button class="btn btn-green" id="pm-submit-btn" onclick="submitAddModel()">＋ Add to Print Board</button>
     </div>
+  </div>
+</div>
+
+<!-- Clients: client / order / item / assign -->
+<div class="modal-overlay" id="modal-cli" onmousedown="if(event.target===this)closeCliModal()">
+  <div class="modal" style="max-width:600px">
+    <div class="modal-header">
+      <h2 id="cl-title">Clients</h2>
+      <button class="modal-close" onclick="closeCliModal()">✕</button>
+    </div>
+    <div id="cl-body"></div>
+    <div class="form-actions" id="cl-actions"></div>
   </div>
 </div>
 
@@ -2753,7 +2907,14 @@ const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBh
 
 // ══════════════════════════════════════════════════════════
 const { createClient } = supabase;
-const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+// Keep me logged in: ticked → the session lives in localStorage (survives closing the browser); unticked → sessionStorage (ends when the tab/browser closes)
+const _keepLogin = () => { try { return localStorage.getItem('rc_keep_login') !== '0'; } catch (_) { return true; } };
+const _authStore = {
+  getItem: k => { try { return sessionStorage.getItem(k) ?? localStorage.getItem(k); } catch (_) { return null; } },
+  setItem: (k, v) => { try { const keep = _keepLogin(); (keep ? localStorage : sessionStorage).setItem(k, v); (keep ? sessionStorage : localStorage).removeItem(k); } catch (_) {} },
+  removeItem: k => { try { localStorage.removeItem(k); sessionStorage.removeItem(k); } catch (_) {} },
+};
+const db = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { storage: _authStore, persistSession: true, autoRefreshToken: true } });
 
 let charts = {};
 
@@ -2764,6 +2925,7 @@ async function handleLogin() {
   const errEl    = document.getElementById('login-error');
   errEl.textContent = '';
   if (!email || !password) { errEl.textContent = 'Please enter email and password.'; return; }
+  try { localStorage.setItem('rc_keep_login', document.getElementById('login-keep')?.checked ? '1' : '0'); } catch (_) {}
   const { error } = await db.auth.signInWithPassword({ email, password });
   if (error) { errEl.textContent = error.message; return; }
   bootApp();
@@ -2811,7 +2973,7 @@ function navigate(page) {
   document.getElementById('page-' + page).classList.add('active');
   document.querySelector(`.nav-item[data-page="${page}"]`)?.classList.add('active');
 
-  const titles = { overview: 'Overview', sales: 'Sales', expenses: 'Expenses', invoices: 'Invoice Inbox', inventory: 'Inventory', expos: 'Expos', backup: 'Backup & Restore', filaments: 'Filaments', pipeline: 'Print Board', calculator: 'Print Calculator' };
+  const titles = { overview: 'Overview', sales: 'Sales', expenses: 'Expenses', invoices: 'Invoice Inbox', inventory: 'Inventory', expos: 'Expos', backup: 'Backup & Restore', filaments: 'Filaments', pipeline: 'Print Board', calculator: 'Print Calculator', clients: 'Clients' };
   document.getElementById('page-title').textContent = titles[page] || page;
 
   const actions = document.getElementById('topbar-actions');
@@ -2839,6 +3001,7 @@ function navigate(page) {
   if (page === 'filaments')  loadFilaments();
   if (page === 'pipeline')   loadPipeline();
   if (page === 'calculator') loadCalculator();
+  if (page === 'clients')    loadClients();
 }
 
 // Back / Forward (and typing a #page address) switch pages
@@ -3500,7 +3663,7 @@ async function calcApplyOpen(kind, id) {
   _calcSrc = src; _calcSel = null;
   await _ensureInventoryData();
   _calcModal('📌 Apply to a product',
-    `<div class="form-group"><label>Product</label><input id="mc-q" type="text" class="calc-in" placeholder="Search — name, variant, SKU or category…" autocomplete="off" oninput="_calcApplyList()"></div>
+    `<div class="form-group"><label>Product</label><div class="sx-box"><input id="mc-q" type="text" class="calc-in" placeholder="Search — name, variant, SKU or category…" autocomplete="off" oninput="_calcApplyList()"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div></div>
      <div id="mc-list" class="mc-list"></div>
      ${_calcFigPickerHtml(src.figures)}
      <div id="mc-apply"></div>`,
@@ -3697,6 +3860,481 @@ async function calcHistDelete(id) {
   _calcHistRender();
 }
 function calcCopyHistSql() { navigator.clipboard?.writeText(_CALC_HIST_SQL).then(() => toast('SQL copied — paste it into the Supabase SQL Editor and run it', 'success'), () => toast('Could not copy', 'error')); }
+
+// ═══════════════════ CLIENTS ═══════════════════
+// A client is a person or company you sell to (Amy Scales, Takealot, a pet shop…). Each client has orders; each order has lines (item + quantity).
+// A line is filled by assigning models that sit on plates on the Print Board; when the order is fulfilled the units come off stock.
+const _CLI_SQL = `create table if not exists public.clients (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  name text not null,
+  notes text
+);
+create table if not exists public.client_orders (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  client_id uuid not null references public.clients(id) on delete cascade,
+  title text not null,
+  status text not null default 'open',
+  due_date date,
+  notes text,
+  fulfilled_at timestamptz,
+  lines jsonb not null default '[]'::jsonb
+);
+alter table public.clients enable row level security;
+alter table public.client_orders enable row level security;
+drop policy if exists "signed-in users manage clients" on public.clients;
+drop policy if exists "signed-in users manage client_orders" on public.client_orders;
+create policy "signed-in users manage clients" on public.clients for all to authenticated using (true) with check (true);
+create policy "signed-in users manage client_orders" on public.client_orders for all to authenticated using (true) with check (true);
+grant select, insert, update, delete on table public.clients to authenticated;
+grant select, insert, update, delete on table public.client_orders to authenticated;
+notify pgrst, 'reload schema';`;
+let _cliClients = [], _cliOrders = [], _cliModels = [], _cliPlates = [], _cliSel = null, _cliReady = null, _cliQ = '', _cliCtx = null;
+const _cliUid = () => 'l' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const _cliStage = { idea: ['Idea', '#a78bfa'], plating: ['Plating', '#fbbf24'], sliced: ['Sliced', '#38bdf8'], printing: ['Printing', '#fb923c'], done: ['Done', '#4ade80'] };
+const _cliLines = o => Array.isArray(o.lines) ? o.lines : [];
+const _cliAssigned = l => (l.alloc || []).reduce((s, a) => s + (+a.qty || 0), 0);
+const _cliModel = id => _cliModels.find(m => m.id === id);
+const _cliPlate = id => _cliPlates.find(p => p.id === id);
+// units of a model already promised to orders (optionally ignoring one line)
+const _cliModelUsed = (modelId, exceptLineId) => _cliOrders.reduce((s, o) => s + _cliLines(o).reduce((t, l) => t + (l.id === exceptLineId ? 0 : (l.alloc || []).filter(a => a.model_id === modelId).reduce((u, a) => u + (+a.qty || 0), 0)), 0), 0);
+
+async function loadClients() {
+  const [c, o, m, p] = await Promise.all([
+    db.from('clients').select('*').order('name', { ascending: true }),
+    db.from('client_orders').select('*').order('created_at', { ascending: false }),
+    db.from('print_models').select('*'), db.from('print_plates').select('*'),
+    _ensureInventoryData().catch(() => {}),
+  ]);
+  _cliReady = !(c.error || o.error);
+  _cliClients = c.data || []; _cliOrders = o.data || []; _cliModels = m.data || []; _cliPlates = p.data || [];
+  if (_cliSel && !_cliClients.some(x => x.id === _cliSel)) _cliSel = null;
+  if (!_cliSel && _cliClients.length) _cliSel = _cliClients[0].id;
+  _cliRender();
+}
+function cliCopySql() { navigator.clipboard?.writeText(_CLI_SQL).then(() => toast('SQL copied — paste it into the Supabase SQL Editor and run it', 'success'), () => toast('Could not copy', 'error')); }
+
+function _cliOpenStats(clientId) {
+  const open = _cliOrders.filter(o => o.client_id === clientId && o.status !== 'fulfilled');
+  let need = 0, got = 0;
+  open.forEach(o => _cliLines(o).forEach(l => { need++; if (_cliLineReady(l)) got++; }));
+  return { orders: open.length, need, got };
+}
+function _cliRender() {
+  const side = document.getElementById('cli-list'), main = document.getElementById('cli-main');
+  if (!side || !main) return;
+  if (_cliReady === false) {
+    side.innerHTML = '';
+    main.innerHTML = `<div class="chart-card"><h3>👥 Clients need a table first</h3><p class="calc-hint" style="margin:.6rem 0 1rem">Run this once in the Supabase SQL Editor, then refresh the page.</p><button type="button" class="btn btn-green" onclick="cliCopySql()">Copy the SQL</button></div>`;
+    return;
+  }
+  const q = _cliQ.toLowerCase().trim();
+  const list = _cliClients.filter(c => !q || c.name.toLowerCase().includes(q));
+  side.innerHTML = list.length ? list.map(c => {
+    const s = _cliOpenStats(c.id);
+    return `<div class="cli-item${c.id === _cliSel ? ' on' : ''}" onclick="cliSelect('${_invJs(c.id)}')"><strong>${_ovEsc(c.name)}</strong>
+      <span>${s.orders ? `${s.orders} open order${s.orders === 1 ? '' : 's'} · ${s.got}/${s.need} ready` : 'nothing open'}</span></div>`;
+  }).join('') : `<div class="calc-hint" style="padding:.6rem">${_cliClients.length ? 'No match.' : 'No clients yet — add your first one.'}</div>`;
+  const c = _cliClients.find(x => x.id === _cliSel);
+  if (!c) { main.innerHTML = `<div class="chart-card"><div class="calc-hint">Add a client on the left to start documenting what they buy.</div></div>`; return; }
+  const orders = _cliOrders.filter(o => o.client_id === c.id);
+  const open = orders.filter(o => o.status !== 'fulfilled'), done = orders.filter(o => o.status === 'fulfilled');
+  const total = list => list.reduce((s, o) => s + _cliLines(o).reduce((t, l) => t + (+l.qty || 0) * (+l.price || 0), 0), 0);
+  main.innerHTML = `<div class="chart-card cli-head">
+      <div><h2 style="margin:0">${_ovEsc(c.name)}</h2>${c.notes ? `<div class="calc-hint" style="margin-top:.3rem;white-space:pre-wrap">${_ovEsc(c.notes)}</div>` : ''}
+        <div class="calc-hint" style="margin-top:.4rem">${orders.length} order${orders.length === 1 ? '' : 's'} · ${done.length} fulfilled · sold ${_calcR(total(done))}${open.length ? ` · open ${_calcR(total(open))}` : ''}</div></div>
+      <div class="cli-head-act"><button type="button" class="btn btn-sm btn-green" onclick="cliOrderOpen()">＋ New order</button>
+        <button type="button" class="btn btn-sm btn-outline" onclick="cliClientOpen('${_invJs(c.id)}')">✏️ Edit</button>
+        <button type="button" class="row-icon-btn del" title="Delete client" onclick="cliClientDelete('${_invJs(c.id)}')">🗑</button></div></div>
+    ${open.map(o => _cliOrderHtml(o, false)).join('')}
+    ${!open.length ? `<div class="chart-card"><div class="calc-hint">No open orders. Use “＋ New order” to record what ${_ovEsc(c.name)} needs.</div></div>` : ''}
+    ${done.length ? `<details class="chart-card calc-card calc-fold"><summary><h3>✅ Fulfilled <span class="calc-hint">${done.length}</span></h3></summary><div style="margin-top:.8rem">${done.map(o => _cliOrderHtml(o, true)).join('')}</div></details>` : ''}`;
+}
+function _cliOrderHtml(o, fulfilled) {
+  const lines = _cliLines(o);
+  const value = lines.reduce((s, l) => s + (+l.qty || 0) * (+l.price || 0), 0);
+  const need = lines.length, got = lines.filter(_cliLineReady).length;
+  const rows = lines.map(l => {
+    const a = _cliAssigned(l), q = +l.qty || 0, ok = _cliLineReady(l);
+    const sub = a ? `${a}/${q} assigned` : (l.variant_id ? `${_cliStock(l.variant_id)} in stock` : 'nothing assigned yet');
+    const chips = (l.alloc || []).map((al, i) => {
+      const m = _cliModel(al.model_id), pl = m && _cliPlate(m.plate_id), st = m ? _cliStage[_cliStageOf(m)] : ['—', '#94a3b8'];
+      return `<span class="cli-chip" title="${_ovEsc(m ? m.name : 'Model removed')}"><i style="background:${st[1]}"></i>${al.qty} × ${_ovEsc(m ? m.name : 'removed model')} <em>${_ovEsc(pl ? (pl.name || 'Plate') + ' · ' : '')}${_ovEsc(st[0])}</em>
+        ${fulfilled ? '' : `<button type="button" onclick="cliUnassign('${_invJs(o.id)}','${_invJs(l.id)}',${i})" title="Take this off the order">✕</button>`}</span>`;
+    }).join('');
+    return `<div class="cli-line"><div class="cli-line-main"><label class="cli-tick${ok ? ' ready' : ''}" title="Tick when this item is printed / ready"><input type="checkbox" ${ok ? 'checked' : ''} ${fulfilled ? 'disabled' : ''} onchange="cliToggleReady('${_invJs(o.id)}','${_invJs(l.id)}')"><strong>${q} × ${_ovEsc(l.name)}</strong></label><span class="cli-need${ok ? ' ok' : ''}">${ok ? '✓ ready' : _ovEsc(sub)}${l.price ? ` · ${_calcR(l.price)} each` : ''}</span></div>
+      <div class="cli-chips">${chips}${fulfilled ? '' : `<button type="button" class="btn btn-sm btn-outline" onclick="cliAssignOpen('${_invJs(o.id)}','${_invJs(l.id)}')">${a >= q ? '＋ More' : '＋ Assign a model'}</button>
+        <button type="button" class="row-icon-btn del" title="Remove this item" onclick="cliLineRemove('${_invJs(o.id)}','${_invJs(l.id)}')">✕</button>`}</div></div>`;
+  }).join('');
+  return `<div class="chart-card cli-order${fulfilled ? ' done' : ''}"><div class="cli-order-h">
+      <div><strong>${_ovEsc(o.title)}</strong> <span class="calc-hint">${_ovEsc(new Date(o.created_at).toLocaleDateString())}${o.due_date ? ` · due ${_ovEsc(o.due_date)}` : ''}${fulfilled && o.fulfilled_at ? ` · fulfilled ${_ovEsc(new Date(o.fulfilled_at).toLocaleDateString())}` : ''}${value ? ` · ${_calcR(value)}` : ''}</span>
+        ${!fulfilled && need ? `<span class="cli-prog${got >= need ? ' ok' : ''}">${got}/${need} ready</span>` : ''}</div>
+      <div class="cli-head-act">${fulfilled ? '' : `<button type="button" class="btn btn-sm btn-outline" onclick="cliLineOpen('${_invJs(o.id)}')">＋ Add item</button>
+        <button type="button" class="btn btn-sm btn-green" onclick="cliFulfil('${_invJs(o.id)}')">✓ Fulfil order</button>`}
+        <button type="button" class="row-icon-btn del" title="Delete order" onclick="cliOrderDelete('${_invJs(o.id)}')">🗑</button></div></div>
+    ${o.notes ? `<div class="calc-hint" style="margin-bottom:.4rem;white-space:pre-wrap">${_ovEsc(o.notes)}</div>` : ''}
+    ${rows || '<div class="calc-hint">No items yet — “＋ Add item”.</div>'}</div>`;
+}
+function cliSelect(id) { _cliSel = id; _cliRender(); }
+
+// ── modal helper ──
+function _cliModal(title, body, actions) {
+  document.getElementById('cl-title').textContent = title;
+  document.getElementById('cl-body').innerHTML = body;
+  document.getElementById('cl-actions').innerHTML = actions;
+  document.getElementById('modal-cli').classList.add('open');
+}
+function closeCliModal() { document.getElementById('modal-cli').classList.remove('open'); _cliCtx = null; }
+
+// ── clients ──
+function cliClientOpen(id) {
+  const c = id ? _cliClients.find(x => x.id === id) : null;
+  _cliCtx = { clientId: id || null };
+  _cliModal(c ? '✏️ Edit client' : '＋ New client',
+    `<div class="form-group"><label>Name</label><input id="cl-name" type="text" class="calc-in" value="${_ovEsc(c ? c.name : '')}" placeholder="e.g. Takealot, Amy Scales, Petshop…" autocomplete="off" onkeydown="if(event.key==='Enter')cliClientSave()"></div>
+     <div class="form-group"><label>Notes <span class="calc-hint">contact, delivery details… optional</span></label><textarea id="cl-notes" class="calc-in" rows="3">${_ovEsc(c ? c.notes || '' : '')}</textarea></div>`,
+    `<button type="button" class="btn btn-outline" onclick="closeCliModal()">Cancel</button><button type="button" class="btn btn-green" onclick="cliClientSave()">✓ Save</button>`);
+  setTimeout(() => document.getElementById('cl-name')?.focus(), 40);
+}
+async function cliClientSave() {
+  const name = (document.getElementById('cl-name')?.value || '').trim(), notes = (document.getElementById('cl-notes')?.value || '').trim() || null;
+  if (!name) { toast('Give the client a name', 'error'); return; }
+  const id = _cliCtx?.clientId;
+  if (id) {
+    const { data, error } = await db.from('clients').update({ name, notes }).eq('id', id).select();
+    if (error || !data?.length) { toast('Could not save: ' + (error ? error.message : 'nothing changed'), 'error'); return; }
+    Object.assign(_cliClients.find(x => x.id === id), { name, notes });
+  } else {
+    const { data, error } = await db.from('clients').insert([{ name, notes }]).select().single();
+    if (error) { toast('Could not add the client: ' + error.message, 'error'); return; }
+    _cliClients.push(data); _cliSel = data.id;
+  }
+  _cliClients.sort((a, b) => a.name.localeCompare(b.name));
+  closeCliModal(); _cliRender();
+}
+async function cliClientDelete(id) {
+  const c = _cliClients.find(x => x.id === id); if (!c) return;
+  const n = _cliOrders.filter(o => o.client_id === id).length;
+  if (!(await confirmDialog(`Delete “${c.name}”${n ? ` and its ${n} order${n === 1 ? '' : 's'}` : ''}? This can’t be undone.`))) return;
+  const { error } = await db.from('clients').delete().eq('id', id);
+  if (error) { toast('Could not delete: ' + error.message, 'error'); return; }
+  _cliClients = _cliClients.filter(x => x.id !== id); _cliOrders = _cliOrders.filter(o => o.client_id !== id);
+  _cliSel = _cliClients[0]?.id || null; _cliRender();
+}
+
+// ── orders ──
+function cliOrderOpen() {
+  const c = _cliClients.find(x => x.id === _cliSel); if (!c) return;
+  _cliCtx = {};
+  _cliModal(`＋ New order for ${c.name}`,
+    `<div class="form-group"><label>Order name</label><input id="cl-otitle" type="text" class="calc-in" value="Order — ${_ovEsc(new Date().toLocaleDateString())}" autocomplete="off" onkeydown="if(event.key==='Enter')cliOrderSave()"></div>
+     <div class="calc-grid2"><div class="form-group"><label>Due date <span class="calc-hint">optional</span></label><input id="cl-odue" type="date" class="calc-in"></div></div>
+     <div class="form-group"><label>Notes <span class="calc-hint">optional</span></label><textarea id="cl-onotes" class="calc-in" rows="2"></textarea></div>`,
+    `<button type="button" class="btn btn-outline" onclick="closeCliModal()">Cancel</button><button type="button" class="btn btn-green" onclick="cliOrderSave()">✓ Create order</button>`);
+  setTimeout(() => { const t = document.getElementById('cl-otitle'); t?.focus(); t?.select(); }, 40);
+}
+async function cliOrderSave() {
+  const title = (document.getElementById('cl-otitle')?.value || '').trim() || 'Order';
+  const due = document.getElementById('cl-odue')?.value || null, notes = (document.getElementById('cl-onotes')?.value || '').trim() || null;
+  const { data, error } = await db.from('client_orders').insert([{ client_id: _cliSel, title, due_date: due, notes, lines: [] }]).select().single();
+  if (error) { toast('Could not create the order: ' + error.message, 'error'); return; }
+  _cliOrders.unshift(data); closeCliModal(); _cliRender(); cliLineOpen(data.id);
+}
+async function cliOrderDelete(id) {
+  const o = _cliOrders.find(x => x.id === id); if (!o) return;
+  if (!(await confirmDialog(`Delete “${o.title}”?${o.status === 'fulfilled' ? ' Stock that was taken off for it is not put back.' : ''}`))) return;
+  const { error } = await db.from('client_orders').delete().eq('id', id);
+  if (error) { toast('Could not delete: ' + error.message, 'error'); return; }
+  _cliOrders = _cliOrders.filter(x => x.id !== id); _cliRender();
+}
+async function _cliSaveLines(o) {
+  const { data, error } = await db.from('client_orders').update({ lines: o.lines }).eq('id', o.id).select();
+  if (error || !data?.length) { toast('Could not save: ' + (error ? error.message : 'nothing changed — check table permissions'), 'error'); return false; }
+  return true;
+}
+
+// ── items (lines) ──
+// An item can come three ways, and they can sit side by side on one order:
+//   📦 from inventory (in stock, or print more) · 💡 a new idea that still has to be sliced and printed · 🖨 a model that already exists on the Print Board (idea, on a plate, or done)
+const _cliStageOf = m => { const p = m && _cliPlate(m.plate_id); return p ? (_cliStage[p.stage] ? p.stage : 'idea') : 'idea'; };
+const _cliStock = v => typeof _stkQty === 'function' ? _stkQty(v) : 0;
+// "Ready" = ticked by hand, otherwise worked out: everything assigned sits on a Done plate, or the inventory item is in stock
+function _cliLineAuto(l) {
+  const q = +l.qty || 0, al = l.alloc || [];
+  if (al.length) return _cliAssigned(l) >= q && al.every(a => { const m = _cliModel(a.model_id); return m && _cliStageOf(m) === 'done'; });
+  if (l.variant_id) return _cliStock(l.variant_id) >= q;
+  return false;
+}
+const _cliLineReady = l => l.ready !== undefined && l.ready !== null ? !!l.ready : _cliLineAuto(l);
+async function cliToggleReady(orderId, lineId) {
+  const o = _cliOrders.find(x => x.id === orderId), l = o && _cliLines(o).find(x => x.id === lineId); if (!l) return;
+  const before = l.ready; l.ready = !_cliLineReady(l);
+  if (!(await _cliSaveLines(o))) { l.ready = before; return; }
+  _cliRender();
+}
+
+function cliLineOpen(orderId, tab) {
+  _cliCtx = { orderId, tab: tab || 'done', variant: null, model: null, print: false };
+  _cliLineRender();
+}
+function _cliLineRender() {
+  const t = _cliCtx.tab;
+  const tabBtn = (k, label) => `<button type="button" class="cli-tab${t === k ? ' on' : ''}" onclick="_cliLineTab('${k}')">${label}</button>`;
+  const common = `<div class="calc-grid2"><div class="form-group"><label>Quantity needed</label><input id="cl-iqty" type="number" min="1" step="1" value="${_ovEsc(_cliCtx.qty || 1)}" class="calc-in" oninput="_cliCtx.qty=this.value"></div>
+       <div class="form-group"><label>Price each <span class="calc-hint">optional</span></label><input id="cl-iprice" type="number" min="0" step="0.01" class="calc-in" value="${_ovEsc(_cliCtx.price ?? '')}" oninput="_cliCtx.price=this.value"></div></div>`;
+  let body = '';
+  if (t === 'inv') body = `<div class="form-group"><label>Inventory item <span class="calc-hint">search — or just type a name</span></label>
+       <input id="cl-iname" type="text" class="calc-in" value="${_ovEsc(_cliCtx.name || '')}" placeholder="e.g. Clownfish keyring" autocomplete="off" oninput="_cliCtx.name=this.value;_cliInvList(true)"></div>
+     <div id="cl-ilist" class="mc-list"></div><div id="cl-istock"></div>${common}
+     <label class="cli-check"><input type="checkbox" id="cl-iprint" ${_cliCtx.print ? 'checked' : ''} onchange="_cliCtx.print=this.checked"> Not enough in stock — <b>add it to the Print Board</b> as an idea to slice and print</label>`;
+  else if (t === 'idea') body = `<div class="form-group"><label>New item to make <span class="calc-hint">goes on the Print Board as an idea, ready to slice and print</span></label>
+       <input id="cl-iname" type="text" class="calc-in" value="${_ovEsc(_cliCtx.name || '')}" placeholder="e.g. Custom pangolin ×2" autocomplete="off" oninput="_cliCtx.name=this.value" onkeydown="if(event.key==='Enter')cliLineSave()"></div>${common}`;
+  else if (t === 'done') body = `<div class="form-group"><label>Printed plates <span class="calc-hint">everything finished on the Print Board — add a model, or a whole plate at once</span></label>
+       <div class="sx-box"><input id="cl-dq" type="text" class="calc-in" placeholder="Search plates or models…" autocomplete="off" oninput="_cliDoneList()"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div></div>
+     <div id="cl-dlist" class="mc-list" style="max-height:400px"></div>`;
+  else body = `<div class="form-group"><label>A model that’s already on the Print Board <span class="calc-hint">an idea, on a plate, or finished</span></label>
+       <div class="sx-box"><input id="cl-iname" type="text" class="calc-in" placeholder="Search models…" autocomplete="off" oninput="_cliModelList()"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div></div>
+     <div id="cl-ilist" class="mc-list" style="max-height:260px"></div><div id="cl-istock"></div>${common}`;
+  _cliModal('＋ Add an item', `<div class="cli-tabs">${tabBtn('done', '✅ Printed (Done)')}${tabBtn('inv', '📦 From inventory')}${tabBtn('idea', '💡 New idea to print')}${tabBtn('model', '🖨 Any model')}</div>${body}`,
+    t === 'done' ? `<button type="button" class="btn btn-outline" onclick="closeCliModal()">Done</button>`
+      : `<button type="button" class="btn btn-outline" onclick="closeCliModal()">Cancel</button><button type="button" class="btn btn-green" onclick="cliLineSave()">✓ Add to order</button>`);
+  if (t === 'inv') _cliInvList(false); else if (t === 'model') _cliModelList(); else if (t === 'done') _cliDoneList();
+  _cliPickedNote();
+  setTimeout(() => document.getElementById('cl-iname')?.focus(), 40);
+}
+// ✅ Printed: every Done plate with its models — add one model, or the whole plate, to this order
+function _cliDoneList() {
+  const box = document.getElementById('cl-dlist'); if (!box) return;
+  const tokens = (document.getElementById('cl-dq')?.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const plates = _cliPlates.filter(p => p.stage === 'done').sort((a, b) => String(b.completed_at || b.created_at).localeCompare(String(a.completed_at || a.created_at)))
+    .map(p => ({ p, models: _cliModels.filter(m => m.plate_id === p.id) }))
+    .filter(x => x.models.length && (!tokens.length || tokens.every(t => `${x.p.name || ''} ${x.models.map(m => m.name).join(' ')}`.toLowerCase().includes(t))));
+  box.innerHTML = plates.length ? plates.slice(0, 40).map(({ p, models }) => {
+    const rows = models.map(m => {
+      const made = +m.qty_needed || 1, free = Math.max(0, made - _cliModelUsed(m.id, null));
+      return `<div class="cli-pick"><div class="cli-pick-main"><strong>${_ovEsc(m.name)}</strong><span>${made} printed · <b>${free} free</b></span></div>
+        ${free ? `<input type="number" min="1" max="${free}" value="${free}" id="cl-dq-${_ovEsc(m.id)}" class="calc-in cli-pq"><button type="button" class="btn btn-sm btn-green" onclick="cliDoneAdd('${_invJs(m.id)}')">＋ Add</button>` : '<span class="calc-hint">all promised</span>'}</div>`;
+    }).join('');
+    const anyFree = models.some(m => (+m.qty_needed || 1) > _cliModelUsed(m.id, null));
+    return `<div class="cli-plate"><div class="cli-plate-h"><strong>${_ovEsc(p.name || 'Plate')}</strong><span class="calc-hint">${p.completed_at ? _ovEsc(new Date(p.completed_at).toLocaleDateString()) : ''}</span>
+      ${anyFree && models.length > 1 ? `<button type="button" class="btn btn-sm btn-outline" onclick="cliDoneAddPlate('${_invJs(p.id)}')">＋ Add the whole plate</button>` : ''}</div>${rows}</div>`;
+  }).join('') : '<div class="calc-hint" style="padding:.5rem 0">No finished plates match.</div>';
+}
+function _cliDoneLine(m, qty) { return { id: _cliUid(), name: m.name, qty, price: null, variant_id: m.inventory_variant_id || null, alloc: [{ model_id: m.id, qty }] }; }
+async function cliDoneAdd(modelId) {
+  const o = _cliOrders.find(x => x.id === _cliCtx?.orderId), m = _cliModel(modelId); if (!o || !m) return;
+  const free = Math.max(0, (+m.qty_needed || 1) - _cliModelUsed(modelId, null)), q = parseInt(document.getElementById('cl-dq-' + modelId)?.value, 10);
+  if (!(q > 0) || q > free) { toast(`Enter 1–${free}`, 'error'); return; }
+  const before = o.lines; o.lines = [..._cliLines(o), _cliDoneLine(m, q)];
+  if (!(await _cliSaveLines(o))) { o.lines = before; return; }
+  toast(`Added ${q} × ${m.name}`, 'success'); _cliRender(); _cliDoneList();
+}
+async function cliDoneAddPlate(plateId) {
+  const o = _cliOrders.find(x => x.id === _cliCtx?.orderId); if (!o) return;
+  const add = _cliModels.filter(m => m.plate_id === plateId).map(m => [m, Math.max(0, (+m.qty_needed || 1) - _cliModelUsed(m.id, null))]).filter(([, f]) => f > 0);
+  if (!add.length) return;
+  const before = o.lines; o.lines = [..._cliLines(o), ...add.map(([m, f]) => _cliDoneLine(m, f))];
+  if (!(await _cliSaveLines(o))) { o.lines = before; return; }
+  toast(`Added ${add.length} item${add.length === 1 ? '' : 's'} to the order`, 'success'); _cliRender(); _cliDoneList();
+}
+function _cliLineTab(k) { const c = _cliCtx; _cliCtx = { orderId: c.orderId, tab: k, variant: null, model: null, print: false, qty: c.qty, price: c.price }; _cliLineRender(); }
+function _cliPickedNote() {
+  const box = document.getElementById('cl-istock'); if (!box) return;
+  const c = _cliCtx;
+  box.innerHTML = c.variant ? `<div class="calc-hint" style="margin:.3rem 0 .6rem">✓ ${_ovEsc(c.variant.item_name || '')} — <b>${_cliStock(c.variant.variant_id)} in stock</b></div>`
+    : c.model ? `<div class="calc-hint" style="margin:.3rem 0 .6rem">✓ ${_ovEsc(c.model.name)} — ${_ovEsc(_cliStage[_cliStageOf(c.model)][0])}</div>` : '';
+}
+function _cliInvList(typing) {
+  if (typing) { _cliCtx.variant = null; _cliPickedNote(); }
+  const box = document.getElementById('cl-ilist'); if (!box) return;
+  const tokens = (document.getElementById('cl-iname')?.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = tokens.length ? _invItems.filter(r => { const h = _pmInvHay(r); return tokens.every(t => h.includes(t)); }).slice(0, 25) : [];
+  box.innerHTML = rows.map(r => `<div class="mc-prod" onclick="_cliPickInv('${_invJs(r.variant_id)}')"><strong>${_ovEsc(r.item_name || '')}${r.variant_name ? ` <em>${_ovEsc(r.variant_name)}</em>` : ''}</strong>
+      <span>${_ovEsc(_pmCatOf(r))} · ${_cliStock(r.variant_id)} in stock · price ${r.default_price != null && r.default_price !== '' ? _calcR(r.default_price) : '—'}</span></div>`).join('');
+}
+function _cliPickInv(variantId) {
+  const r = _invItems.find(x => x.variant_id === variantId); if (!r) return;
+  _cliCtx.variant = r; _cliCtx.name = `${r.item_name || ''}${r.variant_name ? ' — ' + r.variant_name : ''}`;
+  document.getElementById('cl-iname').value = _cliCtx.name;
+  if (r.default_price != null && r.default_price !== '') { _cliCtx.price = r.default_price; document.getElementById('cl-iprice').value = r.default_price; }
+  document.getElementById('cl-ilist').innerHTML = '';
+  _cliPickedNote();
+  const q = +document.getElementById('cl-iqty')?.value || 1, pr = document.getElementById('cl-iprint');
+  if (pr && _cliStock(variantId) < q) { pr.checked = true; _cliCtx.print = true; }
+  document.getElementById('cl-iqty')?.focus();
+}
+function _cliModelList() {
+  const box = document.getElementById('cl-ilist'); if (!box) return;
+  const tokens = (document.getElementById('cl-iname')?.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = _cliModels.filter(m => !tokens.length || tokens.every(t => String(m.name || '').toLowerCase().includes(t))).slice(0, 40);
+  box.innerHTML = rows.length ? rows.map(m => {
+    const st = _cliStage[_cliStageOf(m)], free = Math.max(0, (+m.qty_needed || 1) - _cliModelUsed(m.id, null)), pl = _cliPlate(m.plate_id);
+    return `<div class="mc-prod" onclick="_cliPickModel('${_invJs(m.id)}')"><strong>${_ovEsc(m.name)}</strong><span><i class="cli-dot" style="background:${st[1]}"></i>${_ovEsc(st[0])}${pl ? ' · ' + _ovEsc(pl.name || 'Plate') : ''} · ${+m.qty_needed || 1} made · ${free} free</span></div>`;
+  }).join('') : '<div class="calc-hint" style="padding:.4rem 0">No models yet — use “💡 New idea to print”.</div>';
+}
+function _cliPickModel(id) {
+  const m = _cliModel(id); if (!m) return;
+  const free = Math.max(0, (+m.qty_needed || 1) - _cliModelUsed(id, null));
+  _cliCtx.model = m; _cliCtx.name = m.name; _cliCtx.qty = Math.max(1, free);
+  document.getElementById('cl-iname').value = m.name; document.getElementById('cl-iqty').value = _cliCtx.qty;
+  document.getElementById('cl-ilist').innerHTML = '';
+  _cliPickedNote();
+}
+async function cliLineSave() {
+  const c = _cliCtx, o = _cliOrders.find(x => x.id === c?.orderId); if (!o) return;
+  const name = (document.getElementById('cl-iname')?.value || '').trim(), qty = parseInt(document.getElementById('cl-iqty')?.value, 10);
+  const price = document.getElementById('cl-iprice')?.value;
+  if (!name) { toast(c.tab === 'model' ? 'Pick a model' : 'Which item?', 'error'); return; }
+  if (!(qty > 0)) { toast('Enter how many are needed', 'error'); return; }
+  const line = { id: _cliUid(), name, qty, price: price === '' || price == null ? null : +price, variant_id: null, alloc: [] };
+  if (c.tab === 'model') {
+    if (!c.model) { toast('Pick a model from the list', 'error'); return; }
+    const free = Math.max(0, (+c.model.qty_needed || 1) - _cliModelUsed(c.model.id, null));
+    if (qty > free) { toast(`Only ${free} of that model ${free === 1 ? 'is' : 'are'} free`, 'error'); return; }
+    line.alloc = [{ model_id: c.model.id, qty }]; line.variant_id = c.model.inventory_variant_id || null;
+  } else {
+    if (c.tab === 'inv' && c.variant) line.variant_id = c.variant.variant_id;
+    if (c.tab === 'idea' || (c.tab === 'inv' && document.getElementById('cl-iprint')?.checked)) {
+      // an idea on the Print Board for the units to make
+      const need = c.tab === 'inv' && c.variant ? Math.max(0, qty - _cliStock(c.variant.variant_id)) || qty : qty;
+      const row = { name, qty_needed: need };
+      if (c.tab === 'inv' && c.variant) { row.inventory_variant_id = c.variant.variant_id; if (c.variant.loyverse_id) row.inventory_loyverse_id = c.variant.loyverse_id; }
+      let r = await db.from('print_models').insert([row]).select().single();
+      for (const col of ['inventory_variant_id', 'inventory_loyverse_id']) if (r.error && r.error.message.includes(col)) { delete row[col]; r = await db.from('print_models').insert([row]).select().single(); }
+      if (r.error) { toast('Could not add the idea to the Print Board: ' + r.error.message, 'error'); return; }
+      _cliModels.unshift(r.data);
+      line.alloc = [{ model_id: r.data.id, qty: need }];
+    }
+  }
+  o.lines = [..._cliLines(o), line];
+  if (!(await _cliSaveLines(o))) { o.lines.pop(); return; }
+  closeCliModal(); _cliRender();
+  if (line.alloc.length && c.tab !== 'model') toast('Added — the idea is on the Print Board', 'success');
+}
+async function cliLineRemove(orderId, lineId) {
+  const o = _cliOrders.find(x => x.id === orderId), l = o && _cliLines(o).find(x => x.id === lineId); if (!l) return;
+  if (!(await confirmDialog(`Remove “${l.name}” from this order?`))) return;
+  const before = o.lines; o.lines = before.filter(x => x.id !== lineId);
+  if (!(await _cliSaveLines(o))) { o.lines = before; return; }
+  _cliRender();
+}
+
+// ── assign models from plates to a line ──
+function cliAssignOpen(orderId, lineId) {
+  const o = _cliOrders.find(x => x.id === orderId), l = o && _cliLines(o).find(x => x.id === lineId); if (!l) return;
+  _cliCtx = { orderId, lineId };
+  _cliModal(`📌 Assign “${l.name}”`,
+    `<div class="calc-hint" id="cl-need" style="margin-bottom:.6rem"></div>
+     <div class="sx-box" style="margin-bottom:.6rem"><input id="cl-aq" type="text" class="calc-in" placeholder="Search models on plates…" autocomplete="off" oninput="_cliAssignList()"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div>
+     <div id="cl-alist" class="mc-list" style="max-height:340px"></div>`,
+    `<button type="button" class="btn btn-outline" onclick="closeCliModal()">Close</button>`);
+  _cliAssignList();
+  setTimeout(() => document.getElementById('cl-aq')?.focus(), 40);
+}
+function _cliAssignList() {
+  const o = _cliOrders.find(x => x.id === _cliCtx?.orderId), l = o && _cliLines(o).find(x => x.id === _cliCtx.lineId), box = document.getElementById('cl-alist'); if (!l || !box) return;
+  const left = Math.max(0, (+l.qty || 0) - _cliAssigned(l));
+  const nd = document.getElementById('cl-need'); if (nd) nd.textContent = left ? `${left} still to assign (${_cliAssigned(l)} of ${l.qty} done)` : `Fully assigned (${l.qty}) — you can still add more.`;
+  const tokens = (document.getElementById('cl-aq')?.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const words = l.name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length > 2);
+  const score = m => (l.variant_id && m.inventory_variant_id === l.variant_id ? 100 : 0) + words.filter(w => String(m.name || '').toLowerCase().includes(w)).length;
+  let models = _cliModels.slice();
+  if (tokens.length) models = models.filter(m => tokens.every(t => `${m.name} ${(_cliPlate(m.plate_id) || {}).name || ''}`.toLowerCase().includes(t)));
+  models.sort((a, b) => score(b) - score(a) || String(a.name).localeCompare(b.name));
+  box.innerHTML = models.length ? models.slice(0, 60).map(m => {
+    const pl = _cliPlate(m.plate_id), st = _cliStage[_cliStageOf(m)];
+    const made = +m.qty_needed || 1, used = _cliModelUsed(m.id, null), free = Math.max(0, made - used), match = score(m) > 0;
+    return `<div class="cli-pick${match ? ' match' : ''}"><div class="cli-pick-main"><strong>${_ovEsc(m.name)}</strong>
+        <span><i style="background:${st[1]}"></i>${_ovEsc(st[0])}${pl ? ' · ' + _ovEsc(pl.name || 'Plate') : ''} · ${made} ${pl ? 'on the plate' : 'to make'} · <b>${free} free</b></span></div>
+      ${free ? `<input type="number" min="1" max="${free}" value="${Math.min(free, left || free)}" id="cl-pq-${_ovEsc(m.id)}" class="calc-in cli-pq"><button type="button" class="btn btn-sm btn-green" onclick="cliAssign('${_invJs(m.id)}')">Assign</button>` : '<span class="calc-hint">all promised</span>'}</div>`;
+  }).join('') : `<div class="calc-hint" style="padding:.5rem 0">${tokens.length ? 'No model matches.' : 'No models on the Print Board yet.'}</div>`;
+}
+async function cliAssign(modelId) {
+  const o = _cliOrders.find(x => x.id === _cliCtx?.orderId), l = o && _cliLines(o).find(x => x.id === _cliCtx.lineId), m = _cliModel(modelId); if (!l || !m) return;
+  const free = Math.max(0, (+m.qty_needed || 1) - _cliModelUsed(modelId, null));
+  const q = parseInt(document.getElementById('cl-pq-' + modelId)?.value, 10);
+  if (!(q > 0) || q > free) { toast(`Enter 1–${free}`, 'error'); return; }
+  const before = l.alloc || [];
+  const ex = before.find(a => a.model_id === modelId);
+  l.alloc = ex ? before.map(a => a.model_id === modelId ? { ...a, qty: (+a.qty || 0) + q } : a) : [...before, { model_id: modelId, qty: q }];
+  if (!(await _cliSaveLines(o))) { l.alloc = before; return; }
+  _cliRender(); _cliAssignList();
+}
+async function cliUnassign(orderId, lineId, idx) {
+  const o = _cliOrders.find(x => x.id === orderId), l = o && _cliLines(o).find(x => x.id === lineId); if (!l) return;
+  const before = l.alloc || []; l.alloc = before.filter((a, i) => i !== idx);
+  if (!(await _cliSaveLines(o))) { l.alloc = before; return; }
+  _cliRender();
+}
+
+// ── fulfil ──
+async function cliFulfil(orderId) {
+  const o = _cliOrders.find(x => x.id === orderId), c = o && _cliClients.find(x => x.id === o.client_id); if (!o) return;
+  const lines = _cliLines(o);
+  if (!lines.length) { toast('Add the items first', 'info'); return; }
+  const short = lines.filter(l => !_cliLineReady(l));
+  const notDone = [];
+  const taken = lines.filter(l => l.variant_id);
+  const msg = [`Fulfil “${o.title}” for ${c ? c.name : 'the client'}?`,
+    taken.length ? `\n${taken.length} inventory item${taken.length === 1 ? '' : 's'} will come off stock (${taken.map(l => `${l.qty} × ${l.name}`).join(', ')}).` : '\nNo items are linked to inventory, so stock is not changed.',
+    short.length ? `\nNot ticked as ready yet: ${short.map(l => l.name).join(', ')}.` : '',
+    notDone.length ? `\nSome assigned units are on plates that aren’t Done yet.` : ''].join('');
+  if (!(await confirmDialog(msg, { ok: 'Fulfil order' }))) return;
+  const { data, error } = await db.from('client_orders').update({ status: 'fulfilled', fulfilled_at: new Date().toISOString() }).eq('id', o.id).select();
+  if (error || !data?.length) { toast('Could not fulfil: ' + (error ? error.message : 'nothing changed'), 'error'); return; }
+  Object.assign(o, data[0]);
+  for (const l of taken) {
+    const inv = _invItems.find(r => r.variant_id === l.variant_id); if (!inv) continue;
+    await adjustStock(inv.variant_id, inv.item_name || l.name, inv.variant_name || '', -(+l.qty || 0), 'client_order', `${c ? c.name : 'Client'} — ${o.title}`);
+  }
+  _cliRender();
+  toast(`“${o.title}” fulfilled${taken.length ? ' — stock updated' : ''}`, 'success');
+}
+
+
+// ── From the Print Board: assign a model (idea / on a plate / finished) to a client order ──
+async function modelOrderOpen(modelId) {
+  const m = _pipeModels.find(x => x.id === modelId); if (!m) return;
+  const [c, o] = await Promise.all([db.from('clients').select('*').order('name', { ascending: true }), db.from('client_orders').select('*').order('created_at', { ascending: false })]);
+  if (c.error || o.error) { toast('Clients aren’t set up yet — open the Clients page and run its SQL first', 'error'); return; }
+  _cliClients = c.data || []; _cliOrders = o.data || []; _cliReady = true; _cliModels = _pipeModels; _cliPlates = _pipePlates;
+  _cliCtx = { modelId };
+  const made = +m.qty_needed || 1, free = Math.max(0, made - _cliModelUsed(m.id, null));
+  const already = _cliOrders.flatMap(od => _cliLines(od).filter(l => (l.alloc || []).some(a => a.model_id === m.id)).map(l => {
+    const cl = _cliClients.find(x => x.id === od.client_id);
+    return `<div class="calc-hint">• ${(l.alloc || []).filter(a => a.model_id === m.id).reduce((s, a) => s + (+a.qty || 0), 0)} → <b>${_ovEsc(cl ? cl.name : 'Client')}</b> · ${_ovEsc(od.title)}${od.status === 'fulfilled' ? ' (fulfilled)' : ''}</div>`;
+  })).join('');
+  const open = _cliOrders.filter(od => od.status !== 'fulfilled');
+  const words = String(m.name || '').toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length > 2);
+  const rows = open.map(od => {
+    const cl = _cliClients.find(x => x.id === od.client_id), lines = _cliLines(od);
+    const sc = l => (m.inventory_variant_id && l.variant_id === m.inventory_variant_id ? 100 : 0) + words.filter(w => l.name.toLowerCase().includes(w)).length;
+    const best = lines.slice().sort((a, b) => sc(b) - sc(a))[0], pick = best && sc(best) > 0 ? best.id : '__new';
+    return `<div class="cli-pick"><div class="cli-pick-main"><strong>${_ovEsc(cl ? cl.name : 'Client')}</strong><span>${_ovEsc(od.title)}</span>
+        <select id="mo-l-${_ovEsc(od.id)}" class="calc-in" style="margin-top:.35rem">${lines.map(l => `<option value="${_ovEsc(l.id)}"${l.id === pick ? ' selected' : ''}>${l.qty} × ${_ovEsc(l.name)} (${_cliAssigned(l)}/${l.qty})</option>`).join('')}<option value="__new"${pick === '__new' ? ' selected' : ''}>＋ New item on this order</option></select></div>
+      ${free ? `<input type="number" min="1" max="${free}" value="${Math.min(free, Math.max(1, ...lines.filter(l => l.id === pick).map(l => (+l.qty || 0) - _cliAssigned(l)), 1))}" id="mo-q-${_ovEsc(od.id)}" class="calc-in cli-pq"><button type="button" class="btn btn-sm btn-green" onclick="modelOrderDo('${_invJs(od.id)}')">Assign</button>` : ''}</div>`;
+  }).join('');
+  _cliModal(`📋 Assign “${m.name}” to an order`,
+    `<div class="calc-hint" style="margin-bottom:.6rem">${made} made · <b>${free} free</b> to assign</div>${already}
+     <div style="margin-top:.6rem">${rows || `<div class="calc-hint">No open orders yet — create one on the Clients page first.</div>`}</div>`,
+    `<button type="button" class="btn btn-outline" onclick="closeCliModal()">Close</button>`);
+}
+async function modelOrderDo(orderId) {
+  const m = _pipeModels.find(x => x.id === _cliCtx?.modelId), o = _cliOrders.find(x => x.id === orderId); if (!m || !o) return;
+  const free = Math.max(0, (+m.qty_needed || 1) - _cliModelUsed(m.id, null));
+  const q = parseInt(document.getElementById('mo-q-' + orderId)?.value, 10), pick = document.getElementById('mo-l-' + orderId)?.value;
+  if (!(q > 0) || q > free) { toast(`Enter 1–${free}`, 'error'); return; }
+  const before = JSON.stringify(_cliLines(o));
+  let lines = _cliLines(o).map(l => ({ ...l, alloc: (l.alloc || []).map(a => ({ ...a })) }));
+  const line = lines.find(l => l.id === pick);
+  if (line) { const ex = line.alloc.find(a => a.model_id === m.id); if (ex) ex.qty = (+ex.qty || 0) + q; else line.alloc.push({ model_id: m.id, qty: q }); }
+  else lines.push({ id: _cliUid(), name: m.name, qty: q, price: null, variant_id: m.inventory_variant_id || null, alloc: [{ model_id: m.id, qty: q }] });
+  o.lines = lines;
+  if (!(await _cliSaveLines(o))) { o.lines = JSON.parse(before); return; }
+  toast(`Assigned ${q} × ${m.name}`, 'success');
+  modelOrderOpen(m.id);
+}
 
 // ─────────────────── HELPERS ───────────────────
 const fmt  = v => 'R ' + (v ?? 0).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
@@ -4949,7 +5587,7 @@ const FIL_VARIANT_COLOURS = {
   'Tri':     ['Deep Space','Evergreen Steel','Golden Aurora','Northern Lights','Solar'],
   'Rainbow': ['Ender','King','Matte'],
 };
-const FIL_ROLLS     = ['750g','1kg'];
+const FIL_ROLLS     = ['500g','750g','1kg'];
 
 // Hex lookup for single colours (approximate; DB hex1 takes priority when set)
 const FIL_HEX_MAP = {
@@ -4990,7 +5628,7 @@ const FIL_MULTI_HEX = {
   'Solar':           ['#00CED1','#FF69B4','#F5E642'],
   'Solar Bloom':     ['#00CED1','#FF69B4','#F5E642'],
 };
-const FIL_ROLL_GRAMS = { '750g': 750, '1kg': 1000 };
+const FIL_ROLL_GRAMS = { '500g': 500, '750g': 750, '1kg': 1000 };
 
 function _filSelect(name, options, val, rowId, extraStyle='') {
   const opts = options.map(o => `<option${o===val?' selected':''}>${o}</option>`).join('');
@@ -5037,50 +5675,146 @@ function _filVariantFromColour(colour) {
   return null;
 }
 
-// Colour cell — shows ALL colours grouped by variant as optgroups
-// Selecting a colour auto-fills variant + roll size
+// ── Colour names: any name you like; several colours separated by "/" (e.g. "Black/Gold") ──
+const _filColourParts = c => String(c || '').split(/\s*[\/,+]\s*|\s+&\s+/).map(s => s.trim()).filter(Boolean);
+const _filKnownColours = skipId => [...new Set([...Object.values(FIL_VARIANT_COLOURS).flat(), ...Object.keys(FIL_HEX_MAP), ...(_filamentsCache || []).filter(f => f.id !== skipId).map(f => f.colour1).filter(Boolean)])];
+const _filCssHexCache = new Map();
+function _filCssHex(name) {                       // CSS colour names (teal, navy, coral…) → hex
+  const css = String(name || '').toLowerCase().replace(/[\s-]+/g, '');
+  if (!/^[a-z]+$/.test(css)) return null;
+  if (_filCssHexCache.has(css)) return _filCssHexCache.get(css);
+  let hex = null;
+  try {
+    if (window.CSS && CSS.supports('color', css)) {
+      const ctx = document.createElement('canvas').getContext('2d');
+      ctx.fillStyle = '#010203'; ctx.fillStyle = css;
+      hex = _normHex(ctx.fillStyle);
+    }
+  } catch (_) {}
+  _filCssHexCache.set(css, hex);
+  return hex;
+}
+// Hex for one colour name: your list → your rolls → a CSS colour → the last word that is a colour ("Silk Teal" → teal)
+function _filNameHex(name, skipId) {
+  const n = String(name || '').trim().toLowerCase();
+  if (!n) return null;
+  const k = Object.keys(FIL_HEX_MAP).find(x => x.toLowerCase() === n);
+  if (k) return FIL_HEX_MAP[k];
+  const lib = (_filamentsCache || []).find(f => f.id !== skipId && f.hex1 && (f.colour1 || '').toLowerCase() === n && _filColourParts(f.colour1).length === 1);
+  if (lib) return _normHex(lib.hex1);
+  const css = _filCssHex(n);
+  if (css) return css;
+  const words = n.split(/\s+/);
+  for (let i = words.length - 1; i >= 0 && words.length > 1; i--) {
+    const w = Object.keys(FIL_HEX_MAP).find(x => x.toLowerCase() === words[i]);
+    if (w) return FIL_HEX_MAP[w];
+    const c = _filCssHex(words[i]);
+    if (c) return c;
+  }
+  return null;
+}
+// Which colour of the name the colour picker sets: the first one the dashboard doesn't know (else the first)
+function _filPickIndex(f) {
+  const i = _filColourParts(f?.colour1).findIndex(p => !_filNameHex(p, f.id));
+  return i >= 0 ? i : 0;
+}
+// Every colour of a filament as hex (named multi-colours, "A/B/C" names, or the single colour)
+function _filColourHexes(f) {
+  if (!f) return [];
+  const multi = FIL_MULTI_HEX[f.colour1];
+  if (multi) return multi;
+  const parts = _filColourParts(f.colour1);
+  if (!parts.length) return f.hex1 ? [f.hex1] : [];
+  const hexes = parts.map(p => _filNameHex(p, f.id));
+  if (f.hex1) hexes[_filPickIndex(f)] = f.hex1;
+  return parts.length === 1 ? (hexes[0] ? [hexes[0]] : []) : hexes.map(h => h || '#3E4C64');
+}
+const _filPickTitle = f => { const parts = _filColourParts(f?.colour1); const p = parts[_filPickIndex(f)];
+  return p ? `Colour for “${p}”${_filNameHex(p, f.id) ? '' : ' — the dashboard doesn’t know this name, pick it here'}` : 'Pick the colour'; };
+// Tidy a typed colour: known names get their usual spelling, several colours are joined with "/"
+function _filNormColour(v, skipId) {
+  const parts = _filColourParts(v);
+  if (!parts.length) return null;
+  const known = _filKnownColours(skipId);
+  const canon = s => known.find(k => k.toLowerCase() === s.toLowerCase())
+                  || (s === s.toLowerCase() ? s.replace(/\b[a-z]/g, ch => ch.toUpperCase()) : s);
+  const whole = parts.join('/');
+  const hit = known.find(k => k.toLowerCase() === whole.toLowerCase());
+  return hit || parts.map(canon).join('/');
+}
+// Variant from a colour: a listed name → its variant; otherwise 2 colours = Dual, 3+ = Tri (PLA only)
+function _filInferVariant(colour, type) {
+  const v = _filVariantFromColour(_filNormColour(colour) || '');
+  if (v) return v;
+  if (type && !FIL_MULTI_VARIANT_TYPES.includes(type)) return 'Single';
+  const n = _filColourParts(colour).length;
+  return n >= 3 ? 'Tri' : n === 2 ? 'Dual' : null;
+}
+// Suggestions for the colour box: that variant's colours first, then everything else you have / we know
+function _filColourOptions(variant) {
+  const listed = new Map();
+  const add = (c, label) => { if (c && !listed.has(c.toLowerCase())) listed.set(c.toLowerCase(), `<option value="${_ovEsc(c)}" label="${_ovEsc(label)}"></option>`); };
+  (FIL_VARIANT_COLOURS[variant] || []).forEach(c => add(c, variant));
+  Object.entries(FIL_VARIANT_COLOURS).forEach(([v, cs]) => cs.forEach(c => add(c, v)));
+  (_filamentsCache || []).forEach(f => add(f.colour1, 'yours'));
+  return [...listed.values()].join('');
+}
 function _filColourCell(f) {
-  const savedCol = f.colour1 || '';
-  const hex      = f.hex1 || null;
-  // Build optgroups for all variants
-  const groupOpts = Object.entries(FIL_VARIANT_COLOURS).map(([variant, colours]) => {
-    const sep = `<option disabled style="color:var(--muted);font-size:.72rem;letter-spacing:.04em">── ${variant} ──</option>`;
-    const options = colours.map(c =>
-      `<option value="${c}"${c === savedCol ? ' selected' : ''}>${c}</option>`
-    ).join('');
-    return sep + options;
-  }).join('');
-  const opts = `<option value="">— select colour —</option>${groupOpts}`;
-  return `<div style="display:flex;align-items:center;gap:3px">
-    <input type="color" data-field="hex1" data-id="${f.id}"
-      value="${hex||'#ffffff'}"
-      onchange="onFilCellChange(this)"
-      title="Pick hex colour"
-      style="width:22px;height:22px;border:none;border-radius:3px;padding:1px;background:transparent;cursor:pointer;flex-shrink:0" />
-    <select id="fil-colour-sel-${f.id}" data-field="colour1" data-id="${f.id}"
-      onchange="onFilCellChange(this)" title=""
-      style="flex:1;min-width:0">${opts}</select>
+  const hex = _normHex(_filColourHexes(f)[_filPickIndex(f)]) || '#ffffff';
+  return `<div class="fil-col-cell">
+    <input type="color" data-field="hex1" data-id="${f.id}" value="${hex}" onchange="onFilCellChange(this,true)" title="${_ovEsc(_filPickTitle(f))}">
+    <input type="text" id="fil-colour-in-${f.id}" data-field="colour1" data-id="${f.id}" list="fil-colours-${f.id}"
+      autocomplete="off" spellcheck="false" value="${_ovEsc(f.colour1 || '')}" placeholder="e.g. Teal or Black/Gold"
+      title="Type any colour name. Several colours: separate them with / (e.g. Black/Gold)"
+      onfocus="this.dataset.before=this.value" oninput="onFilCellChange(this)" onchange="onFilCellChange(this,true)" onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur()}">
+    <datalist id="fil-colours-${f.id}">${_filColourOptions(f.colour_variant || 'Single')}</datalist>
   </div>`;
 }
+// Brand: type any brand (suggestions = the usual ones + brands you already have)
+const _filAllBrands = () => [...new Set([...FIL_BRANDS, ...(_filamentsCache || []).map(f => (f.brand || '').trim()).filter(Boolean)])];
+function _filBrandCell(f) {
+  return `<input type="text" data-field="brand" data-id="${f.id}" list="fil-brands-${f.id}" autocomplete="off" spellcheck="false"
+      value="${_ovEsc(f.brand || '')}" placeholder="Brand" title="Type any brand"
+      oninput="onFilCellChange(this)" onchange="onFilCellChange(this,true)" onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur()}">
+    <datalist id="fil-brands-${f.id}">${_filAllBrands().map(b => `<option value="${_ovEsc(b)}"></option>`).join('')}</datalist>`;
+}
+// ── ✕ / Esc clears a search box (the box's own search handler runs as if you'd deleted the text) ──
+function _sxClear(btn) {
+  const inp = btn.previousElementSibling;
+  if (!inp || inp.tagName !== 'INPUT') return;
+  inp.value = '';
+  inp.dispatchEvent(new Event('input', { bubbles: true }));
+  inp.focus();
+}
+document.addEventListener('keydown', e => {
+  const t = e.target;
+  if (e.key !== 'Escape' || e.defaultPrevented || !t || !t.hasAttribute || !t.hasAttribute('data-sx-esc') || !t.value) return;
+  e.preventDefault();
+  _sxClear({ previousElementSibling: t });
+});
+function _filSwatchRefresh(id) {
+  const row = (_filamentsCache || []).find(f => f.id === id); if (!row) return;
+  const td = document.getElementById('fil-swatch-' + id);
+  if (td) td.innerHTML = _filSwatch(row);
+  const pick = document.querySelector(`#fil-row-${id} input[type="color"]`);
+  const hex = _normHex(_filColourHexes(row)[_filPickIndex(row)]);
+  if (pick) { pick.title = _filPickTitle(row); if (pick !== document.activeElement) pick.value = (hex || '#ffffff').toLowerCase(); }
+}
 
-// When variant changes: save new variant, rebuild colour dropdown, clear colour1 if no longer valid
+// When variant changes: save new variant, refresh the colour suggestions; a listed colour of another variant is cleared, your own names stay
 function onFilVariantChange(el) {
   const id      = el.dataset.id;
   const variant = el.value;
-  // Save variant to cache + Supabase
   const row = (_filamentsCache||[]).find(f => f.id === id);
   if (row) {
     row.colour_variant = variant;
-    const colours = FIL_VARIANT_COLOURS[variant] || [];
-    if (!colours.includes(row.colour1)) row.colour1 = null; // reset stale colour
-  }
-  // Rebuild colour dropdown in-place
-  const colSel = document.getElementById('fil-colour-sel-' + id);
-  if (colSel && row) {
-    const colours  = FIL_VARIANT_COLOURS[variant] || [];
-    colSel.innerHTML = [`<option value="">— select —</option>`]
-      .concat(colours.map(c => `<option>${c}</option>`))
-      .join('');
+    const listedAs = _filVariantFromColour(row.colour1);
+    if (listedAs && listedAs !== variant) {
+      row.colour1 = null;
+      const inp = document.getElementById('fil-colour-in-' + id); if (inp) inp.value = '';
+    }
+    const dl = document.getElementById('fil-colours-' + id); if (dl) dl.innerHTML = _filColourOptions(variant);
+    _filSwatchRefresh(id);
   }
   // Mark dirty — roll default fires when colour is chosen, not here
   _filSetDirty(id);
@@ -5100,9 +5834,9 @@ function _buildFilFilterBtns() {
   const typeDiv    = document.getElementById('fil-type-filters');
   const variantDiv = document.getElementById('fil-variant-filters');
   if (!brandDiv || !typeDiv) return;
-  brandDiv.innerHTML = FIL_BRANDS.map(b => {
+  brandDiv.innerHTML = _filAllBrands().map(b => {
     const active = _filFilterBrands.has(b);
-    return `<button class="filter-btn${active?' active':''}" onclick="toggleFilFilter('brand','${b}')">${b}</button>`;
+    return `<button class="filter-btn${active?' active':''}" onclick="toggleFilFilter('brand','${_invJs(b)}')">${b}</button>`;
   }).join('');
   typeDiv.innerHTML = FIL_TYPES.map(t => {
     const active = _filFilterTypes.has(t);
@@ -5134,21 +5868,160 @@ function clearFilFilters() {
   renderFilaments();
 }
 
-function renderFilaments() {
-  _buildFilFilterBtns();
-  const q = (document.getElementById('fil-search')?.value || '').toLowerCase();
+// ── Stock stats: rolls, kg, value, breakdown, running low (all follow the filters + search) ──
+const _fstLS = (k, d) => { try { const v = localStorage.getItem(k); return v == null ? d : v; } catch (_) { return d; } };
+const _fstSet = (k, v) => { try { localStorage.setItem(k, String(v)); } catch (_) {} };
+let _fstOpen = _fstLS('rc_fst_open', '1') !== '0';
+let _fstBy   = _fstLS('rc_fst_by', 'variant');          // variant | type | brand | colour | grid
+let _fstLow  = +_fstLS('rc_fst_low', '300') || 300;      // running low = under this many grams
+let _fstAllLow = false;
+let _fstTimer = null;
+const _fstSoon = () => { clearTimeout(_fstTimer); _fstTimer = setTimeout(() => { if (document.getElementById('fil-stats')) _fstRender(_filFilteredRows()); }, 120); };
+const FST_VARIANTS = ['Single', 'Dual', 'Tri', 'Rainbow'];
+const _fstKg = g => (g >= 100000 ? Math.round(g / 1000) : Math.round(g / 100) / 10).toLocaleString('en-US', { maximumFractionDigits: 1 }) + ' kg';
+const _fstR  = v => 'R ' + Math.round(v || 0).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+function _fstAgg(rows) {
+  const a = { rolls: 0, full: 0, opened: 0, grams: 0, value: 0, unpriced: 0, uncounted: 0, fils: rows.length, empty: 0 };
+  rows.forEach(f => {
+    const sp = Array.isArray(f.open_spools) ? f.open_spools : [];
+    if (!sp.length) a.empty++;
+    const rollG = FIL_ROLL_GRAMS[f.roll_size] || 1000;
+    sp.forEach(s => {
+      a.rolls++;
+      const g = _spoolGrams(s, f);
+      if (g == null) { a.uncounted++; a.opened++; return; }
+      if (g >= rollG) a.full++; else a.opened++;
+      a.grams += g;
+      if (+f.cost_price > 0) a.value += +f.cost_price * g / rollG; else a.unpriced++;
+    });
+  });
+  return a;
+}
+function _fstGroups(rows, by) {
+  const key = f => by === 'variant' ? (f.colour_variant || 'Single')
+                 : by === 'type'    ? (f.material_type || 'Unknown type')
+                 : by === 'brand'   ? ((f.brand || '').trim() || 'No brand')
+                 :                    `${f.material_type || ''}|${f.colour1 || 'No colour'}`;
+  const m = new Map();
+  rows.forEach(f => { const k = key(f); if (!m.has(k)) m.set(k, []); m.get(k).push(f); });
+  const list = [...m.entries()].map(([k, fs]) => ({ k, fs, a: _fstAgg(fs) }));
+  if (by === 'variant') list.sort((x, y) => FST_VARIANTS.indexOf(x.k) - FST_VARIANTS.indexOf(y.k));
+  else list.sort((x, y) => y.a.grams - x.a.grams || y.a.rolls - x.a.rolls || x.k.localeCompare(y.k));
+  return list;
+}
+// Click a group → filter the page to it
+function fstPick(by, k) {
+  if (by === 'variant') { _filFilterVariants.clear(); _filFilterVariants.add(k); }
+  else if (by === 'type') { _filFilterTypes.clear(); _filFilterTypes.add(k); }
+  else if (by === 'brand') { _filFilterBrands.clear(); if (k !== 'No brand') _filFilterBrands.add(k); }
+  else { const [t, c] = k.split('|'); const s = document.getElementById('fil-search'); if (s) s.value = `${t} ${c}`.trim(); }
+  renderFilaments();
+}
+function fstPickCell(t, v) { _filFilterTypes.clear(); _filFilterVariants.clear(); if (t) _filFilterTypes.add(t); if (v) _filFilterVariants.add(v); renderFilaments(); }
+function fstToggle() { _fstOpen = !_fstOpen; _fstSet('rc_fst_open', _fstOpen ? '1' : '0'); _fstRender(_filFilteredRows()); }
+function fstSetBy(by) { _fstBy = by; _fstSet('rc_fst_by', by); _fstRender(_filFilteredRows()); }
+function fstSetLow(v) { const n = parseFloat(v); if (!(n > 0)) return; _fstLow = n; _fstSet('rc_fst_low', n); _fstRender(_filFilteredRows()); }
+function fstShowLow() { if (!_fstOpen) fstToggle(); document.getElementById('fst-low')?.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+// Colours (type + colour, all brands together) under the running-low line, lowest first
+function _fstLowList(rows) {
+  return _fstGroups(rows, 'colour').filter(g => g.a.grams < _fstLow && !g.a.uncounted).sort((x, y) => x.a.grams - y.a.grams || x.k.localeCompare(y.k));
+}
+function _fstRender(rows) {
+  const box = document.getElementById('fil-stats');
+  if (!box) return;
   const all = _filamentsCache || [];
+  if (!all.length) { box.innerHTML = ''; return; }
+  const a = _fstAgg(rows);
+  const low = _fstLowList(rows);
+  const filtered = rows.length !== all.length;
+  const head = `<button type="button" class="fst-head" onclick="fstToggle()" aria-expanded="${_fstOpen}">
+      <span class="fst-title">📊 Stock${filtered ? ' <em>· filtered</em>' : ''}</span>
+      <span class="fst-sum"><b>${a.rolls}</b> roll${a.rolls === 1 ? '' : 's'} · <b>${_fstKg(a.grams)}</b> · <b>${_fstR(a.value)}</b>${low.length ? ` · <span class="fst-warn">${low.length} running low</span>` : ''}</span>
+      <span class="fst-chev">${_fstOpen ? '▴' : '▾'}</span></button>`;
+  if (!_fstOpen) { box.innerHTML = head; return; }
 
-  let rows = all;
-  if (q) rows = rows.filter(f =>
-    (f.brand||'').toLowerCase().includes(q) ||
-    (f.material_type||'').toLowerCase().includes(q) ||
-    (f.colour1||'').toLowerCase().includes(q) ||
-    (f.notes||'').toLowerCase().includes(q)
-  );
+  const notes = [
+    a.uncounted ? `${a.uncounted} roll tag${a.uncounted === 1 ? '' : 's'} not counted in kg (not “Full” or a number)` : '',
+    a.unpriced ? `${a.unpriced} roll${a.unpriced === 1 ? ' has' : 's have'} no price` : '',
+  ].filter(Boolean);
+  const tiles = `<div class="fst-tiles">
+      <div class="fst-tile"><span class="l">Rolls</span><span class="v">${a.rolls}</span><span class="s">${a.full} full · ${a.opened} opened</span></div>
+      <div class="fst-tile"><span class="l">On hand</span><span class="v">${_fstKg(a.grams)}</span><span class="s">${a.rolls ? `≈ ${Math.round(a.grams / Math.max(1, a.rolls - a.uncounted))} g per roll` : 'no rolls'}</span></div>
+      <div class="fst-tile"><span class="l">Value</span><span class="v">${_fstR(a.value)}</span><span class="s">${a.unpriced ? `${a.unpriced} without a price` : 'at your roll prices'}</span></div>
+      <button type="button" class="fst-tile${low.length ? ' warn' : ''}" onclick="fstShowLow()"><span class="l">Running low</span><span class="v">${low.length}</span><span class="s">colour${low.length === 1 ? '' : 's'} under ${_fstLow} g</span></button>
+    </div>`;
+
+  // breakdown
+  const tabs = [['variant', 'Variant'], ['type', 'Type'], ['brand', 'Brand'], ['colour', 'Colour'], ['grid', 'Type × Variant']]
+    .map(([k, l]) => `<button type="button" class="fst-tab${_fstBy === k ? ' on' : ''}" onclick="fstSetBy('${k}')">${l}</button>`).join('');
+  let breakdown = '';
+  if (!rows.length) breakdown = '<div class="fst-empty">No filaments match the filters.</div>';
+  else if (_fstBy === 'grid') {
+    const types = _fstGroups(rows, 'type').map(g => g.k);
+    const vars = FST_VARIANTS.filter(v => rows.some(f => (f.colour_variant || 'Single') === v));
+    const cell = (fs, t, v) => { const x = _fstAgg(fs); return x.rolls || fs.length
+      ? `<td><button type="button" class="fst-cell" onclick="fstPickCell('${_invJs(t || '')}','${_invJs(v || '')}')" title="Show ${_ovEsc([t, v].filter(Boolean).join(' '))}"><b>${_fstKg(x.grams)}</b><span>${x.rolls} roll${x.rolls === 1 ? '' : 's'}</span></button></td>`
+      : '<td class="fst-none">—</td>'; };
+    breakdown = `<div class="fst-scroll"><table class="fst-grid"><thead><tr><th></th>${vars.map(v => `<th>${_ovEsc(v)}</th>`).join('')}<th>Total</th></tr></thead><tbody>
+      ${types.map(t => { const ft = rows.filter(f => (f.material_type || 'Unknown type') === t);
+        return `<tr><th>${_ovEsc(t)}</th>${vars.map(v => cell(ft.filter(f => (f.colour_variant || 'Single') === v), t, v)).join('')}${cell(ft, t, '')}</tr>`; }).join('')}
+      <tr class="tot"><th>Total</th>${vars.map(v => cell(rows.filter(f => (f.colour_variant || 'Single') === v), '', v)).join('')}${cell(rows, '', '')}</tr>
+      </tbody></table></div>`;
+  } else {
+    const groups = _fstGroups(rows, _fstBy);
+    const max = Math.max(1, ...groups.map(g => g.a.grams));
+    const label = g => {
+      if (_fstBy !== 'colour') return `<span class="fst-name">${_ovEsc(g.k)}</span>`;
+      const [t, c] = g.k.split('|'); const f = g.fs[0];
+      return `<span class="fst-name">${filSpool(f, 13, '')}${_ovEsc(c)} <em>${_ovEsc(t)}</em></span>`;
+    };
+    breakdown = `<div class="fst-scroll fst-list"><div class="fst-row fst-rh"><span>${{ variant: 'Variant', type: 'Type', brand: 'Brand', colour: 'Colour' }[_fstBy]}</span><span>Rolls</span><span>Full · opened</span><span>On hand</span><span>Value</span><span></span></div>
+      ${groups.map(g => `<button type="button" class="fst-row" onclick="fstPick('${_fstBy}','${_invJs(g.k)}')" title="Show only these">
+        ${label(g)}<span class="n">${g.a.rolls}</span><span class="m">${g.a.full} · ${g.a.opened}</span><span class="n">${_fstKg(g.a.grams)}</span><span class="m">${_fstR(g.a.value)}</span>
+        <span class="fst-bar"><i style="width:${(g.a.grams / max * 100).toFixed(1)}%"></i></span></button>`).join('')}</div>`;
+  }
+
+  // running low
+  const shown = _fstAllLow ? low : low.slice(0, 10);
+  const lowHtml = `<div class="fst-box" id="fst-low">
+      <div class="fst-box-h"><span>Running low</span><label>under <input type="number" min="1" step="50" value="${_fstLow}" onchange="fstSetLow(this.value)" onkeydown="if(event.key==='Enter'){this.blur()}"> g</label></div>
+      ${low.length ? `<div class="fst-low">${shown.map(g => { const [t, c] = g.k.split('|'); const brands = [...new Set(g.fs.map(f => (f.brand || '').trim()).filter(Boolean))];
+          return `<button type="button" class="fst-low-row" onclick="fstPick('colour','${_invJs(g.k)}')" title="Show these rolls">
+            ${filSpool(g.fs[0], 14, '')}<span class="t"><b>${_ovEsc(c)}</b> <em>${_ovEsc(t)}</em><span>${g.a.rolls ? `${g.a.rolls} roll${g.a.rolls === 1 ? '' : 's'}` : 'no rolls'}${brands.length ? ' · ' + _ovEsc(brands.join(', ')) : ''}</span></span>
+            <span class="g${g.a.grams ? '' : ' out'}">${g.a.grams ? Math.round(g.a.grams) + ' g' : 'Out'}</span></button>`; }).join('')}</div>
+        ${low.length > 10 ? `<button type="button" class="fst-more" onclick="_fstAllLow=!_fstAllLow;_fstRender(_filFilteredRows())">${_fstAllLow ? 'Show fewer' : `Show all ${low.length}`}</button>` : ''}`
+      : `<div class="fst-empty">Nothing under ${_fstLow} g ✓</div>`}
+    </div>`;
+
+  box.innerHTML = head + `<div class="fst-body">${tiles}
+      <div class="fst-cols">
+        <div class="fst-box"><div class="fst-box-h"><span>Breakdown</span><div class="fst-tabs">${tabs}</div></div>${breakdown}</div>
+        ${lowHtml}
+      </div>
+      ${notes.length ? `<div class="fst-note">${_ovEsc(notes.join(' · '))} · Full = the roll size, opened = the grams on its tag.</div>` : '<div class="fst-note">Counts the roll tags in Open Spools — Full = the roll size, opened = the grams on its tag. Includes unsaved changes.</div>'}
+    </div>`;
+}
+
+// Rows that pass the filters + search (every typed word must match brand, type, variant, colour or notes)
+function _filFilteredRows() {
+  const q = (document.getElementById('fil-search')?.value || '').toLowerCase();
+  const tokens = q.split(/\s+/).filter(Boolean);
+  let rows = _filamentsCache || [];
+  if (tokens.length) rows = rows.filter(f => {
+    const hay = [f.brand, f.material_type, f.colour_variant || 'Single', f.colour1, f.notes].map(x => String(x || '').toLowerCase()).join(' ');
+    return tokens.every(t => hay.includes(t));
+  });
   if (_filFilterBrands.size   > 0) rows = rows.filter(f => _filFilterBrands.has(f.brand));
   if (_filFilterTypes.size    > 0) rows = rows.filter(f => _filFilterTypes.has(f.material_type));
   if (_filFilterVariants.size > 0) rows = rows.filter(f => _filFilterVariants.has(f.colour_variant || 'Single'));
+  return rows;
+}
+
+function renderFilaments() {
+  _buildFilFilterBtns();
+  const q = (document.getElementById('fil-search')?.value || '').toLowerCase();
+  const rows = _filFilteredRows();
+  _fstRender(rows);
 
   const tbody = document.getElementById('fil-tbody');
   if (!tbody) return;
@@ -5175,12 +6048,12 @@ function filSpoolBg(f) {
   if (!f) return '#3E4C64';
   if ((f.colour_variant || 'Single') === 'Rainbow')
     return 'conic-gradient(#FF0000,#FF7F00,#FFFF00,#00FF00,#0000FF,#8B00FF,#FF0000)';
-  const multi = FIL_MULTI_HEX[f.colour1];
-  if (multi && multi.length > 1) {
-    const n = multi.length;
-    return 'conic-gradient(' + multi.map((c, i) => `${c} ${(i * 100 / n).toFixed(2)}% ${((i + 1) * 100 / n).toFixed(2)}%`).join(',') + ')';
+  const hexes = _filColourHexes(f);
+  if (hexes.length > 1) {
+    const n = hexes.length;
+    return 'conic-gradient(' + hexes.map((c, i) => `${c} ${(i * 100 / n).toFixed(2)}% ${((i + 1) * 100 / n).toFixed(2)}%`).join(',') + ')';
   }
-  return f.hex1 || FIL_HEX_MAP[f.colour1] || '#3E4C64';
+  return hexes[0] || '#3E4C64';
 }
 // No colour chosen yet: an empty dashed ring (with "?" when big enough to read)
 function spoolEmpty(size = 14, title = 'No colour chosen yet') {
@@ -5207,7 +6080,7 @@ function genericFil(type, colour) {
   return {
     id: genericFilId(type, colour), generic: true, brand: null,
     material_type: type, colour1: colour,
-    colour_variant: lib[0]?.colour_variant || _filVariantFromColour(colour) || 'Single',
+    colour_variant: lib[0]?.colour_variant || _filInferVariant(colour, type) || 'Single',
     hex1: (lib.find(f => f.hex1) || {}).hex1 || null,
     libCount: lib.length,                         // how many rolls in your library match
     brands: new Set(lib.map(f => String(f.brand || '').trim().toLowerCase())).size,   // how many different brands
@@ -7454,7 +8327,7 @@ function renderPmFilPills() {
   _pmSelectedFilaments.forEach(id => {
     const f = filById(id);
     if (!f) return;
-    const hex = (FIL_MULTI_HEX[f.colour1] || [])[0] || f.hex1 || FIL_HEX_MAP[f.colour1] || '#3E4C64';
+    const hex = _filColourHexes(f)[0] || '#3E4C64';
     const pill = document.createElement('span');
     pill.className = 'pm-fil-pill' + (f.generic ? ' generic' : '');
     pill.style.background = hex + '33';
@@ -7854,7 +8727,7 @@ async function _readSliced3mf(file) {
 // ── Put what the file says into the usage grid ──
 const _hexRgb = h => { const m = _normHex(h); return m ? [1, 3, 5].map(i => parseInt(m.slice(i, i + 2), 16)) : null; };
 const _rgbDist = (a, b) => a && b ? Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) : 200;
-const _filHexOf = f => f ? (f.hex1 || FIL_HEX_MAP[f.colour1] || (FIL_MULTI_HEX[f.colour1] || [])[0] || null) : null;
+const _filHexOf = f => f ? (f.hex1 || _filColourHexes(f)[0] || null) : null;
 // Closest roll you own for a detected filament (type first, then colour); falls back to any-brand of the nearest named colour
 function _rollForDetected(d) {
   const lib = (_filamentsCache || []).filter(f => !d.type || (f.material_type || '').toUpperCase() === d.type);
@@ -7919,7 +8792,7 @@ function _applySlicerResult(ed, res) {
     if (ed.cols.length >= (ed.max ?? PLATE_MAX_COLOURS)) { notes.push(`${p.d.type || 'Filament'} ${p.d.hex || ''} not added — the printer allows ${ed.max} colour${ed.max === 1 ? '' : 's'}`); return; }
     ed.cols.push({ fil: id, extra: true });
     const ci = ed.cols.length - 1;
-    ed.rows.forEach(r => { r.g.push(null); if (r.unlisted) r.uses.add(ci); });
+    ed.rows.forEach(r => { r.g.push(null); if (r.unlisted || r.virtual) { r.uses.add(ci); (r.listed = r.listed || new Set()).add(ci); } });
     p.ci = ci;
   });
   // split each colour's grams between the models that use it (by their estimate, else by qty)
@@ -7995,9 +8868,20 @@ async function plateEdReadFile(file) {
   try { res = await readSlicerFile(file); }
   catch (e) { toast(e.message || 'Couldn’t read that file', 'error'); return; }
   if (!res.filaments.length && res.minutes == null) { toast('No filament or print time found in that file', 'error'); return; }
+  // A plate with no models yet: the file becomes the item on it
+  let madeModel = null;
+  if (!_pipeModels.some(m => m.plate_id === plate.id)) {
+    const stem = file.name.replace(/\.gcode\.3mf$|\.3mf$|\.gcode$|\.gco$|\.g$/i, '').trim() || 'Print';
+    const { data, error } = await db.from('print_models').insert([{ name: stem, qty_needed: 1, plate_id: plate.id }]).select().single();
+    if (error) toast(`Could not add “${stem}” to the plate: ${error.message}`, 'error');
+    else if (data) { _pipeModels.unshift(data); madeModel = data; }
+  }
   const ed = _usageGridFor(plate);
   const out = _applySlicerResult(ed, res);
-  if (!ed.cols.length) { toast('Couldn’t tell which filament the file uses — choose it, then try again', 'error'); return; }
+  if (!ed.cols.length) {
+    if (madeModel) { await db.from('print_models').delete().eq('id', madeModel.id); _pipeModels = _pipeModels.filter(m => m.id !== madeModel.id); }
+    toast('Couldn’t tell which filament the file uses — choose it, then try again', 'error'); return;
+  }
   if (!(await _saveUsageGrid(ed))) return;
   if (plate.slice_file !== file.name) {
     const { error } = await db.from('print_plates').update({ slice_file: file.name }).eq('id', plate.id);
@@ -8161,6 +9045,7 @@ function _plateEdRender() {
       </button>
       ${editable ? `<div class="pe-qty"><button type="button" onclick="plateEdQty('${jm}',-1)" title="Less">−</button><input type="number" min="1" value="${+m.qty_needed || 1}" onchange="plateEdQtySet('${jm}',this.value)"><button type="button" onclick="plateEdQty('${jm}',1)" title="More">＋</button></div>`
                  : `<span class="pe-qty-ro">×${+m.qty_needed || 1}</span>`}
+      <button type="button" class="pe-ib" title="Assign to a client order" onclick="modelOrderOpen('${jm}')">📋</button>
       <button type="button" class="pe-ib" title="Edit this model" onclick="openEditModelModal('${jm}')">✏️</button>
       ${editable ? `<button type="button" class="pe-ib" title="Take it off this plate (back to Ideas)" onclick="plateEdRemove('${jm}')">↩</button>` : ''}
     </div>`;
@@ -8170,7 +9055,7 @@ function _plateEdRender() {
     ${filSec}
     <div class="pe-block"><div class="pe-sec">Models <span>${models.length}</span></div>
     ${rows ? `<div class="pe-list">${rows}</div>` : ''}
-    ${editable ? `<div class="pe-add-search"><span class="ic">🔍</span><input type="text" id="pe-add-q" placeholder="${models.length ? 'Add another model — search ideas or inventory' : 'Add models to this plate — search ideas or inventory'}" autocomplete="off" value="${_ovEsc(_plateEdAddQ)}" oninput="_plateEdAddQ=this.value;_plateEdAddRender()"></div>
+    ${editable ? `<div class="pe-add-search"><span class="ic">🔍</span><input type="text" id="pe-add-q" placeholder="${models.length ? 'Add another model — search ideas or inventory' : 'Add models to this plate — search ideas or inventory'}" autocomplete="off" value="${_ovEsc(_plateEdAddQ)}" oninput="_plateEdAddQ=this.value;_plateEdAddRender()"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div>
       <div id="pe-add-results"></div>
       <div class="pe-inv" id="pe-inv">${_peInvHtml()}</div>`
       : p.stage !== 'done' ? '<div class="pe-note">Drag the plate back to Plating to add or take off models.</div>' : ''}</div>
@@ -8218,7 +9103,7 @@ function _peFilHtml(p) {
   }
   return `<div class="pe-fil-pick">
     <div class="pe-add-search"><span class="ic">🔍</span><input type="text" id="pe-fil-q" placeholder="Search filament — e.g. “pla black” or a brand" autocomplete="off" value="${_ovEsc(_peFil.q)}"
-      oninput="_peFil.q=this.value;_peFilResRender()" onkeydown="if(event.key==='Enter'){event.preventDefault();document.querySelector('#pe-fil-res .pmf-chip')?.click()}if(event.key==='Escape'&&_peFil.edit){event.preventDefault();event.stopPropagation();_peFil.edit=false;_plateEdRender()}">
+      oninput="_peFil.q=this.value;_peFilResRender()" onkeydown="if(event.key==='Enter'){event.preventDefault();document.querySelector('#pe-fil-res .pmf-chip')?.click()}if(event.key==='Escape'&&_peFil.edit){event.preventDefault();event.stopPropagation();_peFil.edit=false;_plateEdRender()}"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button>
       <button type="button" class="pe-browse${_peFil.browse ? ' on' : ''}" onclick="_peFil.browse=!_peFil.browse;_peFilResRender()">Browse ▾</button></div>
     <div id="pe-fil-res">${_peFilResHtml(p)}</div>
     ${f ? `<button type="button" class="if-link" onclick="_peFil.edit=false;_plateEdRender()">Keep ${_ovEsc(filLabel(f))}</button>` : ''}
@@ -8328,7 +9213,7 @@ function _peInvHtml() {
   const head = `<button type="button" class="pe-inv-head${_peInv.open ? ' on' : ''}" onclick="_peInvToggle()"><span>📦 Add from inventory</span><span class="chev">${_peInv.open ? '▴' : '▾'}</span></button>`;
   if (!_peInv.open) return head;
   if (!_invItems.length) return head + `<div class="pe-note">${_peInv.loaded ? 'No products in your inventory yet.' : 'Loading products…'}</div>`;
-  return head + `<div class="pe-add-search"><span class="ic">🔍</span><input type="text" id="pe-inv-q" placeholder="Search products — name, variant or category" autocomplete="off" value="${_ovEsc(_peInv.q)}" oninput="_peInv.q=this.value;_peInvResRender()"></div>
+  return head + `<div class="pe-add-search"><span class="ic">🔍</span><input type="text" id="pe-inv-q" placeholder="Search products — name, variant or category" autocomplete="off" value="${_ovEsc(_peInv.q)}" oninput="_peInv.q=this.value;_peInvResRender()"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div>
     <div id="pe-inv-res">${_peInvResHtml()}</div>`;
 }
 // Colours the plate would need if this product's filaments joined it
@@ -8492,6 +9377,7 @@ async function copyPlate(id) {
   if (row.filament_plan && !Array.isArray(row.filament_plan) && plan.grams) {
     const grams = {};
     models.forEach((m, i) => { if (plan.grams[m.id]) grams[copies[i].id] = plan.grams[m.id]; });
+    if (plan.grams[_PLATE_ROW]) grams[_PLATE_ROW] = plan.grams[_PLATE_ROW];
     if (Object.keys(grams).length) {
       const next = { ...row.filament_plan, grams };
       const u = await db.from('print_plates').update({ filament_plan: next }).eq('id', np.id);
@@ -8561,6 +9447,15 @@ function _planOf(plate) {
   return { cols: [], grams: {}, minutes: null };
 }
 
+// A plate with no models still needs somewhere to hold the grams the slicer file reports → one "Whole plate" row
+const _PLATE_ROW = '__plate';
+function _noModelRow(models, plan, cols, single) {
+  if (models.length) return null;
+  const saved = plan.grams[_PLATE_ROW] || {};
+  const g = cols.map(c => saved[c.fil] ?? (single ? Object.values(saved)[0] ?? null : null));
+  const s = new Set(cols.map((c, i) => i));
+  return [{ id: _PLATE_ROW, name: 'Whole plate', qty: 1, uses: s, listed: new Set(s), unlisted: false, virtual: true, g }];
+}
 // Grid state for a plate: columns = saved plan colours + any colour the models add; rows = models on the plate
 function _usageGridFor(plate) {
   const models = _pipeModels.filter(m => m.plate_id === plate.id);
@@ -8569,7 +9464,7 @@ function _usageGridFor(plate) {
     // one filament for the whole plate; each model gets its grams of it
     const fil = plan.cols[0] || null;
     const cols = fil ? [{ fil }] : [];
-    const rows = models.map(m => {
+    const rows = _noModelRow(models, plan, cols, true) || models.map(m => {
       const qty = +m.qty_needed || 1;
       const saved = plan.grams[m.id] || {};
       let g0 = fil ? (saved[fil] ?? Object.values(saved)[0] ?? null) : null;
@@ -8582,7 +9477,7 @@ function _usageGridFor(plate) {
   }
   const cols = plan.cols.map(fil => ({ fil }));
   _slotsForModels(models).forEach(id => { if (_colIndexFor(cols, id) === -1) cols.push({ fil: id }); });
-  const rows = models.map(m => {
+  const rows = _noModelRow(models, plan, cols, false) || models.map(m => {
     const listed = new Set(_modelFilIds(m).map(id => _colIndexFor(cols, id)).filter(i => i >= 0));
     // A model with no filament set yet can use any of the plate's colours
     const uses = listed.size ? listed : new Set(cols.map((c, i) => i));
@@ -8775,7 +9670,7 @@ function _ueAddCol(id) {
   if (_ue.cols.some(c => c.fil === id)) { toast('That roll is already on this plate', 'info'); return; }
   _ue.cols.push({ fil: id, extra: true });
   const ci = _ue.cols.length - 1;
-  _ue.rows.forEach(r => { r.g.push(null); if (r.unlisted || _ue.single) { r.uses.add(ci); (r.listed = r.listed || new Set()).add(ci); } });
+  _ue.rows.forEach(r => { r.g.push(null); if (r.unlisted || r.virtual || _ue.single) { r.uses.add(ci); (r.listed = r.listed || new Set()).add(ci); } });
   // Only one model and it has no filament → this roll is its colour
   _ueRender();
   const firstCell = document.querySelector(`#ap-usage .ue-cell[data-col="${ci}"]:not(.opt)`);
@@ -9496,18 +10391,53 @@ function _filSpoolPills(f) {
   return `<div style="display:flex;flex-wrap:wrap;gap:3px;justify-content:center">${spools.map(_filSpoolPill).join('')}</div>`;
 }
 
-function _filSpoolEditor(f) {
+// ── Open spools in an edit row: click an amount to change it, ✕ removes, the box below adds ──
+let _filSpoolEd = null;            // { id, i } while one spool's amount is being changed
+const _filSpoolNorm = v => { const t = String(v ?? '').trim(); return t.toLowerCase() === 'full' ? 'Full' : t; };
+function _filSpoolPillsHtml(f) {
   const spools = Array.isArray(f.open_spools) ? f.open_spools : [];
-  const pillsHtml = spools.map((s, i) => {
+  return spools.map((s, i) => {
+    if (_filSpoolEd && _filSpoolEd.id === f.id && _filSpoolEd.i === i)
+      return `<input type="text" class="fil-spool-ed" id="fil-spool-ed-${f.id}" value="${_ovEsc(s)}" autocomplete="off" title="How much is left — e.g. 350g or Full. Enter to keep, Esc to undo"
+        onkeydown="if(event.key==='Enter'){event.preventDefault();this.blur()}if(event.key==='Escape'){event.preventDefault();event.stopPropagation();_filSpoolEdDone('${f.id}',null)}"
+        onblur="_filSpoolEdDone('${f.id}',this.value)">`;
     const isFull = String(s).toLowerCase() === 'full';
     const bg  = isFull ? 'rgba(16,185,129,.22)' : 'rgba(99,102,241,.20)';
     const col = isFull ? '#6ee7b7'              : '#a5b4fc';
-    return `<span style="font-size:.68rem;padding:.1rem .42rem;border-radius:12px;background:${bg};color:${col};display:inline-flex;align-items:center;gap:2px;white-space:nowrap;line-height:1.6">
-      ${s}<button onclick="_filRemoveSpool('${f.id}',${i})" style="background:none;border:none;color:${col};cursor:pointer;font-size:.62rem;padding:0 0 0 1px;line-height:1;opacity:.65" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.65">✕</button>
+    return `<span class="fil-spool-pill" style="background:${bg};color:${col}">
+      <button type="button" class="fil-spool-amt" onclick="_filSpoolEdStart('${f.id}',${i})" title="Click to change how much is left">${_ovEsc(s)}</button><button type="button" class="fil-spool-del" onclick="_filRemoveSpool('${f.id}',${i})" title="Remove this spool">✕</button>
     </span>`;
   }).join('');
+}
+function _filSpoolPillsRender(id) {
+  const row = (_filamentsCache || []).find(f => f.id === id);
+  const div = document.getElementById(`fil-spool-pills-${id}`);
+  if (!row || !div) return;
+  div.innerHTML = _filSpoolPillsHtml(row);
+  div.style.marginBottom = (row.open_spools || []).length ? '5px' : '';
+}
+function _filSpoolEdStart(id, i) {
+  if (_filSpoolEd && _filSpoolEd.id !== id) { const prev = _filSpoolEd.id; _filSpoolEd = null; _filSpoolPillsRender(prev); }
+  _filSpoolEd = { id, i };
+  _filSpoolPillsRender(id);
+  const el = document.getElementById('fil-spool-ed-' + id);
+  if (el) { el.focus(); el.select(); }
+}
+function _filSpoolEdDone(id, val) {
+  if (!_filSpoolEd || _filSpoolEd.id !== id) return;
+  const { i } = _filSpoolEd;
+  _filSpoolEd = null;
+  const row = (_filamentsCache || []).find(f => f.id === id);
+  if (row && Array.isArray(row.open_spools) && val != null) {
+    const v = _filSpoolNorm(val);
+    if (v && v !== row.open_spools[i]) { row.open_spools[i] = v; _filSetDirty(id); }   // empty = keep it (✕ removes)
+  }
+  _filSpoolPillsRender(id);
+}
+function _filSpoolEditor(f) {
+  const spools = Array.isArray(f.open_spools) ? f.open_spools : [];
   return `<div id="fil-spools-${f.id}" style="min-width:100px">
-    <div id="fil-spool-pills-${f.id}" style="display:flex;flex-wrap:wrap;gap:3px;${spools.length?'margin-bottom:5px':''}">${pillsHtml}</div>
+    <div id="fil-spool-pills-${f.id}" style="display:flex;flex-wrap:wrap;gap:3px;${spools.length?'margin-bottom:5px':''}">${_filSpoolPillsHtml(f)}</div>
     <div style="display:flex;gap:3px;align-items:center">
       <input id="fil-spool-input-${f.id}" type="text" placeholder="Full / 350g"
         style="font-size:.7rem;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;color:var(--fg);padding:.15rem .35rem;width:76px;outline:none"
@@ -9520,26 +10450,14 @@ function _filSpoolEditor(f) {
 function _filAddSpool(id) {
   const input = document.getElementById(`fil-spool-input-${id}`);
   if (!input) return;
-  const val = input.value.trim();
+  const val = _filSpoolNorm(input.value);
   if (!val) return;
   const row = (_filamentsCache||[]).find(f => f.id === id);
   if (!row) return;
   if (!Array.isArray(row.open_spools)) row.open_spools = [];
   row.open_spools.push(val);
   _filSetDirty(id);
-  // Append pill without full re-render
-  const pillsDiv = document.getElementById(`fil-spool-pills-${id}`);
-  if (pillsDiv) {
-    if (pillsDiv.style.marginBottom !== '5px') pillsDiv.style.marginBottom = '5px';
-    const i   = row.open_spools.length - 1;
-    const isFull = val.toLowerCase() === 'full';
-    const bg  = isFull ? 'rgba(16,185,129,.22)' : 'rgba(99,102,241,.20)';
-    const col = isFull ? '#6ee7b7'              : '#a5b4fc';
-    const span = document.createElement('span');
-    span.style.cssText = `font-size:.68rem;padding:.1rem .42rem;border-radius:12px;background:${bg};color:${col};display:inline-flex;align-items:center;gap:2px;white-space:nowrap;line-height:1.6`;
-    span.innerHTML = `${val}<button onclick="_filRemoveSpool('${id}',${i})" style="background:none;border:none;color:${col};cursor:pointer;font-size:.62rem;padding:0 0 0 1px;line-height:1;opacity:.65" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=.65">✕</button>`;
-    pillsDiv.appendChild(span);
-  }
+  _filSpoolPillsRender(id);
   input.value = '';
   input.focus();
 }
@@ -9548,8 +10466,9 @@ function _filRemoveSpool(id, index) {
   const row = (_filamentsCache||[]).find(f => f.id === id);
   if (!row || !Array.isArray(row.open_spools)) return;
   row.open_spools.splice(index, 1);
+  if (_filSpoolEd && _filSpoolEd.id === id) _filSpoolEd = null;
   _filSetDirty(id);
-  renderFilaments(); // indices shift, full re-render needed
+  _filSpoolPillsRender(id);
 }
 
 function _filViewRow(f, i) {
@@ -9583,11 +10502,11 @@ function _filEditRow(f, i) {
   const cpg = _filCostPerGram(f.cost_price, f.roll_size);
   return `<tr id="fil-row-${f.id}" style="background:rgba(255,255,255,.04)">
     <td style="color:var(--muted);font-size:.72rem;text-align:center;width:28px">${i+1}</td>
-    <td>${_filSelect('brand',         FIL_BRANDS, f.brand||'', f.id)}</td>
+    <td>${_filBrandCell(f)}</td>
     <td>${_filSelect('material_type', FIL_TYPES,  f.material_type||'PLA', f.id)}</td>
     <td>${_filVariantSelect(f)}</td>
     <td>${_filColourCell(f)}</td>
-    <td style="text-align:center">${_filSwatch(f)}</td>
+    <td style="text-align:center" id="fil-swatch-${f.id}">${_filSwatch(f)}</td>
     <td>${_filSelect('roll_size',     FIL_ROLLS,  f.roll_size||'1kg', f.id)}</td>
     <td title="Empty spool weight (g) — applies to every ${f.brand || 'same-brand'} roll">${_filInput('spool_weight_g', f.spool_weight_g, f.id, 'number', 'text-align:right')}</td>
     <td>${_filInput ('cost_price',    f.cost_price,  f.id, 'number', 'text-align:right')}</td>
@@ -9623,6 +10542,7 @@ function _filGetDefaultRollSize(brand, variant) {
 
 // Enable/disable the Save+Cancel buttons and show the dirty badge
 function _filSetDirty(id) {
+  _fstSoon();
   _filDirty = true;
   if (id) _filDirtyIds.add(id);
   const saveBtn   = document.getElementById('fil-save-btn');
@@ -9679,7 +10599,7 @@ function _filApplyRollDefault(id) {
   if (cpgEl) cpgEl.textContent = _filCostPerGram(row.cost_price, row.roll_size);
 }
 
-function onFilCellChange(el) {
+function onFilCellChange(el, commit) {
   const id    = el.dataset.id;
   const field = el.dataset.field;
   if (!id || !field) return;
@@ -9687,9 +10607,28 @@ function onFilCellChange(el) {
   // Update local cache immediately
   const row = (_filamentsCache||[]).find(f => f.id === id);
   if (row) {
-    const val = el.type === 'number' ? (el.value !== '' ? parseFloat(el.value) : null)
-                                     : (el.value.trim() || null);
+    let val = el.type === 'number' ? (el.value !== '' ? parseFloat(el.value) : null)
+                                   : (el.value.trim() || null);
+    // Leaving the box: known names get their usual spelling ("black / gold" → "Black/Gold", "creality" → "Creality")
+    if (commit && field === 'colour1') { val = _filNormColour(el.value, id); el.value = val || ''; }
+    if (commit && field === 'brand' && val) {
+      val = [...FIL_BRANDS, ...(_filamentsCache || []).filter(f => f.id !== id).map(f => (f.brand || '').trim())].find(b => b.toLowerCase() === val.toLowerCase())
+         || (val === val.toLowerCase() ? val.replace(/\b[a-z]/g, ch => ch.toUpperCase()) : val);
+      el.value = val;
+    }
+    const prevCol = field === 'colour1' && el.dataset.before !== undefined ? (el.dataset.before.trim() || null) : row.colour1;   // name before this edit
     row[field] = val;
+    if (field === 'colour1' && commit) el.dataset.before = val || '';
+    if (field === 'colour1' || field === 'hex1') {
+      // A new name the dashboard knows sets its own colour; a picked colour stays for names it doesn't know
+      // Renamed: a picked colour stays only while the colour it was picked for is still in the name
+      if (field === 'colour1' && commit && val !== prevCol && row.hex1) {
+        const was = _filColourParts(prevCol)[_filPickIndex({ id, colour1: prevCol })];
+        const now = _filColourParts(val)[_filPickIndex(row)];
+        if (!was || !now || was.toLowerCase() !== now.toLowerCase() || FIL_MULTI_HEX[val]) row.hex1 = null;
+      }
+      _filSwatchRefresh(id);
+    }
     // Recalculate cost per gram live
     if (field === 'cost_price' || field === 'roll_size') {
       const cpgEl = document.getElementById('fil-cpg-' + id);
@@ -9719,15 +10658,17 @@ function onFilCellChange(el) {
       }
     }
     // When a colour is chosen: auto-fill variant + roll size
-    if (field === 'colour1' && val) {
-      const inferredVariant = _filVariantFromColour(val);
-      if (inferredVariant) {
+    if (field === 'colour1' && val && commit) {
+      const inferredVariant = _filInferVariant(val, row.material_type);
+      if (inferredVariant && inferredVariant !== (row.colour_variant || 'Single')) {
         row.colour_variant = inferredVariant;
         // Update variant select in DOM
         const varSel = document.querySelector(`#fil-row-${id} select[data-field="colour_variant"]`);
         if (varSel) varSel.value = inferredVariant;
+        const dl = document.getElementById('fil-colours-' + id); if (dl) dl.innerHTML = _filColourOptions(inferredVariant);
+        _filSwatchRefresh(id);
       }
-      _filApplyRollDefault(id);
+      if (val !== prevCol) _filApplyRollDefault(id);
     }
   }
 
@@ -9813,7 +10754,7 @@ async function addFilamentRow() {
   renderFilaments();
   // Focus brand select of new row
   setTimeout(() => {
-    const sel = document.querySelector(`#fil-row-${data.id} select[data-field="brand"]`);
+    const sel = document.querySelector(`#fil-row-${data.id} [data-field="brand"]`);
     sel?.focus();
   }, 50);
 }
@@ -9832,6 +10773,7 @@ async function saveFilaments() {
     return;
   }
   _filClearDirty();
+  renderFilaments();                 // saved rows go back to normal view
   _filShowStatus('✓ All changes saved', 2500);
   toast('Filaments saved', 'success');
 }
@@ -10633,6 +11575,9 @@ document.querySelectorAll('.modal-overlay').forEach(el => {
 document.getElementById('login-password').addEventListener('keydown', e => {
   if (e.key === 'Enter') handleLogin();
 });
+
+// Refresh / reopen: go straight back in if there's a saved session
+checkSession().catch(e => console.warn('Session check failed:', e));
 
 // ─────────────────── LOYVERSE ITEMS ───────────────────
 let _loyverseItems = [];   // [{variant_id, loyverse_id, item_name, category_name, variant_name, default_price}]
@@ -11951,8 +12896,8 @@ const _invFilPanel = (() => {
   const el = document.createElement('div');
   el.className = 'inv-fil-panel';
   el.innerHTML = `
-    <input class="inv-fil-search" id="inv-fil-search" type="text" placeholder="🔍  Search colour, type or brand…  (e.g. petg blue)" autocomplete="off"
-      oninput="_invFilPick && (_invFilPick.hl = 0, _invFilRenderOpts())" onkeydown="_invFilKey(event)">
+    <div class="sx-box" style="flex-shrink:0"><input class="inv-fil-search" id="inv-fil-search" type="text" placeholder="🔍  Search colour, type or brand…  (e.g. petg blue)" autocomplete="off" style="width:100%"
+      oninput="_invFilPick && (_invFilPick.hl = 0, _invFilRenderOpts())" onkeydown="_invFilKey(event)"><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div>
     <div class="inv-fil-opts" id="inv-fil-opts"></div>
     <div class="inv-fil-foot">
       <span id="inv-fil-count"></span>
@@ -12429,7 +13374,7 @@ function _buildPickerContent(rowIdx) {
   if (!cats.length) {
     return '<div style="padding:.6rem .8rem;color:var(--muted);font-size:.82rem">No products yet — add them on the Inventory page</div>';
   }
-  return `<input type="text" class="picker-search" placeholder="Search items…" oninput="filterPicker(this,${rowIdx})" onclick="event.stopPropagation()" />`
+  return `<div class="sx-box"><input type="text" class="picker-search" placeholder="Search items…" oninput="filterPicker(this,${rowIdx})" onclick="event.stopPropagation()" style="width:100%" /><button type="button" class="sx-x" title="Clear search" onmousedown="event.preventDefault()" onclick="event.stopPropagation();_sxClear(this)">✕</button></div>`
     + cats.map(cat => {
       const catItems = map[cat];
       // Group by item_name for multi-variant
