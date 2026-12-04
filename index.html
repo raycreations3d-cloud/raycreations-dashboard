@@ -838,6 +838,67 @@
     .cli-plate { border:1px solid rgba(255,255,255,.09); border-radius:12px; padding:.5rem .6rem; margin-bottom:.6rem; background:rgba(255,255,255,.02); }
     .cli-plate-h { display:flex; align-items:center; gap:.6rem; margin-bottom:.4rem; }
     .cli-plate-h .btn { margin-left:auto; }
+    .ins-bar-top { display:flex; gap:.8rem; flex-wrap:wrap; align-items:center; margin-bottom:1rem; }
+    .ins-search { flex:1; min-width:240px; display:flex; align-items:center; gap:.5rem; background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); border-radius:12px; padding:.15rem .8rem; }
+    .ins-search input { flex:1; background:none; border:0; outline:0; color:#e2e8f0; font-size:.95rem; padding:.55rem 0; }
+    #page-insights .chart-card { margin-bottom:1rem; }
+    .ins-kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:.8rem; margin-bottom:1rem; }
+    .ins-kpi { background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:.8rem 1rem; display:flex; flex-direction:column; gap:.15rem; min-width:0; }
+    .ins-kpi span { font-size:.72rem; text-transform:uppercase; letter-spacing:.06em; color:#94a3b8; }
+    .ins-kpi b { font-size:1.35rem; color:#f1f5f9; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+    .ins-kpi em { font-style:normal; font-size:.78rem; color:#94a3b8; }
+    .ins-head { display:flex; justify-content:space-between; align-items:center; gap:.6rem; padding:1rem 1.1rem .6rem; flex-wrap:wrap; }
+    .ins-seg { display:flex; align-items:center; gap:.3rem; font-size:.78rem; color:#94a3b8; }
+    .ins-seg button { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.1); color:#cbd5e1; padding:.25rem .65rem; border-radius:99px; cursor:pointer; font-size:.78rem; }
+    .ins-seg button.on { background:rgba(99,102,241,.3); border-color:rgba(99,102,241,.7); color:#fff; }
+    .ins-table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    .ins-table th { text-align:left; font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:#94a3b8; padding:.5rem 1.1rem; border-bottom:1px solid rgba(255,255,255,.08); white-space:nowrap; }
+    .ins-table td { padding:.6rem 1.1rem; border-bottom:1px solid rgba(255,255,255,.05); color:#e2e8f0; }
+    .ins-row { cursor:pointer; } .ins-row:hover td { background:rgba(255,255,255,.04); }
+    .ins-rank { color:#94a3b8; width:34px; }
+    .ins-sub { font-size:.75rem; color:#94a3b8; margin-top:.1rem; }
+    .ins-bar { height:8px; border-radius:99px; background:rgba(255,255,255,.07); overflow:hidden; }
+    .ins-bar i { display:block; height:100%; background:#6366f1; border-radius:99px; }
+    .ins-tr { font-size:.76rem; color:#94a3b8; } .ins-tr.up { color:#4ade80; } .ins-tr.dn { color:#f87171; }
+    .ins-top { display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; margin-bottom:1rem; }
+    .ins-dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-right:.5rem; }
+    .ins-best { font-size:.65rem; padding:.05rem .4rem; border-radius:99px; background:rgba(74,222,128,.18); color:#4ade80; text-transform:uppercase; letter-spacing:.05em; }
+    .ins-chips { display:flex; flex-wrap:wrap; gap:.4rem; }
+    .ins-chip { background:rgba(255,255,255,.06); border-radius:99px; padding:.25rem .7rem; font-size:.82rem; color:#e2e8f0; } .ins-chip b { color:#a5b4fc; margin-left:.25rem; }
+    #modal-retro { z-index:150; }
+    .rt-shot { border:2px dashed rgba(255,255,255,.18); border-radius:12px; padding:.9rem; text-align:center; color:#94a3b8; font-size:.85rem; cursor:pointer; margin-bottom:.8rem; outline:0; }
+    .rt-shot:hover, .rt-shot:focus { border-color:#6366f1; color:#e2e8f0; }
+    .rt-thumbwrap { position:relative; display:inline-block; max-width:100%; margin-bottom:.5rem; }
+    .rt-thumbwrap .rt-thumb { margin-bottom:0; }
+    .rt-thumbx { position:absolute; top:6px; right:6px; background:rgba(15,23,42,.88); border:1px solid rgba(248,113,113,.6); color:#fca5a5; border-radius:99px; padding:.2rem .6rem; font-size:.75rem; cursor:pointer; }
+    .rt-thumbx:hover { background:#7f1d1d; color:#fff; }
+    .rt-thumb { max-height:110px; max-width:100%; border-radius:8px; display:block; margin-bottom:.5rem; }
+    .rt-spools { display:flex; flex-wrap:wrap; align-items:center; gap:.4rem; margin-top:.5rem; }
+    .rt-sp { background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.12); color:#cbd5e1; padding:.3rem .7rem; border-radius:99px; cursor:pointer; font-size:.8rem; }
+    .rt-sp em { font-style:normal; color:#94a3b8; margin-left:.2rem; font-size:.74rem; }
+    .rt-sp.on { background:rgba(99,102,241,.3); border-color:rgba(99,102,241,.7); color:#fff; }
+    #modal-parts { z-index:150; }
+    .rt-kind { display:flex; flex-wrap:wrap; gap:.4rem; }
+    .pt-row { display:flex; align-items:center; gap:.8rem; flex-wrap:wrap; padding:.5rem 0; border-bottom:1px solid rgba(255,255,255,.06); }
+    .pt-row > label:first-child { flex:1; min-width:160px; }
+    .pt-q { display:flex; align-items:center; gap:.4rem; }
+    .pt-add { display:flex; gap:.5rem; margin:.8rem 0 1rem; } .pt-add input:first-child { flex:1; }
+    .rt-fpick { margin:.1rem 0 .8rem; }
+    .rt-ocr { font-size:.78rem; color:#fbbf24; margin-bottom:.5rem; }
+    .pipe-col.retro-over { outline:2px dashed #10b981; outline-offset:-4px; }
+    .rt-card { border:1px solid rgba(255,255,255,.1); border-radius:14px; padding:1rem; margin-bottom:.9rem; background:rgba(255,255,255,.03); }
+    .rt-card.done { border-color:rgba(74,222,128,.4); padding:.7rem 1rem; }
+    .rt-file { font-size:.78rem; color:#94a3b8; margin-bottom:.6rem; word-break:break-all; }
+    .rt-sec { font-size:.7rem; text-transform:uppercase; letter-spacing:.06em; color:#94a3b8; margin:.7rem 0 .35rem; }
+    .rt-fil { display:flex; align-items:center; gap:.5rem; margin-bottom:.4rem; }
+    .rt-fil select { flex:1; min-width:0; }
+    .rt-dot { width:14px; height:14px; border-radius:50%; flex-shrink:0; border:1px solid rgba(255,255,255,.3); }
+    .rt-type { font-size:.78rem; color:#cbd5e1; width:46px; flex-shrink:0; }
+    .rt-g { width:84px !important; }
+    .rt-inv { padding:.4rem 0; }
+    .rt-row { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; margin-top:.7rem; font-size:.85rem; color:#cbd5e1; }
+    .rt-q { width:70px !important; margin-left:.4rem; }
+    .rt-act { display:flex; justify-content:flex-end; gap:.5rem; margin-top:.8rem; }
     .cli-wrap { display:grid; grid-template-columns:270px minmax(0,1fr); gap:1rem; align-items:start; }
     @media (max-width: 860px) { .cli-wrap { grid-template-columns:1fr; } }
     .cli-main > * { margin-bottom:1rem; }
@@ -1539,6 +1600,9 @@
       <a class="nav-item" href="#sales" data-page="sales" onclick="return _navClick(event,'sales')">
         <span class="nav-icon">💰</span> Sales
       </a>
+      <a class="nav-item" href="#insights" data-page="insights" onclick="return _navClick(event,'insights')">
+        <span class="nav-icon">📈</span> Product Insights
+      </a>
       <a class="nav-item" href="#expenses" data-page="expenses" onclick="return _navClick(event,'expenses')">
         <span class="nav-icon">📋</span> Expenses
       </a>
@@ -2024,6 +2088,22 @@
       </div>
     </div>
 
+    <!-- ── PRODUCT INSIGHTS PAGE ── -->
+    <div id="page-insights" class="page">
+      <div class="ins-bar-top">
+        <div class="ins-search"><span>🔍</span><input id="ins-q" type="text" placeholder="Search any product or colour — e.g. mouth snake…" autocomplete="off" oninput="insSearch(this.value)"></div>
+        <div class="filter-bar" id="ins-periods" style="margin:0">
+          <button class="filter-btn" onclick="insSetPeriod('30',this)">30 days</button>
+          <button class="filter-btn active" onclick="insSetPeriod('90',this)">90 days</button>
+          <button class="filter-btn" onclick="insSetPeriod('365',this)">12 months</button>
+          <button class="filter-btn" onclick="insSetPeriod('all',this)">All time</button>
+          <button class="filter-btn" onclick="insSetPeriod('custom',this)">Custom</button>
+        </div>
+        <div id="ins-custom" style="display:none;gap:.4rem;align-items:center"><input id="ins-from" type="date" class="calc-in" onchange="_insRender()"><span class="calc-hint">to</span><input id="ins-to" type="date" class="calc-in" onchange="_insRender()"></div>
+      </div>
+      <div id="ins-content"></div>
+    </div>
+
     <!-- ── CLIENTS PAGE ── -->
     <div id="page-clients" class="page">
       <div class="cli-wrap">
@@ -2186,7 +2266,7 @@
             ondrop="onDropToStageColumn(event,'printing')"></div>
         </div>
         <div class="pipe-col pipe-col-done">
-          <div class="pipe-col-header"><span>✅ Done <span class="pipe-hdr-note">last 7 days</span></span><span id="pipe-done-count" style="font-size:.72rem;color:var(--muted)"></span></div>
+          <div class="pipe-col-header"><span>✅ Done <span class="pipe-hdr-note">last 7 days</span></span><span style="display:flex;align-items:center;gap:.4rem"><button type="button" class="pipe-stage-btn" title="Add a print you already did — drop its .gcode / .3mf here" onclick="document.getElementById('retro-file').click()">＋ Past print</button><button type="button" class="pipe-stage-btn" title="Paste (Ctrl+V) a screenshot of the printer's Done screen" onclick="retroShotOpen()">📸 Screenshot</button><input id="retro-file" type="file" multiple accept=".gcode,.gco,.g,.3mf" style="display:none" onchange="retroFiles(this.files);this.value=''"><span id="pipe-done-count" style="font-size:.72rem;color:var(--muted)"></span></span></div>
           <div class="pipe-col-body" id="pipe-col-done"
             ondragover="if(_pipeDragType==='plate'&&_pipePlates.find(p=>p.id===_pipeDragId)?.stage==='printing'){event.preventDefault();this.classList.add('drag-over')}"
             ondragleave="if(!this.contains(event.relatedTarget))this.classList.remove('drag-over')"
@@ -2579,6 +2659,26 @@
   </div>
 </div>
 
+<!-- Log a past print: review → approve -->
+<div class="modal-overlay" id="modal-retro" onmousedown="if(event.target===this)retroClose()">
+  <div class="modal" style="max-width:720px">
+    <div class="modal-header">
+      <h2>🕘 Add past prints</h2>
+      <button class="modal-close" onclick="retroClose()">✕</button>
+    </div>
+    <div class="calc-hint" style="margin-bottom:.8rem">Check what was read from each file, then approve — the plate goes in as finished, the filament comes off your rolls and the items are added to stock.</div>
+    <div id="rt-shot" class="rt-shot" tabindex="0" onclick="document.getElementById('rt-shot-file').click()">📸 <b>Paste a screenshot here (Ctrl+V)</b> of the printer’s Done screen, or click to choose an image<input id="rt-shot-file" type="file" accept="image/*" multiple style="display:none" onclick="event.stopPropagation()" onchange="retroShots(this.files);this.value=''"></div>
+    <div id="rt-body"></div>
+    <div class="form-actions"><button type="button" id="rt-all" class="btn btn-green" style="display:none" onclick="retroApproveAll()">✓ Approve all</button></div>
+  </div>
+</div>
+<!-- Parts: printed parts → assemble into a product -->
+<div class="modal-overlay" id="modal-parts" onmousedown="if(event.target===this)partsClose()">
+  <div class="modal" style="max-width:720px">
+    <div class="modal-header"><h2>🧩 Parts</h2><button class="modal-close" onclick="partsClose()">✕</button></div>
+    <div id="pt-body"></div>
+  </div>
+</div>
 <!-- Clients: client / order / item / assign -->
 <div class="modal-overlay" id="modal-cli" onmousedown="if(event.target===this)closeCliModal()">
   <div class="modal" style="max-width:600px">
@@ -2973,7 +3073,7 @@ function navigate(page) {
   document.getElementById('page-' + page).classList.add('active');
   document.querySelector(`.nav-item[data-page="${page}"]`)?.classList.add('active');
 
-  const titles = { overview: 'Overview', sales: 'Sales', expenses: 'Expenses', invoices: 'Invoice Inbox', inventory: 'Inventory', expos: 'Expos', backup: 'Backup & Restore', filaments: 'Filaments', pipeline: 'Print Board', calculator: 'Print Calculator', clients: 'Clients' };
+  const titles = { overview: 'Overview', sales: 'Sales', expenses: 'Expenses', invoices: 'Invoice Inbox', inventory: 'Inventory', expos: 'Expos', backup: 'Backup & Restore', filaments: 'Filaments', pipeline: 'Print Board', calculator: 'Print Calculator', clients: 'Clients', insights: 'Product Insights' };
   document.getElementById('page-title').textContent = titles[page] || page;
 
   const actions = document.getElementById('topbar-actions');
@@ -3002,6 +3102,7 @@ function navigate(page) {
   if (page === 'pipeline')   loadPipeline();
   if (page === 'calculator') loadCalculator();
   if (page === 'clients')    loadClients();
+  if (page === 'insights')   loadInsights();
 }
 
 // Back / Forward (and typing a #page address) switch pages
@@ -4334,6 +4435,626 @@ async function modelOrderDo(orderId) {
   if (!(await _cliSaveLines(o))) { o.lines = JSON.parse(before); return; }
   toast(`Assigned ${q} × ${m.name}`, 'success');
   modelOrderOpen(m.id);
+}
+
+// ═══════════════════ PRODUCT INSIGHTS ═══════════════════
+// Search any product (e.g. "mouth snake") to see what sold, in which colour/variant, over time — or leave it empty for the best sellers.
+// Built from the sales line items ("2× Item — Variant@80"), so it covers every receipt in Sales.
+let _insProduct = null, _insPeriod = '90', _insQ = '', _insSort = 'rev', _insMetric = 'qty', _insRows = [];
+const _insPalette = ['#6366f1', '#22d3ee', '#22c55e', '#f59e0b', '#ef4444', '#a855f7', '#f43f5e', '#0ea5e9', '#94a3b8'];
+const _insISO = d => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+
+async function loadInsights() {
+  const box = document.getElementById('ins-content'); if (box && !allSalesCache) box.innerHTML = '<div class="calc-hint" style="padding:1rem">Loading sales…</div>';
+  const tasks = [];
+  if (!allSalesCache) tasks.push(fetchAllPages('sales').then(d => allSalesCache = d));
+  if (!_loyverseItems.length) tasks.push(Promise.resolve(loadLoyverseItems()).catch(() => {}));
+  if (tasks.length) await Promise.all(tasks);
+  _insRender();
+}
+function _insRange() {
+  const today = new Date();
+  if (_insPeriod === 'all') return { from: null, to: null, days: null, label: 'All time' };
+  if (_insPeriod === 'custom') {
+    const f = document.getElementById('ins-from')?.value || null, t = document.getElementById('ins-to')?.value || null;
+    return { from: f, to: t, days: f && t ? Math.max(1, Math.round((new Date(t) - new Date(f)) / 864e5) + 1) : null, label: f || t ? `${f ? fmtD(f) : '…'} → ${t ? fmtD(t) : 'today'}` : 'All time' };
+  }
+  const n = +_insPeriod, start = new Date(today); start.setDate(today.getDate() - (n - 1));
+  return { from: _insISO(start), to: _insISO(today), days: n, label: `Last ${n} days` };
+}
+function _insSplit(name) {
+  const r = _getBaseAndVariant(name);
+  if (r.variant == null && r.base === name && name.includes(' — ')) { const [b, ...v] = name.split(' — '); return { base: b.trim(), variant: v.join(' — ').trim() }; }
+  return { base: r.base, variant: r.variant || '—' };
+}
+function _insLines(from, to) {
+  const out = [];
+  (allSalesCache || []).forEach(r => {
+    if (from && r.date < from) return; if (to && r.date > to) return;
+    const items = parseSaleItems(r.item_name), n = items.length || 1;
+    items.forEach(li => {
+      const p = li.price ?? lookupLineItemPrice(li.name), rev = p != null ? p * li.qty : (+r.amount || 0) / n, bv = _insSplit(li.name);
+      out.push({ date: r.date, base: bv.base, variant: bv.variant, qty: li.qty, rev, sale: r });
+    });
+  });
+  return out;
+}
+const _insSum = (ls, f) => ls.reduce((s, l) => s + f(l), 0);
+function _insTrend(cur, prev) { return prev > 0 ? (cur - prev) / prev * 100 : null; }
+const _insTrendHtml = t => t == null ? '<span class="ins-tr">new</span>' : `<span class="ins-tr ${t >= 0 ? 'up' : 'dn'}">${t >= 0 ? '▲' : '▼'} ${Math.abs(Math.round(t))}%</span>`;
+
+function insSetPeriod(p, btn) {
+  _insPeriod = p;
+  document.querySelectorAll('#ins-periods .filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+  const c = document.getElementById('ins-custom'); if (c) c.style.display = p === 'custom' ? 'flex' : 'none';
+  _insRender();
+}
+function insSearch(v) { _insQ = v; if (_insProduct) _insProduct = null; _insRender(); }
+function insOpen(i) { const r = _insRows[i]; if (!r) return; _insProduct = r; _insRender(); window.scrollTo?.(0, 0); }
+function insBack() { _insProduct = null; _insRender(); }
+function insSort(k) { _insSort = k; _insRender(); }
+function insMetric(k) { _insMetric = k; _insRender(); }
+
+function _insRender() {
+  const box = document.getElementById('ins-content'); if (!box) return;
+  if (!allSalesCache) return;
+  const range = _insRange();
+  Object.keys(charts).filter(k => k === 'ins').forEach(k => { try { charts[k].destroy(); } catch (_) {} delete charts[k]; });
+  box.innerHTML = _insProduct ? _insDetailHtml(range) : _insBoardHtml(range);
+  if (_insProduct) _insDrawChart(range);
+}
+
+// ── best sellers ──
+function _insBoardHtml(range) {
+  const lines = _insLines(range.from, range.to);
+  let prevLines = [];
+  if (range.days && range.from) { const f = new Date(range.from), pt = new Date(f); pt.setDate(f.getDate() - 1); const pf = new Date(pt); pf.setDate(pt.getDate() - (range.days - 1)); prevLines = _insLines(_insISO(pf), _insISO(pt)); }
+  const prevBy = {}; prevLines.forEach(l => { const g = prevBy[l.base] = prevBy[l.base] || { qty: 0, rev: 0 }; g.qty += l.qty; g.rev += l.rev; });
+  const by = {};
+  lines.forEach(l => { const g = by[l.base] = by[l.base] || { base: l.base, qty: 0, rev: 0, variants: {}, last: '' }; g.qty += l.qty; g.rev += l.rev; g.last = l.date > g.last ? l.date : g.last; const v = g.variants[l.variant] = g.variants[l.variant] || { qty: 0, rev: 0 }; v.qty += l.qty; v.rev += l.rev; });
+  const tokens = _insQ.toLowerCase().split(/\s+/).filter(Boolean);
+  let rows = Object.values(by).filter(g => !tokens.length || tokens.every(t => `${g.base} ${Object.keys(g.variants).join(' ')}`.toLowerCase().includes(t)));
+  rows.sort((a, b) => _insSort === 'qty' ? b.qty - a.qty || b.rev - a.rev : b.rev - a.rev);
+  _insRows = rows;
+  const totRev = _insSum(rows, g => g.rev), totQty = _insSum(rows, g => g.qty), max = rows[0] ? (_insSort === 'qty' ? rows[0].qty : rows[0].rev) : 1;
+  const top = rows[0];
+  const kpi = (l, v, s) => `<div class="ins-kpi"><span>${l}</span><b>${v}</b><em>${s}</em></div>`;
+  const tr = rows.map((g, i) => {
+    const vs = Object.entries(g.variants).sort((a, b) => b[1].qty - a[1].qty), pv = prevBy[g.base];
+    const share = (_insSort === 'qty' ? g.qty : g.rev) / (max || 1) * 100;
+    return `<tr class="ins-row" onclick="insOpen(${i})"><td class="ins-rank">${i + 1}</td><td><strong>${_ovEsc(g.base)}</strong><div class="ins-sub">${vs.length > 1 || vs[0][0] !== '—' ? `${vs.length} variant${vs.length === 1 ? '' : 's'} · top: ${_ovEsc(vs[0][0])} (${vs[0][1].qty})` : 'no variants'}</div></td>
+      <td>${g.qty}</td><td style="color:var(--green);font-weight:600">${fmt(g.rev)}</td><td>${g.qty ? fmt(g.rev / g.qty) : '—'}</td>
+      <td style="min-width:90px"><div class="ins-bar"><i style="width:${share.toFixed(1)}%"></i></div></td><td>${range.days ? _insTrendHtml(_insTrend(_insSort === 'qty' ? g.qty : g.rev, pv ? (_insSort === 'qty' ? pv.qty : pv.rev) : 0)) : ''}</td></tr>`;
+  }).join('');
+  return `<div class="ins-kpis">${kpi('Revenue', fmt(totRev), _ovEsc(range.label))}${kpi('Units sold', totQty, `${rows.length} product${rows.length === 1 ? '' : 's'}`)}${kpi('Best seller', top ? _ovEsc(top.base) : '—', top ? `${top.qty} units · ${fmt(top.rev)}` : 'no sales')}</div>
+    <div class="chart-card" style="padding:0;overflow:hidden"><div class="ins-head"><h3 style="margin:0">🏆 Best sellers ${_insQ ? `<span class="calc-hint">matching “${_ovEsc(_insQ)}”</span>` : ''}</h3>
+      <div class="ins-seg">Rank by <button type="button" class="${_insSort === 'rev' ? 'on' : ''}" onclick="insSort('rev')">Revenue</button><button type="button" class="${_insSort === 'qty' ? 'on' : ''}" onclick="insSort('qty')">Units</button></div></div>
+      <div style="overflow-x:auto"><table class="ins-table"><thead><tr><th>#</th><th>Product</th><th>Units</th><th>Revenue</th><th>Avg / unit</th><th></th><th>${range.days ? 'vs previous' : ''}</th></tr></thead>
+      <tbody>${tr || `<tr><td colspan="7" class="calc-hint" style="padding:1rem">No sales found${_insQ ? ' for that search' : ''} in this period.</td></tr>`}</tbody></table></div></div>`;
+}
+
+// ── one product ──
+function _insDetailHtml(range) {
+  const base = _insProduct.base;
+  const all = _insLines(range.from, range.to), lines = all.filter(l => l.base === base);
+  let prev = [];
+  if (range.days && range.from) { const f = new Date(range.from), pt = new Date(f); pt.setDate(f.getDate() - 1); const pf = new Date(pt); pf.setDate(pt.getDate() - (range.days - 1)); prev = _insLines(_insISO(pf), _insISO(pt)).filter(l => l.base === base); }
+  const qty = _insSum(lines, l => l.qty), rev = _insSum(lines, l => l.rev), sales = new Set(lines.map(l => l.sale.id)).size;
+  const dates = lines.map(l => l.date).sort(), first = dates[0], last = dates[dates.length - 1];
+  const vmap = {}; lines.forEach(l => { const v = vmap[l.variant] = vmap[l.variant] || { name: l.variant, qty: 0, rev: 0, last: '' }; v.qty += l.qty; v.rev += l.rev; if (l.date > v.last) v.last = l.date; });
+  const vars = Object.values(vmap).sort((a, b) => b.qty - a.qty || b.rev - a.rev), vmax = vars[0] ? vars[0].qty : 1;
+  const kpi = (l, v, s) => `<div class="ins-kpi"><span>${l}</span><b>${v}</b><em>${s}</em></div>`;
+  const vrows = vars.map((v, i) => `<tr><td><i class="ins-dot" style="background:${_insPalette[Math.min(i, 8)]}"></i>${_ovEsc(v.name === '—' ? 'No variant' : v.name)}${i === 0 && vars.length > 1 ? ' <span class="ins-best">best</span>' : ''}</td><td>${v.qty}</td><td>${qty ? Math.round(v.qty / qty * 100) : 0}%</td><td style="color:var(--green);font-weight:600">${fmt(v.rev)}</td><td>${fmt(v.qty ? v.rev / v.qty : 0)}</td><td style="min-width:90px"><div class="ins-bar"><i style="width:${(v.qty / (vmax || 1) * 100).toFixed(1)}%;background:${_insPalette[Math.min(i, 8)]}"></i></div></td><td class="ins-sub">${_ovEsc(fmtD(v.last))}</td></tr>`).join('');
+  // bought together
+  const ids = new Set(lines.map(l => l.sale.id)), tog = {};
+  all.forEach(l => { if (l.base !== base && ids.has(l.sale.id)) { const g = tog[l.base] = tog[l.base] || { qty: 0 }; g.qty += l.qty; } });
+  const together = Object.entries(tog).sort((a, b) => b[1].qty - a[1].qty).slice(0, 8);
+  // recent sales
+  const recent = [...lines].sort((a, b) => String(b.sale.created_at || b.date).localeCompare(String(a.sale.created_at || a.date))).slice(0, 25);
+  const rrows = recent.map(l => `<tr><td>${_ovEsc(fmtD(l.date))}</td><td>${_ovEsc(l.variant === '—' ? '' : l.variant)}</td><td>${l.qty}</td><td>${fmt(l.rev)}</td><td>${_ovEsc(l.sale.receipt_number || '')}</td><td>${_ovEsc(l.sale.customer_name || '')}</td><td>${_ovEsc(l.sale.payment_type || '')}</td><td><span class="badge badge-blue">${_ovEsc(l.sale.source || '')}</span></td></tr>`).join('');
+  return `<div class="ins-top"><button type="button" class="btn btn-sm btn-outline" onclick="insBack()">← All products</button><h2 style="margin:0">${_ovEsc(base)}</h2><span class="calc-hint">${_ovEsc(range.label)}</span></div>
+    <div class="ins-kpis">${kpi('Units sold', qty, range.days ? `${_insTrendHtml(_insTrend(qty, _insSum(prev, l => l.qty)))} vs previous ${range.days} days` : 'all time')}${kpi('Revenue', fmt(rev), `${sales} sale${sales === 1 ? '' : 's'}`)}${kpi('Average price', qty ? fmt(rev / qty) : '—', 'per unit')}${kpi('Last sold', last ? _ovEsc(fmtD(last)) : '—', first ? `first in range ${_ovEsc(fmtD(first))}` : 'no sales in range')}</div>
+    ${!lines.length ? '<div class="chart-card"><div class="calc-hint">No sales of this product in the selected period — try “All time”.</div></div>' : `
+    <div class="chart-card"><div class="ins-head" style="padding:0 0 .6rem"><h3 style="margin:0">📈 Sales over time</h3><div class="ins-seg"><button type="button" class="${_insMetric === 'qty' ? 'on' : ''}" onclick="insMetric('qty')">Units</button><button type="button" class="${_insMetric === 'rev' ? 'on' : ''}" onclick="insMetric('rev')">Revenue</button></div></div>
+      <div style="height:260px"><canvas id="ins-chart"></canvas></div></div>
+    <div class="chart-card" style="padding:0;overflow:hidden"><div class="ins-head"><h3 style="margin:0">🎨 By colour / variant</h3></div><div style="overflow-x:auto"><table class="ins-table"><thead><tr><th>Variant</th><th>Units</th><th>Share</th><th>Revenue</th><th>Avg / unit</th><th></th><th>Last sold</th></tr></thead><tbody>${vrows}</tbody></table></div></div>
+    ${together.length ? `<div class="chart-card"><h3 style="margin:0 0 .6rem">🛒 Often bought together</h3><div class="ins-chips">${together.map(([n, g]) => `<span class="ins-chip">${_ovEsc(n)} <b>${g.qty}</b></span>`).join('')}</div></div>` : ''}
+    <div class="chart-card" style="padding:0;overflow:hidden"><div class="ins-head"><h3 style="margin:0">🧾 Recent sales <span class="calc-hint">latest ${recent.length}</span></h3></div><div style="overflow-x:auto"><table class="ins-table"><thead><tr><th>Date</th><th>Variant</th><th>Qty</th><th>Amount</th><th>Receipt</th><th>Customer</th><th>Payment</th><th>Source</th></tr></thead><tbody>${rrows}</tbody></table></div></div>`}`;
+}
+function _insDrawChart(range) {
+  const cv = document.getElementById('ins-chart'); if (!cv) return;
+  const lines = _insLines(range.from, range.to).filter(l => l.base === _insProduct.base); if (!lines.length) return;
+  const ds = lines.map(l => l.date).sort(), start = new Date(range.from || ds[0]), end = new Date(range.to || ds[ds.length - 1]);
+  const span = Math.round((end - start) / 864e5) + 1, unit = span <= 45 ? 'day' : span <= 200 ? 'week' : 'month';
+  const key = dstr => { const d = new Date(dstr + 'T00:00:00'); if (unit === 'day') return dstr; if (unit === 'month') return dstr.slice(0, 7); const w = new Date(d); w.setDate(d.getDate() - ((d.getDay() + 6) % 7)); return _insISO(w); };
+  const keys = []; const cur = new Date(start); cur.setHours(0, 0, 0, 0);
+  while (cur <= end && keys.length < 800) { const k = key(_insISO(cur)); if (keys[keys.length - 1] !== k) keys.push(k); cur.setDate(cur.getDate() + 1); }
+  const vt = {}; lines.forEach(l => { vt[l.variant] = (vt[l.variant] || 0) + (_insMetric === 'qty' ? l.qty : l.rev); });
+  const vnames = Object.keys(vt).sort((a, b) => vt[b] - vt[a]), top = vnames.slice(0, 6), hasOther = vnames.length > 6;
+  const sets = [...top, ...(hasOther ? ['Other'] : [])].map((n, i) => ({ label: n === '—' ? 'No variant' : n, data: keys.map(() => 0), backgroundColor: _insPalette[i], stack: 's' }));
+  lines.forEach(l => { const ki = keys.indexOf(key(l.date)); if (ki < 0) return; const si = top.includes(l.variant) ? top.indexOf(l.variant) : sets.length - 1; sets[si].data[ki] += _insMetric === 'qty' ? l.qty : l.rev; });
+  const lab = k => unit === 'month' ? new Date(k + '-01T00:00:00').toLocaleDateString(undefined, { month: 'short', year: '2-digit' }) : new Date(k + 'T00:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+  charts['ins'] = new Chart(cv, { type: 'bar', data: { labels: keys.map(lab), datasets: sets },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: '#94a3b8' } }, tooltip: { callbacks: { label: c => `${c.dataset.label}: ${_insMetric === 'qty' ? c.parsed.y : fmt(c.parsed.y)}` } } },
+      scales: { x: { stacked: true, ticks: { color: '#94a3b8', maxRotation: 0, autoSkip: true }, grid: { display: false } }, y: { stacked: true, beginAtZero: true, ticks: { color: '#94a3b8', precision: 0 }, grid: { color: 'rgba(255,255,255,.06)' } } } } });
+}
+
+// ═══════════════════ LOG A PAST PRINT ═══════════════════
+// Drop finished prints (.gcode / .3mf) on the Done column, or use "＋ Past print": each file becomes a card to check — name, printer, date,
+// colours → rolls, grams, time, and the inventory product it makes. "Approve" then creates the finished plate, takes the filament off the
+// rolls and adds the items to stock, exactly as if the plate had gone through Printing → Done.
+let _retro = [];
+const _retroUid = () => 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+const _retroPad = n => String(n).padStart(2, '0');
+const _retroLocal = d => `${d.getFullYear()}-${_retroPad(d.getMonth() + 1)}-${_retroPad(d.getDate())}T${_retroPad(d.getHours())}:${_retroPad(d.getMinutes())}`;
+const _retroClean = stem => stem.replace(/\.gcode$/i, '').replace(/[_\s]+(PLA|PETG|ABS|ASA|TPU)(?![a-z]).*$/i, '').replace(/[_\s]+\d+h\s*\d*m?\s*\d*g?$/i, '').replace(/_/g, ' ').trim() || stem;
+function _retroPrinter(res, fileName) {
+  const t = `${res.printerText || ''} ${res.generator || ''} ${fileName}`.toLowerCase().replace(/[\s_-]+/g, '');
+  if (/k1se/.test(t)) return 'K1SE';
+  if (/k1c/.test(t)) return 'K1C';
+  if (/snapmaker|\bu1\b|u1/.test(t) && !/k1/.test(t)) return 'U1';
+  if (/hicombo|crealityhi|\bhi\b/.test(t)) return 'Hi Combo';
+  return '';
+}
+// the inventory product whose name matches the file name (and the roll colour) best
+function _retroSuggest(name, fils) {
+  const words = name.toLowerCase().split(/[^a-z0-9]+/).filter(w => w.length > 2 && !/^\d+p?$/.test(w));
+  if (!words.length) return null;
+  const cols = fils.map(f => (filById(f.fil)?.colour1 || '').toLowerCase()).filter(Boolean);
+  // a variant "matches" a roll colour if its name contains the colour or any word of it ("Golden Scarlet" → "scarlet")
+  const colHit = v => { const vn = `${v.variant_name || ''}`.toLowerCase(); return vn && cols.some(c => vn.includes(c) || c.split(/\s+/).some(w => w.length > 2 && vn.includes(w))); };
+  let best = null, bs = 0;
+  _invItems.forEach(r => {
+    const item = `${r.item_name || ''}`.toLowerCase();
+    const nameHits = words.filter(w => item.includes(w) || item.includes(w.replace(/s$/, ''))).length;
+    if (nameHits < Math.max(1, Math.ceil(words.length * 0.6))) return;
+    const s = nameHits * 10 + (colHit(r) ? 5 : 0) - Math.abs(item.length - name.length) * 0.01;
+    if (s > bs) { bs = s; best = r; }
+  });
+  if (!best) return null;
+  // only auto-pick a variant when it fits the colour (or the product has just one); otherwise let the user choose the variant
+  const siblings = _invItems.filter(x => x.item_name === best.item_name);
+  if (siblings.length > 1 && !colHit(best)) return { none: true, name: best.item_name };
+  return best;
+}
+function _retroApplySuggest(r) {
+  if (r.invManual) return;
+  const s = _retroSuggest(r.name, r.fils);
+  const hasRoll = r.fils.some(f => f.fil);
+  if (s && s.none) { r.inv = null; r.invQ = hasRoll ? s.name : ''; }   // variants are only listed once a roll is chosen and nothing fits it
+  else { r.inv = s || null; r.invQ = ''; }
+}
+async function retroFiles(list) {
+  const files = [...(list || [])].filter(f => /\.(gcode|gco|g|3mf)$/i.test(f.name));
+  if (!files.length) { toast('Drop sliced .gcode or .3mf files', 'error'); return; }
+  if (!_filamentsCache) { const r = await db.from('filaments').select('*').order('created_at', { ascending: true }); if (!r.error) _filamentsCache = r.data || []; }
+  await _ensureInventoryData().catch(() => {});
+  for (const f of files) {
+    try { _retro.push(_retroBuild(f, await readSlicerFile(f))); }
+    catch (e) { toast(`${f.name}: ${e.message || 'could not read'}`, 'error'); }
+  }
+  if (_retro.length) { _retroRender(); document.getElementById('modal-retro').classList.add('open'); }
+}
+function _retroBuild(file, res) {
+  const stem = file.name.replace(/\.gcode\.3mf$|\.3mf$|\.gcode$|\.gco$|\.g$/i, '');
+  const name = _retroClean(stem);
+  const fils = (res.filaments || []).map(d => { const id = _rollForDetected(d), f = filById(id); return { d, fil: f && !f.generic ? id : '', grams: d.grams != null ? Math.round(d.grams * 10) / 10 : '' }; });
+  const dt = res.generated ? new Date(res.generated) : new Date(file.lastModified || Date.now());
+  const dup = _pipePlates.some(p => p.slice_file === file.name && p.stage === 'done');
+  const r = { id: _retroUid(), file, fileName: file.name, name, printer: _retroPrinter(res, file.name), date: _retroLocal(dt), minutes: res.minutes ?? '', fils,
+           qty: res.objects && res.objects.length > 1 ? res.objects.length : 1, inv: null, addStock: true, deduct: true, status: 'pending', dup, fromFile: !!res.generated };
+  _retroApplySuggest(r);
+  return r;
+}
+// ── Screenshot of the printer's "Done" screen → read with OCR (Tesseract.js, loaded on demand) ──
+function _retroShotParse(text) {
+  const lines = String(text || '').split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+  const out = { name: '', printer: '', start: null, end: null, minutes: null, grams: null, type: '' };
+  // the title is "<Name>_<MATERIAL>_<time> <grams>g" — find it by that shape, whatever order the screen lays things out in
+  const isMeta = l => /\d{4}\s*[.\-\/]\s*\d{1,2}\s*[.\-\/]\s*\d{1,2}|printer model|printing (start|duration)|^\W{0,3}(done|completed?|finished|failed|cancel)/i.test(l);
+  const mat = /(?:^|[_\s])(PLA|PETG|ABS|ASA|TPU)(?![a-z])/i;
+  let nl = lines.find(l => !isMeta(l) && mat.test(l) && /\d\s*g\s*\W*$/i.test(l))
+        || lines.find(l => !isMeta(l) && mat.test(l))
+        || lines.find(l => !isMeta(l) && /\d\s*g\s*\W*$/i.test(l)) || '';
+  if (!nl) { const di = lines.findIndex(l => /^\W{0,3}(done|completed?|finished)/i.test(l)); nl = di > 0 && !isMeta(lines[di - 1]) ? lines[di - 1] : (lines.find(l => !isMeta(l) && l.length > 3) || ''); }
+  if (nl) {
+    nl = nl.replace(/^[^A-Za-z0-9]+/, '');
+    const g = nl.match(/(\d+(?:\.\d+)?)\s*g\s*\W*$/i) || nl.match(/(\d+(?:\.\d+)?)\s*g\b/i); if (g) out.grams = +g[1];
+    const t = nl.match(/\b(PLA|PETG|ABS|ASA|TPU)\b/i) || nl.match(/_(PLA|PETG|ABS|ASA|TPU)/i); if (t) out.type = t[1].toUpperCase();
+    out.name = _retroClean(nl.replace(/\s+/g, ' ').replace(/[|]/g, 'l'));
+  }
+  const pm = text.match(/Printer\s*Model\s*[:\-]?\s*([A-Za-z0-9 ]{2,14})/i);
+  if (pm) { const raw = pm[1].trim().replace(/\s+/g, '').toLowerCase(); out.printer = PIPE_PRINTERS.find(p => raw.startsWith(p.replace(/\s+/g, '').toLowerCase())) || ''; }
+  const tm = [...String(text).matchAll(/(\d{4})\s*[.\-\/]\s*(\d{1,2})\s*[.\-\/]\s*(\d{1,2})\s+(\d{1,2})\s*[:.]\s*(\d{2})/g)].map(m => new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5]));
+  if (tm[0]) out.start = tm[0]; if (tm[1]) out.end = tm[1];
+  const dm = text.match(/Duration\s*[:\-]?\s*((?:\d+\s*[dhms]\s*)+)/i);
+  if (dm) out.minutes = parseDuration(dm[1]);
+  if (out.minutes == null && out.start && out.end) out.minutes = Math.round((out.end - out.start) / 60000);
+  return out;
+}
+let _tessP = null;
+function _retroTess() {
+  if (window.Tesseract) return Promise.resolve(window.Tesseract);
+  return _tessP || (_tessP = new Promise((res, rej) => { const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'; s.onload = () => res(window.Tesseract); s.onerror = () => { _tessP = null; rej(new Error('could not load the text reader (offline?)')); }; document.head.appendChild(s); }));
+}
+const _retroDataUrl = f => new Promise((res, rej) => { const fr = new FileReader(); fr.onload = () => res(fr.result); fr.onerror = rej; fr.readAsDataURL(f); });
+// Dark-mode printer screens have small, low-contrast text: enlarge, greyscale and flip to dark-on-light before reading
+function _retroPrep(url) {
+  return new Promise(res => {
+    const im = new Image();
+    im.onload = () => {
+      try {
+        const k = Math.max(1, Math.min(4, 3800 / im.width)), c = document.createElement('canvas');
+        c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+        const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(im, 0, 0, c.width, c.height);
+        const d = x.getImageData(0, 0, c.width, c.height), a = d.data; let sum = 0;
+        for (let i = 0; i < a.length; i += 4) { const g = a[i] * .3 + a[i + 1] * .59 + a[i + 2] * .11; a[i] = a[i + 1] = a[i + 2] = g; sum += g; }
+        const dark = sum / (a.length / 4) < 120;
+        for (let i = 0; i < a.length; i += 4) { let g = dark ? 255 - a[i] : a[i]; g = Math.max(0, Math.min(255, (g - 128) * 1.8 + 150)); a[i] = a[i + 1] = a[i + 2] = g; }
+        x.putImageData(d, 0, 0); res(c.toDataURL('image/png'));
+      } catch (e) { res(url); }
+    };
+    im.onerror = () => res(url); im.src = url;
+  });
+}
+// ── SnapMaker U1 export table (Started · File · Status · Print hours · Sliced est. · Filament used · Sliced weight · Colours · Filament types · Job ID) ──
+// Always a U1. One row = one finished print; cancelled/failed rows are ignored.
+function _retroSnapParse(text, now) {
+  now = now || new Date();
+  const rows = []; let skipped = 0;
+  String(text || '').split(/\r?\n/).forEach(line => {
+    // the time may lose its colon in the scan ("937" = 9:37); the reader also often drops decimal points (3.64 → 364, 26.2 → 262)
+    const dm = line.match(/(\d{1,2})\s*[\/.]\s*(\d{1,2})\s+(\d{1,2})\s*[:.]?\s*(\d{2})(?!\d)/), sm = line.match(/\b(completed?|cancell?ed|failed|stopped|aborted)\b/i);
+    if (!dm || !sm || sm.index < dm.index) return;
+    const after = line.slice(sm.index + sm[0].length);
+    if (!/^complete/i.test(sm[1])) { skipped++; return; }
+    const k0 = after.search(/[A-Za-z#(\[]/), head = k0 < 0 ? after : after.slice(0, k0), tk = head.match(/\d+(?:\.\d+)?/g) || [];
+    if (tk.length < 2) return;
+    const dec = (t, d) => t == null ? NaN : t.includes('.') ? parseFloat(t) : parseFloat(t) / d;
+    const nums = [null, dec(tk[0], 100), dec(tk[1], 100), dec(tk[2], 10), dec(tk[3], 10)];
+    const file = line.slice(dm.index + dm[0].length, sm.index).trim().replace(/^&(?=\d+p\b)/, '6');
+    // layout B: "Beige (#D3C5A3) 26.2  Olive (#977328) 14.9 …" — colour name, hex and grams per colour
+    const cols = [...(k0 < 0 ? '' : after.slice(k0)).matchAll(/([A-Za-z][A-Za-z' -]*?)\s*[(\[]\s*(#[0-9A-Fa-f]{6})\s*[)\]]\s*(\d+(?:\.\d+)?)?/g)].map(m => ({ name: m[1].trim(), hex: m[2], g: m[3] != null ? dec(m[3], 10) : null }));
+    const hexes = cols.length ? cols.map(c => c.hex) : after.match(/#[0-9A-Fa-f]{6}/g) || [];
+    const tm = after.match(/\b(?:PLA|PETG|ABS|ASA|TPU)\b(?:\s*[;:,]\s*(?:PLA|PETG|ABS|ASA|TPU)\b)*/i) || file.match(/_(PLA|PETG|ABS|ASA|TPU)(?![a-z])/i);
+    const types = tm ? (tm[0].replace(/^_/, '')).split(/\s*[;:,]\s*/).map(s => s.toUpperCase()) : [];
+    const job = cols.length ? '' : (after.match(/(\d+)\s*$/) || [])[1] || '';
+    let start = new Date(now.getFullYear(), +dm[1] - 1, +dm[2], +dm[3], +dm[4]);
+    if (start - now > 2 * 86400000) start = new Date(now.getFullYear() - 1, +dm[1] - 1, +dm[2], +dm[3], +dm[4]);   // no year on the sheet
+    const minutes = Math.round(nums[1] * 60);
+    const used = cols.length && cols.every(c => c.g != null) ? Math.round(cols.reduce((s, c) => s + c.g, 0) * 10) / 10 : nums[3];   // the per-colour grams are the reliable figures
+    rows.push({ start, minutes, end: new Date(start.getTime() + minutes * 60000), used, weight: nums[4], file, hexes, types, job, cols });
+  });
+  return { rows, skipped };
+}
+async function _retroOcr(T, img, psm) {
+  if (!psm) return (await T.recognize(img, 'eng')).data.text;
+  const w = await T.createWorker('eng');
+  try { await w.setParameters({ tessedit_pageseg_mode: String(psm), preserve_interword_spaces: '1' }); return (await w.recognize(img)).data.text; }
+  finally { await w.terminate().catch(() => {}); }
+}
+function _retroSnapCards(snap, url) {
+  return snap.rows.map((s, i) => {
+    const n = Math.max(s.hexes.length, s.types.length, 1), perColour = s.cols.length && s.cols.every(c => c.g != null);
+    const fils = Array.from({ length: n }, (_, k) => { const d = { type: s.types[k] || s.types[0] || 'PLA', hex: s.hexes[k] || '#888', name: s.cols[k]?.name || '' }, id = s.hexes[k] ? _rollForDetected(d) : '', f = id ? filById(id) : null; return { d, fil: f && !f.generic ? id : '', grams: perColour ? s.cols[k].g : n === 1 ? Math.round(s.used * 10) / 10 : '' }; });
+    const name = _retroClean(s.file.replace(/\s+/g, ' ').replace(/^[^A-Za-z0-9]+/, ''));
+    const dup = !!s.job && _pipePlates.some(p => (p.notes || '').includes('U1 job ' + s.job + ')'));
+    const r = { id: _retroUid(), file: null, shot: i === 0 ? url : null, fileName: 'U1 job ' + s.job, slice: s.file || null, jobId: s.job, name, printer: 'U1', date: _retroLocal(s.end), startDate: s.start, minutes: s.minutes, fils,
+      totalG: n > 1 && !perColour ? Math.round(s.used * 10) / 10 : null, qty: 1, inv: null, addStock: true, deduct: true, status: 'pending', dup, fromFile: true, ocr: 'ok', snap: true };
+    _retroApplySuggest(r);
+    return r;
+  });
+}
+function retroSplit(id) {
+  const r = _retroGet(id); if (!r || !r.totalG) return;
+  const n = r.fils.length; r.fils.forEach((f, i) => { f.grams = Math.round(r.totalG / n * 10) / 10; });
+  _retroRender();
+}
+function retroShotOpen() {
+  _retroRender(); document.getElementById('modal-retro').classList.add('open');
+  const z = document.getElementById('rt-shot'); if (z) z.focus();
+}
+async function retroShots(list) {
+  const files = [...(list || [])].filter(f => /^image\//.test(f.type));
+  if (!files.length) { toast('Paste or choose an image', 'error'); return; }
+  if (!_filamentsCache) { const r = await db.from('filaments').select('*').order('created_at', { ascending: true }); if (!r.error) _filamentsCache = r.data || []; }
+  await _ensureInventoryData().catch(() => {});
+  for (const f of files) {
+    const url = await _retroDataUrl(f);
+    const r = { id: _retroUid(), file: null, shot: url, fileName: 'Screenshot', name: '', printer: '', date: _retroLocal(new Date()), minutes: '', fils: [{ d: { type: 'PLA', hex: '#888' }, fil: '', grams: '' }],
+      qty: 1, inv: null, addStock: true, deduct: true, status: 'pending', dup: false, fromFile: false, ocr: 'reading' };
+    _retro.push(r); retroShotOpen();
+    (async () => {
+      try {
+        const T = await _retroTess();
+        const prepped = await _retroPrep(url);
+        let text = await _retroOcr(T, prepped);
+        let snap = _retroSnapParse(text);
+        // a table (SnapMaker U1 sheet) reads better as one block of rows
+        if (!snap.rows.length && /sliced|job\s*id|filament\s*types|#[0-9a-f]{6}/i.test(text)) { text = await _retroOcr(T, prepped, 6); snap = _retroSnapParse(text); }
+        if (snap.rows.length) {
+          const cards = _retroSnapCards(snap, url), at = _retro.findIndex(x => x.id === r.id);
+          if (at >= 0) _retro.splice(at, 1, ...cards);
+          if (snap.skipped) toast(`${snap.skipped} cancelled/failed row${snap.skipped === 1 ? '' : 's'} ignored`, 'info');
+          _retroRender(); return;
+        }
+        if (/cancell?ed|failed/i.test(text) && /job\s*id|sliced/i.test(text)) { r.ocr = 'snapnone'; _retroRender(); return; }
+        const data = { text };
+        const p = _retroShotParse(data.text);
+        if (!p.printer) p.printer = _retroPrinter({ printerText: '', generator: '' }, String(data.text).match(/\b(K1\s?SE|K1\s?C|U1|Hi\s?Combo)\b/i)?.[1] || '');
+        if (p.name) r.name = p.name;
+        if (p.printer) r.printer = p.printer;
+        if (p.end) r.date = _retroLocal(p.end); else if (p.start && p.minutes) r.date = _retroLocal(new Date(p.start.getTime() + p.minutes * 60000));
+        if (p.start) r.startDate = p.start;
+        if (p.minutes != null) r.minutes = p.minutes;
+        if (p.type) r.fils[0].d.type = p.type;
+        if (p.grams != null) r.fils[0].grams = p.grams;
+        _retroApplySuggest(r);
+        r.fromFile = true; r.ocr = (p.name || p.end || p.minutes != null) ? 'ok' : 'none';
+      } catch (e) { r.ocr = 'fail:' + (e.message || e); }
+      if (_retroGet(r.id)) _retroRender();
+    })();
+  }
+  _retroRender();
+}
+document.addEventListener('paste', e => {
+  const items = [...(e.clipboardData?.items || [])].filter(i => i.kind === 'file' && /^image\//.test(i.type));
+  if (!items.length) return;
+  const modalOpen = document.getElementById('modal-retro')?.classList.contains('open');
+  const onBoard = document.getElementById('page-pipeline')?.classList.contains('active');
+  const tag = (e.target?.tagName || '').toLowerCase();
+  if (!modalOpen && (!onBoard || tag === 'input' || tag === 'textarea')) return;
+  e.preventDefault(); retroShots(items.map(i => i.getAsFile()).filter(Boolean));
+});
+function retroClose() { document.getElementById('modal-retro').classList.remove('open'); _retro = []; }
+const _retroGet = id => _retro.find(r => r.id === id);
+function retroSet(id, k, v) { const r = _retroGet(id); if (r) { r[k] = v; if (k === 'date' || k === 'minutes') r.startDate = null; } }
+function retroSetFil(id, i, k, v) { const r = _retroGet(id); if (r && r.fils[i]) r.fils[i][k] = v; }
+function retroSkip(id) { _retro = _retro.filter(r => r.id !== id); _retroRender(); }   // stays open so you can paste another
+// Searchable roll picker (same look as the plate editor's filament picker): search, or Browse by type — nothing listed until you ask
+function _retroFilBox(r, i) {
+  const f = r.fils[i], cur = f.fil ? filById(f.fil) : null, k = `${_invJs(r.id)}',${i}`;
+  if (cur && !f.edit) return `<div class="pe-fil-cur">${filSpool(cur, 22, '')}<span class="t"><strong>${_ovEsc(filLabel(cur))}</strong><span>${_ovEsc([cur.brand, cur.roll_size, `on hand ${_spoolsText(cur.open_spools)}`].filter(Boolean).join(' · '))}</span></span>
+    <button type="button" class="btn btn-sm btn-outline" onclick="retroFilEdit('${k},true)">Change</button></div>
+    <div class="rt-spools"><span class="calc-hint">Take it from:</span>
+      <button type="button" class="rt-sp${Number.isInteger(f.spool) ? '' : ' on'}" onclick="retroFilSpool('${k},-1)">Auto <em>smallest opened first</em></button>
+      ${(Array.isArray(cur.open_spools) ? cur.open_spools : []).map((s, si) => `<button type="button" class="rt-sp${f.spool === si ? ' on' : ''}" onclick="retroFilSpool('${k},${si})">Spool ${si + 1} <em>${_ovEsc(String(s).toLowerCase() === 'full' ? 'full roll' : s)}</em></button>`).join('')}</div>`;
+  return `<div class="pe-add-search"><span class="ic">🔍</span><input type="text" id="rt-fq-${_ovEsc(r.id)}-${i}" placeholder="Search filament — e.g. “pla black” or a brand" autocomplete="off" value="${_ovEsc(f.q || '')}"
+      oninput="retroFilQ('${k},this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();document.querySelector('#rt-fres-${_ovEsc(r.id)}-${i} .pmf-chip')?.click()}"><button type="button" class="pe-browse${f.browse ? ' on' : ''}" onclick="retroFilBrowse('${k})">Browse ▾</button></div>
+    <div id="rt-fres-${_ovEsc(r.id)}-${i}">${_retroFilRes(r, i)}</div>${cur ? `<button type="button" class="if-link" onclick="retroFilEdit('${k},false)">Keep ${_ovEsc(filLabel(cur))}</button>` : ''}`;
+}
+function _retroFilChip(r, i, f, sel) {
+  const sub = [f.brand || 'Unknown brand', (f.colour_variant && f.colour_variant !== 'Single') ? f.colour_variant : '', f.roll_size || '', `on hand ${_spoolsText(f.open_spools)}`].filter(Boolean).join(' · ');
+  return `<button type="button" class="pmf-chip${sel ? ' sel' : ''}" title="${_ovEsc(filTitle(f))}" onclick="retroFilSet('${_invJs(r.id)}',${i},'${_invJs(f.id)}')">${filSpool(f, 20, '')}<span class="t"><strong>${_ovEsc(f.colour1 || '(no colour)')} <em class="pe-ty">${_ovEsc(f.material_type || '')}</em></strong><span class="s">${_ovEsc(sub)}</span></span>${sel ? '<span class="tick">✓</span>' : ''}</button>`;
+}
+function _retroFilRes(r, i) {
+  const f = r.fils[i], lib = _filamentsCache || [], tokens = String(f.q || '').toLowerCase().split(/\s+/).filter(Boolean);
+  if (tokens.length) {
+    const hits = lib.filter(x => tokens.every(t => filHay(x).includes(t))).sort(_pmfSort);
+    if (!hits.length) return `<div class="pe-note">No filament matches “${_ovEsc(f.q)}”.</div>`;
+    return `<div class="pmf-grid">${hits.slice(0, 18).map(x => _retroFilChip(r, i, x, x.id === f.fil)).join('')}</div>${hits.length > 18 ? `<div class="pe-more">+${hits.length - 18} more — keep typing</div>` : ''}`;
+  }
+  if (!f.browse) return '';
+  const types = _pmFilTypeList().filter(x => x.rolls);
+  if (!types.length) return '<div class="pe-note">No filaments in your library yet — add them on the Filaments page.</div>';
+  const want = f.btype || (f.d.type || '').toUpperCase(), t = (types.find(x => String(x.t).toUpperCase() === want) || types[0]).t;
+  return `<div class="pmf-tabs" style="margin:.5rem 0">${types.map(x => `<button type="button" class="pmf-tab${x.t === t ? ' on' : ''}" onclick="retroFilType('${_invJs(r.id)}',${i},'${_invJs(x.t)}')">${_ovEsc(x.t)}</button>`).join('')}</div>
+    <div class="pmf-grid">${lib.filter(x => x.material_type === t).sort(_pmfSort).map(x => _retroFilChip(r, i, x, x.id === f.fil)).join('')}</div>`;
+}
+function _retroFilRefresh(id, i) { const r = _retroGet(id), box = document.getElementById(`rt-fres-${id}-${i}`); if (r && box) box.innerHTML = _retroFilRes(r, i); }
+function retroFilEdit(id, i, on) { const r = _retroGet(id); if (!r) return; Object.assign(r.fils[i], { edit: on, q: '', browse: false }); _retroRender(); if (on) document.getElementById(`rt-fq-${id}-${i}`)?.focus(); }
+function retroFilQ(id, i, v) { const r = _retroGet(id); if (!r) return; r.fils[i].q = v; _retroFilRefresh(id, i); }
+function retroFilBrowse(id, i) { const r = _retroGet(id); if (!r) return; r.fils[i].browse = !r.fils[i].browse; _retroFilRefresh(id, i); document.querySelector(`#rt-fres-${id}-${i}`)?.previousElementSibling?.querySelector('.pe-browse')?.classList.toggle('on', r.fils[i].browse); }
+function retroFilType(id, i, t) { const r = _retroGet(id); if (!r) return; r.fils[i].btype = String(t).toUpperCase(); _retroFilRefresh(id, i); }
+function retroFilSet(id, i, fid) { const r = _retroGet(id); if (!r) return; Object.assign(r.fils[i], { fil: fid, spool: undefined, edit: false, q: '', browse: false }); _retroApplySuggest(r); _retroRender(); }
+function retroFilSpool(id, i, si) { const r = _retroGet(id); if (!r) return; r.fils[i].spool = si >= 0 ? si : undefined; _retroRender(); }
+function retroKind(id, part) { const r = _retroGet(id); if (r) { r.part = !!part; _retroRender(); } }
+function retroInvFind(id) {
+  const r = _retroGet(id), box = document.getElementById('rt-invl-' + id); if (!r || !box) return;
+  const tokens = (document.getElementById('rt-inv-' + id)?.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = tokens.length ? _invItems.filter(x => { const h = _pmInvHay(x); return tokens.every(t => h.includes(t)); }).slice(0, 12) : [];
+  box.innerHTML = rows.map(x => `<div class="mc-prod" onclick="retroInvPick('${_invJs(id)}','${_invJs(x.variant_id)}')"><strong>${_ovEsc(x.item_name || '')}${x.variant_name ? ` <em>${_ovEsc(x.variant_name)}</em>` : ''}</strong><span>${_cliStock(x.variant_id)} in stock</span></div>`).join('');
+}
+function retroInvPick(id, vid) { const r = _retroGet(id); if (!r) return; r.invManual = true; r.inv =_invItems.find(x => x.variant_id === vid) || null; _retroRender(); }
+function retroInvClear(id) { const r = _retroGet(id); if (r) { r.invManual = true; r.inv = null; r.invQ = ''; _retroRender(); } }
+
+function _retroCard(r) {
+  if (r.status === 'done') return `<div class="rt-card done"><strong>✓ ${_ovEsc(r.name)}</strong> <span class="calc-hint">added — filament deducted${r.part ? ', logged as a part' : r.inv && r.addStock ? ', stock updated' : ''}</span></div>`;
+  const fils = r.fils.length ? r.fils.map((f, i) => `<div class="rt-fil"><span class="rt-dot" style="background:${_ovEsc(f.d.hex || '#888')}"></span><span class="rt-type">${_ovEsc(f.d.type || 'Filament')}${f.d.name ? ' · ' + _ovEsc(f.d.name) : ''}</span>
+      <input type="number" min="0" step="0.1" class="calc-in rt-g" value="${_ovEsc(f.grams)}" oninput="retroSetFil('${_invJs(r.id)}',${i},'grams',this.value)"><span class="calc-hint">g</span></div>
+      <div class="rt-fpick">${_retroFilBox(r, i)}</div>`).join('')
+    : '<div class="calc-hint">No filament amounts in this file — the print is still added, with no filament deducted.</div>';
+  const pk = _invJs(r.id);
+  return `<div class="rt-card">
+    ${r.dup ? '<div class="cr-warn" style="margin-bottom:.6rem">A done plate already uses this file name — approving adds another one.</div>' : ''}
+    ${r.shot ? `<div class="rt-thumbwrap"><img class="rt-thumb" src="${r.shot}" alt=""><button type="button" class="rt-thumbx" title="Remove this screenshot" onclick="retroSkip('${pk}')">✕ Remove</button></div>${r.ocr === 'reading' ? '<div class="rt-ocr">⏳ Reading the screenshot… (first time takes a few seconds)</div>' : r.ocr === 'snapnone' ? '<div class="rt-ocr">Only cancelled/failed prints found in this screenshot — nothing to add. Remove it and paste another.</div>' : r.ocr === 'ok' && r.snap ? '<div class="calc-hint" style="margin-bottom:.5rem">SnapMaker U1 sheet — one card per completed print. Cancelled rows were ignored.</div>' : r.ocr === 'ok' ? '<div class="calc-hint" style="margin-bottom:.5rem">Read from the screenshot — check the details below, then pick the roll(s). Grams on the screen are the print total.</div>' : `<div class="rt-ocr">${r.ocr === 'none' ? 'Couldn’t read anything useful from this image — fill in the details below.' : 'Couldn’t read the screenshot (' + _ovEsc(String(r.ocr).replace('fail:', '')) + ') — fill in the details below.'}</div>`}` : `<div class="rt-file">📄 ${_ovEsc(r.fileName)}</div>`}
+    <div class="calc-grid2"><div class="form-group"><label>Name</label><input type="text" class="calc-in" value="${_ovEsc(r.name)}" oninput="retroSet('${pk}','name',this.value)"></div>
+      <div class="form-group"><label>Printer</label><select class="calc-in" onchange="retroSet('${pk}','printer',this.value)"><option value="">—</option>${PIPE_PRINTERS.map(p => `<option${p === r.printer ? ' selected' : ''}>${_ovEsc(p)}</option>`).join('')}</select></div>
+      <div class="form-group"><label>Finished on <span class="calc-hint">${r.fromFile ? 'from the file’s slice date — change it if you know the real time' : 'from the file’s date — change it if needed'}</span></label><input type="datetime-local" class="calc-in" value="${_ovEsc(r.date)}" oninput="retroSet('${pk}','date',this.value)"></div>
+      <div class="form-group"><label>Print time</label><input type="text" class="calc-in" value="${r.minutes !== '' ? _ovEsc(fmtDuration(r.minutes)) : ''}" placeholder="e.g. 2h 40m" oninput="retroSet('${pk}','minutes',parseDuration(this.value))"></div></div>
+    <div class="rt-sec">Filament used</div>${r.totalG ? `<div class="calc-hint" style="margin-bottom:.4rem">The sheet gives the total only: <b>${_ovEsc(r.totalG)} g</b> across ${r.fils.length} colours — enter each colour’s grams, or <button type="button" class="if-link" onclick="retroSplit('${pk}')">split evenly</button>.</div>` : ''}${fils}
+    <div class="rt-sec">Makes <span class="calc-hint">the inventory product this adds to</span></div>
+    ${r.part ? `<div class="calc-hint" style="margin:.3rem 0 .6rem">🧩 Marked as a part — it’s logged in History and the filament is deducted, but nothing is added to stock.</div>` : r.inv ?`<div class="rt-inv">📦 <b>${_ovEsc(r.inv.item_name || '')}${r.inv.variant_name ? ' — ' + _ovEsc(r.inv.variant_name) : ''}</b> <span class="calc-hint">${_cliStock(r.inv.variant_id)} in stock now</span> <button type="button" class="if-link" onclick="retroInvClear('${pk}')">change</button></div>`
+      : `<input id="rt-inv-${_ovEsc(r.id)}" type="text" class="calc-in" placeholder="Search your inventory (optional)…" autocomplete="off" value="${_ovEsc(r.invQ || '')}" oninput="retroInvFind('${pk}')"><div id="rt-invl-${_ovEsc(r.id)}" class="mc-list"></div>`}
+    <div class="rt-row"><label>Quantity made <input type="number" min="1" step="1" class="calc-in rt-q" value="${_ovEsc(r.qty)}" oninput="retroSet('${pk}','qty',this.value)"></label>
+      ${r.part ? '' : `<label class="cli-check"><input type="checkbox" ${r.addStock ? 'checked' : ''} onchange="retroSet('${pk}','addStock',this.checked)"> Add to stock</label>`}
+      <label class="cli-check"><input type="checkbox" ${r.deduct ? 'checked' : ''} onchange="retroSet('${pk}','deduct',this.checked)"> Deduct filament</label>
+      <label class="cli-check"><input type="checkbox" ${r.part ? 'checked' : ''} onchange="retroKind('${pk}',this.checked)"> 🧩 Mark as part</label></div>
+    <div class="rt-act"><button type="button" class="btn btn-sm btn-outline" onclick="retroClose()">Close</button><button type="button" class="btn btn-sm btn-green" onclick="retroApprove('${pk}')">✓ Approve &amp; add</button></div></div>`;
+}
+function _retroRender() {
+  const body = document.getElementById('rt-body'); if (!body) return;
+  const pending = _retro.filter(r => r.status === 'pending').length;
+  const zone = document.getElementById('rt-shot'); if (zone) zone.style.display = _retro.length ? 'none' : '';   // only offered while nothing is loaded
+  body.innerHTML =_retro.map(_retroCard).join('') || '<div class="calc-hint">Nothing to review.</div>';
+  _retro.forEach(r => { if (r.invQ && !r.inv && r.status === 'pending') retroInvFind(r.id); });   // product name known, variant not: list its variants to choose from
+  const all = document.getElementById('rt-all'); if (all) { all.style.display = pending > 1 ? '' : 'none'; all.textContent = `✓ Approve all ${pending}`; }
+}
+async function _retroInsert(table, row, optional) {
+  const p = { ...row };
+  for (let i = 0; i <= optional.length; i++) {
+    const { data, error } = await db.from(table).insert([p]).select().single();
+    if (!error) return { data };
+    const miss = optional.find(k => k in p && error.message.includes(k));
+    if (!miss) return { error };
+    delete p[miss];
+  }
+  return { error: { message: 'insert failed' } };
+}
+async function retroApprove(id) {
+  const r = _retroGet(id); if (!r || r.status !== 'pending') return false;
+  const name = String(r.name || '').trim(), qty = parseInt(r.qty, 10) || 1;
+  if (!name) { toast('Give the print a name', 'error'); return false; }
+  const when = new Date(r.date); if (isNaN(when)) { toast('Check the finished date', 'error'); return false; }
+  const minutes = r.minutes === '' || Number.isNaN(+r.minutes) ? null : Math.round(+r.minutes);
+  const used = r.fils.filter(f => f.fil && +f.grams > 0).map(f => ({ fil: f.fil, grams: Math.round(+f.grams * 10) / 10, spool: Number.isInteger(f.spool) ? f.spool : undefined }));
+  const skipped = r.fils.filter(f => !f.fil && +f.grams > 0).length;
+  const total = used.reduce((s, u) => s + u.grams, 0), at = when.toISOString();
+  const started = r.startDate && !isNaN(r.startDate) ? r.startDate.toISOString() : minutes ? new Date(when.getTime() - minutes * 60000).toISOString() : null;
+  const log = [{ at, outcome: 'done', printer: r.printer || null, used, minutes, items: [{ name, qty }], notes: 'Logged retrospectively from ' + (r.shot ? 'a screenshot' : r.fileName) }];
+  const plateRow = { name, stage: 'done', printer_name: r.printer || null, completed_at: at, started_at: started, grams_used: total || null, filament_used: used, print_log: log, slice_file: r.slice !== undefined ? r.slice : r.shot ? null : r.fileName, notes: 'Logged retrospectively' + (r.jobId ? ` (U1 job ${r.jobId})` : '') };
+  const pr = await _retroInsert('print_plates', plateRow, ['print_log', 'filament_used', 'started_at', 'slice_file', 'grams_used', 'notes', 'completed_at']);
+  if (pr.error) { toast('Could not add the plate: ' + pr.error.message, 'error'); return false; }
+  const plate = pr.data;
+  const cols = used.map(u => u.fil);
+  const modelRow = { name, qty_needed: qty, plate_id: plate.id, filament_ids: cols, filament_id: cols[0] || null, grams_per_unit: total ? Math.round(total / qty * 10) / 10 : null, print_minutes: minutes ? Math.round(minutes / qty) : null };
+  if (r.inv && !r.part) { modelRow.inventory_variant_id = r.inv.variant_id; if (r.inv.loyverse_id) modelRow.inventory_loyverse_id = r.inv.loyverse_id; }
+  const mr = await _retroInsert('print_models', modelRow, ['inventory_variant_id', 'inventory_loyverse_id', 'filament_ids', 'filament_id', 'grams_per_unit', 'print_minutes']);
+  let model = null;
+  if (mr.error) toast('Plate added, but the item on it could not be: ' + mr.error.message, 'error');
+  else {
+    model = mr.data;
+    const plan = { v: 2, cols, grams: { [model.id]: Object.fromEntries(used.map(u => [u.fil, u.grams])) }, minutes };
+    const up = await db.from('print_plates').update({ filament_plan: plan }).eq('id', plate.id);
+    if (!up.error) plate.filament_plan = plan;
+    _pipeModels.unshift(model);
+  }
+  _pipePlates.unshift(plate);
+  let warn = [];
+  if (r.deduct && used.length) warn = await _deductFilament(used);
+  let partMsg = '';
+  if (r.part) partMsg = ', logged as a part (no stock added)';
+  if (r.inv && !r.part && r.addStock) { await _ensureInventoryData().catch(() => {}); await adjustStock(r.inv.variant_id, r.inv.item_name || name, r.inv.variant_name || '', qty, 'print_complete', 'Retrospective print logged: ' + name); }
+  r.status = 'done';
+  renderPipeline(); _retroRender();
+  toast(`“${name}” added${r.deduct && used.length ? ` — ${fmtGrams(total)} deducted` : ''}${r.inv && !r.part && r.addStock ? `, +${qty} stock` : ''}${partMsg}${skipped ? ` (${skipped} filament with no roll chosen wasn’t deducted)` : ''}`, warn.length || skipped ? 'info' : 'success');
+  if (warn.length) toast('Check: ' + warn.join('; '), 'error');
+  if (!_retro.some(x => x.status === 'pending')) setTimeout(() => { if (!_retro.some(x => x.status === 'pending')) { document.getElementById('modal-retro').classList.remove('open'); _retro = []; } }, 900);
+  return true;
+}
+async function retroApproveAll() { for (const r of _retro.filter(x => x.status === 'pending')) { if (!(await retroApprove(r.id))) break; } }
+// drop files on the Done / History columns
+['pipe-col-done', 'pipe-col-history'].forEach(cls => {
+  const col = document.querySelector('.' + (cls === 'pipe-col-done' ? 'pipe-col.pipe-col-done' : 'pipe-col.pipe-col-history')); if (!col) return;
+  const isFiles = e => e.dataTransfer && [...(e.dataTransfer.types || [])].includes('Files');
+  col.addEventListener('dragover', e => { if (isFiles(e)) { e.preventDefault(); col.classList.add('retro-over'); } });
+  col.addEventListener('dragleave', e => { if (!col.contains(e.relatedTarget)) col.classList.remove('retro-over'); });
+  col.addEventListener('drop', e => { if (isFiles(e)) { e.preventDefault(); e.stopPropagation(); col.classList.remove('retro-over'); retroFiles(e.dataTransfer.files); } }, true);
+});
+
+// ═══════════════════ PARTS ═══════════════════
+// A print can be a *part*: not a product yet. Parts are counted by name; later you assemble some of them into a product,
+// which uses the parts up and adds the finished product to stock.
+const _PART_SQL = `create table if not exists public.print_parts (
+  id uuid primary key default gen_random_uuid(),
+  created_at timestamptz not null default now(),
+  name text not null,
+  qty integer not null default 0,
+  notes text
+);
+alter table public.print_parts enable row level security;
+drop policy if exists "signed-in users manage print_parts" on public.print_parts;
+create policy "signed-in users manage print_parts" on public.print_parts for all to authenticated using (true) with check (true);
+grant select, insert, update, delete on table public.print_parts to authenticated;
+notify pgrst, 'reload schema';`;
+let _parts = [], _partsReady = null, _pa = { sel: {}, inv: null, qty: 1 };
+async function partsLoad() {
+  const r = await db.from('print_parts').select('*').order('name', { ascending: true });
+  _partsReady = !r.error; _parts = r.data || [];
+  return _partsReady;
+}
+async function partsAdd(name, qty) {
+  if (_partsReady !== true && !(await partsLoad())) { toast('Parts need a table first — open 🧩 Parts to copy the SQL', 'error'); return false; }
+  const ex = _parts.find(p => p.name.trim().toLowerCase() === name.trim().toLowerCase());
+  if (ex) {
+    const { data, error } = await db.from('print_parts').update({ qty: (+ex.qty || 0) + qty }).eq('id', ex.id).select();
+    if (error || !data?.length) { toast('Could not update the part: ' + (error?.message || 'blocked by the database'), 'error'); return false; }
+    ex.qty = data[0].qty; return true;
+  }
+  const { data, error } = await db.from('print_parts').insert([{ name: name.trim(), qty }]).select().single();
+  if (error) { toast('Could not add the part: ' + error.message, 'error'); return false; }
+  _parts.push(data); _parts.sort((a, b) => a.name.localeCompare(b.name)); return true;
+}
+async function partsOpen() {
+  document.getElementById('modal-parts').classList.add('open');
+  document.getElementById('pt-body').innerHTML = '<div class="calc-hint">Loading…</div>';
+  await Promise.all([partsLoad(), _ensureInventoryData().catch(() => {})]);
+  _pa = { sel: {}, inv: null, qty: 1 };
+  _partsRender();
+}
+function partsClose() { document.getElementById('modal-parts').classList.remove('open'); }
+function partsCopySql() { navigator.clipboard?.writeText(_PART_SQL).then(() => toast('SQL copied — paste it into the Supabase SQL Editor and run it', 'success'), () => toast('Could not copy', 'error')); }
+function _partsRender() {
+  const body = document.getElementById('pt-body'); if (!body) return;
+  if (_partsReady === false) { body.innerHTML = `<p class="calc-hint" style="margin:.4rem 0 1rem">Parts need a small table first. Run this once in the Supabase SQL Editor, then reopen Parts.</p><button type="button" class="btn btn-green" onclick="partsCopySql()">Copy the SQL</button>`; return; }
+  const rows = _parts.map(p => { const pid = _invJs(p.id), on = p.id in _pa.sel;
+    return `<div class="pt-row"><label class="cli-check"><input type="checkbox" ${on ? 'checked' : ''} onchange="partsPick('${pid}',this.checked)"> <b>${_ovEsc(p.name)}</b></label>
+      <span class="pt-q"><button type="button" class="rt-sp" onclick="partsAdj('${pid}',-1)">−</button><b>${+p.qty || 0}</b><button type="button" class="rt-sp" onclick="partsAdj('${pid}',1)">＋</button></span>
+      ${on ? `<label class="calc-hint">per product <input type="number" min="1" step="1" class="calc-in rt-q" value="${_pa.sel[p.id]}" oninput="_pa.sel['${pid}']=Math.max(1,parseInt(this.value,10)||1)"></label>` : ''}
+      <button type="button" class="if-link" onclick="partsDel('${pid}')">remove</button></div>`; }).join('');
+  const inv = _pa.inv;
+  body.innerHTML = `<div class="calc-hint" style="margin-bottom:.8rem">Printed pieces that aren’t a product on their own yet. Tick the parts that make up a product, say how many go into one, and assemble.</div>
+    ${rows || '<div class="calc-hint" style="padding:.6rem 0">No parts yet — on a past-print card choose “🧩 A part”, or add one below.</div>'}
+    <div class="pt-add"><input id="pt-new" type="text" class="calc-in" placeholder="Add a part by hand — name"><input id="pt-newq" type="number" min="1" value="1" class="calc-in rt-q"><button type="button" class="btn btn-sm btn-outline" onclick="partsNew()">＋ Add</button></div>
+    <div class="rt-sec">Assemble into a product</div>
+    ${inv ? `<div class="rt-inv">📦 <b>${_ovEsc(inv.item_name || '')}${inv.variant_name ? ' — ' + _ovEsc(inv.variant_name) : ''}</b> <span class="calc-hint">${_cliStock(inv.variant_id)} in stock now</span> <button type="button" class="if-link" onclick="_pa.inv=null;_partsRender()">change</button></div>`
+      : `<input id="pt-inv" type="text" class="calc-in" placeholder="Search the product you’re building…" autocomplete="off" oninput="partsInvFind()"><div id="pt-invl" class="mc-list"></div>`}
+    <div class="rt-row"><label>How many to build <input type="number" min="1" step="1" class="calc-in rt-q" value="${_pa.qty}" oninput="_pa.qty=Math.max(1,parseInt(this.value,10)||1)"></label></div>
+    <div class="form-actions"><button type="button" class="btn btn-outline" onclick="partsClose()">Close</button><button type="button" class="btn btn-green" onclick="partsAssemble()">🔧 Assemble &amp; add to stock</button></div>`;
+}
+function partsPick(id, on) { if (on) _pa.sel[id] = _pa.sel[id] || 1; else delete _pa.sel[id]; _partsRender(); }
+function partsInvFind() {
+  const box = document.getElementById('pt-invl'); if (!box) return;
+  const tokens = (document.getElementById('pt-inv')?.value || '').toLowerCase().split(/\s+/).filter(Boolean);
+  const rows = tokens.length ? _invItems.filter(x => { const h = _pmInvHay(x); return tokens.every(t => h.includes(t)); }).slice(0, 12) : [];
+  box.innerHTML = rows.map(x => `<div class="mc-prod" onclick="partsInvPick('${_invJs(x.variant_id)}')"><strong>${_ovEsc(x.item_name || '')}${x.variant_name ? ` <em>${_ovEsc(x.variant_name)}</em>` : ''}</strong><span>${_cliStock(x.variant_id)} in stock</span></div>`).join('');
+}
+function partsInvPick(vid) { _pa.inv = _invItems.find(x => x.variant_id === vid) || null; _partsRender(); }
+async function partsNew() {
+  const name = document.getElementById('pt-new')?.value.trim(), q = parseInt(document.getElementById('pt-newq')?.value, 10) || 1;
+  if (!name) { toast('Give the part a name', 'error'); return; }
+  if (await partsAdd(name, q)) _partsRender();
+}
+async function partsAdj(id, d) {
+  const p = _parts.find(x => x.id === id); if (!p) return;
+  const q = Math.max(0, (+p.qty || 0) + d);
+  const { data, error } = await db.from('print_parts').update({ qty: q }).eq('id', id).select();
+  if (error || !data?.length) { toast('Could not change it: ' + (error?.message || 'blocked by the database'), 'error'); return; }
+  p.qty = q; _partsRender();
+}
+async function partsDel(id) {
+  const p = _parts.find(x => x.id === id); if (!p) return;
+  if (!(await confirmDialog(`Remove “${p.name}” from Parts? (${p.qty} counted)`))) return;
+  const { error } = await db.from('print_parts').delete().eq('id', id);
+  if (error) { toast('Could not remove it: ' + error.message, 'error'); return; }
+  _parts = _parts.filter(x => x.id !== id); delete _pa.sel[id]; _partsRender();
+}
+async function partsAssemble() {
+  const ids = Object.keys(_pa.sel), n = _pa.qty;
+  if (!_pa.inv) { toast('Choose the product you’re building', 'error'); return; }
+  if (!ids.length) { toast('Tick the parts that go into it', 'error'); return; }
+  const short = ids.map(id => _parts.find(p => p.id === id)).filter(p => p && (+p.qty || 0) < _pa.sel[p.id] * n);
+  if (short.length) { toast('Not enough: ' + short.map(p => `${p.name} (have ${p.qty}, need ${_pa.sel[p.id] * n})`).join('; '), 'error'); return; }
+  for (const id of ids) {
+    const p = _parts.find(x => x.id === id), q = (+p.qty || 0) - _pa.sel[id] * n;
+    const { data, error } = await db.from('print_parts').update({ qty: q }).eq('id', id).select();
+    if (error || !data?.length) { toast(`Could not use up “${p.name}”: ` + (error?.message || 'blocked by the database'), 'error'); await partsLoad(); _partsRender(); return; }
+    p.qty = q;
+  }
+  const inv = _pa.inv;
+  await adjustStock(inv.variant_id, inv.item_name || '', inv.variant_name || '', n, 'assembly', 'Assembled from parts: ' + ids.map(id => `${_pa.sel[id] * n}× ${_parts.find(p => p.id === id).name}`).join(', '));
+  toast(`+${n} ${inv.item_name || 'product'} added to stock — parts used up`, 'success');
+  _pa = { sel: {}, inv: null, qty: 1 }; _partsRender();
 }
 
 // ─────────────────── HELPERS ───────────────────
@@ -8666,7 +9387,10 @@ function _parseGcodeText(text) {
   }
   if (!fils.length && Number.isFinite(totalG)) fils.push({ slot: 1, type: null, hex: null, grams: totalG, approx: false });
   if (fils.length === 1 && fils[0].grams == null && Number.isFinite(totalG)) fils[0].grams = totalG;
-  return { minutes, filaments: fils.filter(f => f.grams == null || f.grams > 0.005), plates: null };
+  let generated = null, generator = null;
+  for (const l of lines) { const m = l.match(/^;\s*generated by\s+(.+?)\s+on\s+(\d{4}-\d{2}-\d{2})\s+at\s+(\d{2}:\d{2}:\d{2})/i); if (m) { generator = m[1]; generated = m[2] + 'T' + m[3]; break; } }
+  const printerText = last(/^;\s*printer_settings_id\s*=\s*(.+)$/i) || last(/^;\s*printer_model\s*=\s*(.+)$/i);
+  return { minutes, filaments: fils.filter(f => f.grams == null || f.grams > 0.005), plates: null, generated, generator, printerText };
 }
 const _normHex = h => { const m = String(h || '').trim().match(/^#?([0-9a-f]{6})/i); return m ? '#' + m[1].toUpperCase() : null; };
 
@@ -9561,9 +10285,10 @@ function _spoolGrams(s, f) {
   return m ? +m[1] * (m[2] === 'kg' ? 1000 : 1) : null;
 }
 // Takes grams from opened spools first (smallest first), then full ones. Unknown text spools are left alone.
-function _spoolsAfterUse(f, grams) {
-  const spools = (Array.isArray(f.open_spools) ? f.open_spools : []).map(s => ({ s, g: _spoolGrams(s, f), full: String(s).trim().toLowerCase() === 'full' }));
-  const order = spools.filter(x => x.g != null).sort((a, b) => (a.full - b.full) || (a.g - b.g));
+function _spoolsAfterUse(f, grams, pref) {
+  const spools = (Array.isArray(f.open_spools) ? f.open_spools : []).map((s, i) => ({ s, i, g: _spoolGrams(s, f), full: String(s).trim().toLowerCase() === 'full' }));
+  // pref = index of the spool the user chose: it is used first, then the usual order
+  const order = spools.filter(x => x.g != null).sort((a, b) => ((b.i === pref) - (a.i === pref)) || (a.full - b.full) || (a.g - b.g));
   let left = +grams || 0;
   for (const x of order) {
     if (left <= 0) break;
@@ -10058,7 +10783,7 @@ async function _deductFilament(rows) {
   for (const r of rows) {
     const f = filById(r.fil);
     if (!f || f.generic || !(+r.grams > 0)) continue;
-    const a = _spoolsAfterUse(f, +r.grams);
+    const a = _spoolsAfterUse(f, +r.grams, Number.isInteger(r.spool) ? r.spool : undefined);
     const { data: upd, error: updErr } = await db.from('filaments').update({ open_spools: a.spools, qty_stock: a.spools.length }).eq('id', f.id).select();
     const error = updErr || (upd && upd.length ? null : { message: 'the database changed nothing (updates on filaments are being blocked)' });   // 0 rows updated = silently refused
     if (error) { warnings.push(`${filLabel(f)} (${f.brand}): ${error.message}`); continue; }
